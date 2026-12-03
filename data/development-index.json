@@ -1,4 +1,15 @@
 {
   "schema_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": "build-log-001",
+      "date": "2026-12-03",
+      "type": "development",
+      "title": "What happens after I stop prompting?",
+      "summary": "A reported local run explores checkpointed batches, model review and continuation across watchdog runs. Public execution receipts remain to be linked.",
+      "status": "reported",
+      "path": "logs/2026/build-log-001.html",
+      "tags": ["continuity", "checkpoints", "verification"]
+    }
+  ]
 }
