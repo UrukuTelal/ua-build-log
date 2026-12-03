@@ -1,0 +1,10 @@
+title: UA / UUDE Build Log
+description: Objectives, experiments, results and open questions.
+theme: jekyll-theme-minimal
+permalink: /entries/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: default
