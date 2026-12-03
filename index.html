@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="The public development record for Unified Architecture and the Learn–Play–Do Unified Universal Development Environment.">
+<title>UA Build Log | Learn · Play · Do</title>
+<style>
+:root{color-scheme:dark;--bg:#101619;--panel:#182125;--ink:#e9f1ed;--muted:#a5b8b3;--accent:#91d6ac;--line:#354740}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}a{color:var(--accent)}main,header,footer{max-width:1060px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line)}.brand{font-weight:750;letter-spacing:.09em}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none}section{margin:32px 0}.hero{padding:32px 0}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem}h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.05;letter-spacing:-.045em;margin:12px 0 20px}h2{font-size:1.5rem;margin:0 0 12px}p{max-width:76ch}.muted,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.panel,article{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}.panel h3,article h3{margin:0 0 8px}.controls{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}input,select{font:inherit;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:9px 12px;max-width:100%}input{flex:1;min-width:160px}.entries{display:grid;gap:12px}.meta{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(prefers-color-scheme:light){:root{color-scheme:light;--bg:#f7f9f7;--panel:#fff;--ink:#142620;--muted:#435e53;--accent:#176b46;--line:#ccd9d0}}
+</style>
+</head>
+<body>
+<header><div class="brand">UA / BUILD LOG</div><nav aria-label="Main navigation"><a href="#about">Architecture</a><a href="#records">Development records</a><a href="https://github.com/UrukuTelal/ua-build-log">GitHub</a></nav></header>
+<main>
+<section class="hero" id="about"><div class="eyebrow">Public development record</div><h1>Learn. Play. Do.</h1><p>Unified Architecture (UA) and the Unified Universal Development Environment (UUDE) explore the integration of learning, experimentation, simulation and productive work in a common development environment.</p><p class="muted">This site documents the development process, including research questions, experiments, implementation changes, demonstrations and their supporting evidence. Proposed designs are not presented as verified capabilities.</p></section>
+<section aria-labelledby="cycle"><h2 id="cycle">The developmental cycle</h2><div class="grid"><div class="panel"><h3>Learn</h3><p class="muted">Investigate, interpret and establish evidence.</p></div><div class="panel"><h3>Play</h3><p class="muted">Explore alternatives, simulate and experiment.</p></div><div class="panel"><h3>Do</h3><p class="muted">Implement, qualify and refine outcomes.</p></div></div></section>
+<section id="records"><h2>Development records</h2><p class="muted">Browse published build logs, research, benchmarks and demonstrations.</p><div class="controls"><input id="query" type="search" placeholder="Search records" aria-label="Search records"><select id="kind" aria-label="Filter record type"><option value="">All record types</option><option value="development">Development</option><option value="research">Research</option><option value="benchmark">Benchmark</option><option value="demonstration">Demonstration</option></select></div><p id="status" role="status" class="muted">Loading publication index…</p><div id="entries" class="entries"></div><noscript>JavaScript is disabled. <a href="data/development-index.json">Read the publication index</a> directly.</noscript></section>
+</main>
+<footer>Unified Architecture · Public build log · <a href="data/development-index.json">Publication index (JSON)</a></footer>
+<script>
+"use strict";
+const statusEl=document.getElementById("status"),list=document.getElementById("entries"),query=document.getElementById("query"),kind=document.getElementById("kind");
+let records=[];
+function node(tag,value,className){const el=document.createElement(tag);el.textContent=value||"";if(className)el.className=className;return el}
+function safeLink(path){if(typeof path!=="string"||!path)return null;try{const u=new URL(path,location.href);const base=new URL("./",location.href);return u.origin===base.origin&&u.pathname.startsWith(base.pathname)&&["https:","http:"].includes(u.protocol)?u.href:null}catch{return null}}
+function render(){const q=query.value.trim().toLowerCase(),k=kind.value;const filtered=records.filter(r=>(!k||r.type===k)&&(!q||[r.title,r.summary,r.status,...(Array.isArray(r.tags)?r.tags:[])].join(" ").toLowerCase().includes(q)));list.replaceChildren();statusEl.textContent=records.length===0?"No public records have been published yet.":filtered.length+" of "+records.length+" published records.";for(const r of filtered){const article=node("article",""),meta=node("div",[r.date,r.type,r.status].filter(Boolean).join(" · "),"meta"),title=node("h3",r.title||"Untitled record"),href=safeLink(r.path);if(href){const a=node("a",r.title||"Untitled record");a.href=href;title.replaceChildren(a)}article.append(meta,title,node("p",r.summary||""));list.append(article)}}
+query.addEventListener("input",render);kind.addEventListener("change",render);
+fetch("data/development-index.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("Index unavailable");return r.json()}).then(data=>{if(data.schema_version!==1||!Array.isArray(data.entries))throw new Error("Unsupported index");records=data.entries.filter(r=>r&&typeof r==="object").sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));render()}).catch(()=>{statusEl.textContent="The publication index could not be loaded. Please try again or visit the repository."});
+</script>
+</body>
+</html>
