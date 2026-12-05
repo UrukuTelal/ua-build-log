@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A read-only comparison of advertised and configured context capacity in local inference.">
+<title>Build Log 002 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+</head>
+<body>
+<nav aria-label="Build log"><a href="../../">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 002 · <time datetime="2026-12-05">2026-12-05</time> · Reported observation</p>
+<h1>A model’s context limit depends on where it runs</h1>
+<p>When UA / UUDE assigns work to a model, it needs to know how much context that particular deployment can handle. I checked whether the orchestration client and the inference runtime agreed for one local coding model.</p>
+<h2>What I checked</h2>
+<p>I compared the same model’s entry in OpenCode’s model catalogue with its Ollama configuration. OpenCode listed a context limit of <strong>262,144 tokens</strong>. Ollama was configured for <strong>65,536 tokens</strong>. The advertised limit was four times the configured value. This was a read-only inspection; no model settings were changed.</p>
+<h2>What this changes for the design</h2>
+<p>A model’s architectural ceiling, the client’s advertised limit, and the runtime’s configured limit belong in separate fields in the participant catalogue. Effective capacity under load is a fourth value to measure. This observation gives us a candidate rule for the reusable routing module: flag conflicting limits before admitting a long-context assignment.</p>
+<h2>What I haven’t tested yet</h2>
+<p>This check didn’t send requests near the boundary. It doesn’t show when the client compacts context, whether the runtime truncates or rejects an oversized request, or what caused the original session warning. The next test is to use fresh sessions and controlled prompts around the configured limit, record compaction and backend behaviour, and repeat after reconciling the client setting.</p>
+<p class="note">This is experimental R&amp;D, not capability qualification or production readiness. The figures come from a local configuration readback; the raw session transcript is not public.</p>
+</main>
+</body>
+</html>

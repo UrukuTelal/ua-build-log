@@ -9,7 +9,25 @@
       "summary": "A reported local run explores checkpointed batches, model review and continuation across watchdog runs. Public execution receipts remain to be linked.",
       "status": "reported",
       "path": "logs/2026/build-log-001.html",
-      "tags": ["continuity", "checkpoints", "verification"]
+      "tags": [
+        "continuity",
+        "checkpoints",
+        "verification"
+      ]
+    },
+    {
+      "id": "build-log-002",
+      "date": "2026-12-05",
+      "type": "development",
+      "title": "A model’s context limit depends on where it runs",
+      "summary": "A read-only check found a fourfold gap between the context OpenCode advertised and the context configured in Ollama. Effective capacity is still untested.",
+      "status": "reported",
+      "path": "logs/2026/build-log-002.html",
+      "tags": [
+        "local-inference",
+        "context-budget",
+        "capability-validation"
+      ]
     }
   ]
 }
