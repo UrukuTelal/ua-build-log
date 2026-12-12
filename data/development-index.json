@@ -28,6 +28,20 @@
         "context-budget",
         "capability-validation"
       ]
+    },
+    {
+      "id": "build-log-003",
+      "date": "2026-12-11",
+      "type": "development",
+      "title": "Can a model correct a progress report without changing jobs?",
+      "summary": "In one local run, a model flagged an interim count in operator feedback, cited a recorded audit baseline, and finished its assigned review.",
+      "status": "reported",
+      "path": "logs/2026/build-log-003.html",
+      "tags": [
+        "continuity",
+        "operator-feedback",
+        "provenance"
+      ]
     }
   ]
 }

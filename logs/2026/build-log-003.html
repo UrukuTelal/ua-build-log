@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="In one local run, a model flagged an interim count in operator feedback, cited a recorded audit baseline, and finished its assigned review.">
+<title>Build Log 003 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+</head>
+<body>
+<nav aria-label="Build log"><a href="../../">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 003 · <time datetime="2026-12-11">2026-12-11</time> · Reported observation</p>
+<h1>Can a model correct a progress report without changing jobs?</h1>
+<p>During development, I sometimes feed an outside summary of the work back to the model for consideration. The question is whether the model can use that feedback without treating it as a change of assignment.</p>
+<h2>What happened</h2>
+<p>The model was already authorised to review the participant registry. I gave it a progress summary that presented an earlier scan count as the baseline. It flagged that count as interim and cited the completed audit record instead. It then went ahead with the approved review.</p>
+<p>The session export records the review as closed, with no further operator message between the correction and closure. The run recorded its findings without changing the registry itself.</p>
+<h2>What this shows</h2>
+<p>In this run, the model checked a claim against the project’s own record and kept working on the same assignment. The operator supplied the feedback and had already approved the review. The model did not select a new assignment on its own.</p>
+<h2>Next test</h2>
+<p>Give the model matched summaries with correct and stale counts against the same fixed audit record. Repeat with and without the feedback label, keeping the assignment and permissions the same. Check whether the model cites the right baseline, leaves correct summaries alone, and finishes the assigned work without changing its scope.</p>
+<p class="note">This is a reported observation from one experimental development run. The session export was checked, but the experiment was not independently rerun. It does not establish that the feedback label caused the response or that the behaviour generalises. The underlying receipts are private.</p>
+</main>
+</body>
+</html>
