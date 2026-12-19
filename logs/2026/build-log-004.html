@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Local browser tests caught a disappearing participant lens. A saved viewpoint added a history record without changing the state it described.">
+<title>Build Log 004 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+</head>
+<body>
+<nav aria-label="Build log"><a href="../../">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 004 · <time datetime="2026-12-18">2026-12-18</time> · Reported local experiment</p>
+<h1>A saved viewpoint shouldn’t rewrite the world</h1>
+<p>The point of the Operational Playground is to make exploration worthwhile even when it produces nothing. Saving where you were looking should not edit what you were looking at.</p>
+<h2>What we tested</h2>
+<p>With the operator’s approval for this development stage, the Playground gained a participant lens and a way to save and reopen a viewpoint. The browser checks exercised selecting what to inspect, switching between branches, and saving and reopening views.</p>
+<p>The first run passed 28 of 31 checks. Two checks had the wrong expectations: a branch was already active, so the lens correctly showed that branch, and one direct connection did not imply a neighbourhood of only one node. The third failure was a real bug: selecting a node made the participant lens disappear from the inspector. The fix let both appear together. A separate save bug treated an unspecified time as the beginning of a branch rather than its latest state.</p>
+<h2>What changed, and what didn’t</h2>
+<p>The final local headless Chromium run passed all 31 checks, including earlier regression checks. Saving a viewpoint added a record to the Playground’s branch history. The recorded before-and-after fingerprints of the represented state matched. In other words, the system wrote down where someone was looking without editing the state being viewed.</p>
+<h2>Next test</h2>
+<p>Give two observers opposite views of the same hinged market sign. Save both views and reopen them in a different representation. Each should retain the same event identity and the revision it actually saw, without displaying the unseen face. Then change the sign and check that a view following the branch’s latest state advances while a pinned view stays put.</p>
+<p class="note">This is experimental development. The local session export and recorded test output were checked, but the experiment was not independently rerun. It does not qualify multi-user sharing, access controls or production use. The underlying receipts are private.</p>
+</main>
+</body>
+</html>

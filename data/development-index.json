@@ -42,6 +42,20 @@
         "operator-feedback",
         "provenance"
       ]
+    },
+    {
+      "id": "build-log-004",
+      "date": "2026-12-18",
+      "type": "development",
+      "title": "A saved viewpoint shouldn’t rewrite the world",
+      "summary": "Local browser tests caught a disappearing participant lens. A saved viewpoint added a history record without changing the state it described.",
+      "status": "reported",
+      "path": "logs/2026/build-log-004.html",
+      "tags": [
+        "playground",
+        "viewpoints",
+        "verification"
+      ]
     }
   ]
 }
