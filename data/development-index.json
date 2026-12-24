@@ -62,8 +62,8 @@
       "date": "2026-12-23",
       "type": "development",
       "title": "The bridge washed out. Who can organize the repair?",
-      "summary": "Two settlements share a scheduling tool. Can each change the rules, respect a volunteer’s withdrawal and keep working if the AI service disappears?",
-      "status": "proposed",
+      "summary": "Illustrative design scenario preserved from December 23. It describes a hypothetical repair exercise; follow Build Log 006 for actual development evidence.",
+      "status": "extrapolated",
       "path": "logs/2026/build-log-005.html",
       "tags": [
         "#ForConsideration",
@@ -73,6 +73,25 @@
         "CitizenRelease",
         "FederatedEconomicIdentity",
         "ExperientialInheritance"
+      ]
+    },
+    {
+      "id": "build-log-006",
+      "date": "2026-12-23",
+      "type": "development",
+      "title": "Two native developmental trajectories converge: stellar worlds and civilizational geography",
+      "summary": "WS204 persisted and rendered stellar simulation state. WS205 consumed the state in a native geographical viewer, tested return navigation and compiled a corrective v7. Interactive v7 qualification remains open.",
+      "status": "implemented / scoped tests recorded",
+      "path": "logs/2026/build-log-006.html",
+      "tags": [
+        "D7",
+        "WS204",
+        "WS205",
+        "NativeFirst",
+        "WorldCorrespondence",
+        "DevelopmentalContinuity",
+        "Qualification",
+        "#ForConsideration"
       ]
     }
   ]
