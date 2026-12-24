@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sri Guru Granth Sahib · An Aìonia reading companion</title>
+<meta name="description" content="Explore three questions about participation, listening and service from an Aìonia companion to Sri Guru Granth Sahib.">
+<script>try{if(localStorage.getItem('ua-build-log-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<style>
+:root{color-scheme:dark;--bg:#1e2024;--ink:#d5d9dd;--accent:#80c8ac;--link:#98caff;--muted:#b1bac3;--line:#444e51}
+:root[data-theme=light]{color-scheme:light;--bg:#f7f9f7;--ink:#182720;--accent:#176b46;--link:#215780;--muted:#495e59;--line:#c7d6d1}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--ink);font:1.08rem/1.7 system-ui,sans-serif;margin:auto;width:min(90%,48rem)}
+nav,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.2rem 0;font-size:.95rem}
+nav,section,header{border-bottom:1px solid var(--line)}
+a{color:var(--link);text-underline-offset:.22em}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:.25rem}
+button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);padding:.35em .8em;border-radius:5px;cursor:pointer}
+header{padding:clamp(2rem,6vw,4rem) 0 2rem}section{padding:1.75rem 0}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;text-wrap:balance;line-height:1.14;margin:0 0 1rem}
+h1{font-size:clamp(2.5rem,7vw,4.8rem)}h2{font-size:2rem}h3{font-size:1.55rem}
+.tag{font-size:.82rem;letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-weight:650;margin:0 0 .65rem}
+.meta,footer{font-size:.95rem;color:var(--muted)}article{margin:1.75rem 0;padding-left:1.2rem;border-left:2px solid var(--accent)}
+p{max-width:65ch;margin:.65rem 0 1rem}.open{display:inline-block;padding:.6em 1em;background:var(--accent);color:var(--bg);font-weight:700;border-radius:5px;text-decoration:none;margin-right:1em}
+</style>
+</head>
+<body>
+<nav aria-label="Site"><a href="../">← Learn · Play · Do</a><button type="button" id="theme" hidden>Switch theme</button></nav>
+<main>
+<header>
+<p class="tag">An Aìonia reading companion</p>
+<h1>Sri Guru Granth Sahib</h1>
+<p>What can we learn about listening from two people who hear the same invitation and arrive with different intentions?</p>
+<p>This companion brings questions from Aìonia, a project about learning, play and participation, to the reading of Sri Guru Granth Sahib. The questions are offered for discussion. They are separate from Gurbani and from Dr. Sant Singh Khalsa’s English translation.</p>
+<div id="reader"><p class="meta">The complete PDF is awaiting upload. Three reflections follow below.</p></div>
+</header>
+<section>
+<h2>Three starting points</h2>
+<p>An Ang is a traditional page of Sri Guru Granth Sahib. The numbers below refer to Angs, which can span several pages in the digital reader.</p>
+<article><p class="tag">Ang 1 · Participation</p><h3>What does waiting tell us?</h3>
+<p>Reading about Hukam prompted a question about the rules we choose for shared resources. A participant waits for a busy processor. The queue records how long they waited. How could we learn whether they understood the arrangement, agreed to it, or had no other way to participate?</p></article>
+<article><p class="tag">Ang 2 · Listening</p><h3>What did each person hear?</h3>
+<p>Two people receive the same invitation to a workspace. One arrives ready to observe. The other brings tools to build. Before recording an agreement, give each person a chance to describe what they understood. What would change in the invitation after hearing both accounts?</p></article>
+<article><p class="tag">Ang 356 · Service</p><h3>When does learning help someone else?</h3>
+<p>Someone learns to restore a damaged world on a powerful workstation. The next person has only a phone. Ask them to try the instructions and show where they get stuck. Which parts of the lesson actually helped them recover their world?</p></article>
+</section>
+<section><h2>Following a passage</h2>
+<p>The companion covers all 1,430 Angs. Start with the fourteen essays on PDF page 2, or use <strong>Find an Ang</strong> on the cover. From the English translation, choose <strong>Reflect</strong> to explore a question, then follow the blue reference back to the passage.</p>
+<p>Use <strong>Unicode</strong>, <strong>Larivaar</strong> or <strong>Pad Ched</strong> to see the Gurmukhi on the same Ang. Where a line crosses a page boundary, check the adjacent Ang as well.</p>
+<p class="meta">The Aìonia examples invite reflection on human choices. They make no claim to measure anyone’s spiritual life.</p></section>
+</main>
+<footer><a href="../">Learn · Play · Do</a><a href="#reader">Reader information ↑</a></footer>
+<script>
+const button=document.getElementById('theme');button.hidden=false;
+button.onclick=()=>{const theme=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=theme;try{localStorage.setItem('ua-build-log-theme',theme)}catch{}};
+const pdf='../downloads/SGGS-Aionia-Contextual.pdf';
+fetch(pdf,{method:'HEAD',cache:'no-cache'}).then(r=>{
+ if(!r.ok||!r.headers.get('content-type')?.includes('application/pdf'))return;
+ const open=document.createElement('a'),save=document.createElement('a'),size=document.createElement('p');
+ open.href=save.href=pdf;open.className='open';open.textContent='Open the PDF';save.download='SGGS-Aionia-Contextual.pdf';save.textContent='Download for offline reading';
+ size.className='meta';size.textContent='31.5 MB · 11,472 PDF pages · 1,430 Angs';
+ document.getElementById('reader').replaceChildren(open,save,size);
+}).catch(()=>{});
+</script>
+</body>
+</html>
