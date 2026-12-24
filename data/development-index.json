@@ -56,6 +56,24 @@
         "viewpoints",
         "verification"
       ]
+    },
+    {
+      "id": "build-log-005",
+      "date": "2026-12-23",
+      "type": "development",
+      "title": "The bridge washed out. Who can organize the repair?",
+      "summary": "Two settlements share a scheduling tool. Can each change the rules, respect a volunteer’s withdrawal and keep working if the AI service disappears?",
+      "status": "proposed",
+      "path": "logs/2026/build-log-005.html",
+      "tags": [
+        "#ForConsideration",
+        "ProductiveSovereignty",
+        "LearnPlayDoCollaborate",
+        "ParticipantDemo",
+        "CitizenRelease",
+        "FederatedEconomicIdentity",
+        "ExperientialInheritance"
+      ]
     }
   ]
 }
