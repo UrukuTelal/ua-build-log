@@ -34,6 +34,7 @@ function failed(){
 async function portable(){
  const base='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/';
  const lib=await import(base+'pdf.min.mjs');lib.GlobalWorkerOptions.workerSrc=base+'pdf.worker.min.mjs';
+ el('status').textContent='Preparing the first page…';
  const doc=await lib.getDocument({data:bytes,isEvalSupported:false}).promise;
  let scale=1,seq=0;const history=[];
  go=async(p,remember=true)=>{
@@ -64,12 +65,13 @@ async function portable(){
    sheet.append(link);
   }
   sheet.hidden=false;notice.hidden=true;stage.scrollTo(0,0);pg.cleanup();
+  if(p!==1||location.hash.startsWith('#page='))window.history.replaceState(null,'','#page='+p);
  };
  el('back').onclick=()=>go(history.pop(),false);
  el('prev').onclick=()=>go(page-1);el('next').onclick=()=>go(page+1);
  el('num').onchange=e=>go(Number(e.target.value));
  for(const [id,step] of [['minus',-.25],['plus',.25]])el(id).onclick=()=>{scale=Math.min(3,Math.max(.75,scale+step));go(page,false)};
- el('controls').hidden=false;await go(1);
+ el('controls').hidden=false;const start=Number(location.hash.match(/^#page=(\d+)$/)?.[1]);await go(start>=1&&start<=doc.numPages?start:1);
  let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>go(page,false),180)});
 }
 try{
@@ -78,7 +80,7 @@ try{
  if(digest!=='591efec84a47671e3278d16055002a7ed425e31f27b2e3b0792ebd2d1397dd00')throw Error('Checksum mismatch');
  pdfURL=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
  el('separate').href=pdfURL;el('separate').hidden=false;
- const useNative=navigator.pdfViewerEnabled&&(innerWidth>760||location.search.includes('native'))&&!location.search.includes('portable');
+ const useNative=navigator.pdfViewerEnabled&&location.search.includes('native')&&!location.search.includes('portable');
  if(!useNative){el('alternate').href='?native#reader';el('alternate').textContent='Browser reader';el('alternate').hidden=!navigator.pdfViewerEnabled}
  if(useNative)native();
  else try{await portable()}catch(e){el('controls').hidden=true;sheet.hidden=true;if(navigator.pdfViewerEnabled)native();else throw e}
