@@ -93,6 +93,25 @@
         "Qualification",
         "#ForConsideration"
       ]
+    },
+    {
+      "id": "build-log-007",
+      "date": "2026-12-24",
+      "type": "development",
+      "title": "A world that keeps ticking and a choice about where to return",
+      "summary": "The stellar service passed 29 protocol checks. Geo-window v7 left a mismatched destination unresolved until an explicit redirect. A native client read six entities from the running world.",
+      "status": "implemented / scoped tests recorded",
+      "path": "logs/2026/build-log-007.html",
+      "tags": [
+        "WS204",
+        "WS205",
+        "D7",
+        "Stellar",
+        "Perspective",
+        "FIR/FLL",
+        "OperationalSupervisor",
+        "#ForConsideration"
+      ]
     }
   ]
 }

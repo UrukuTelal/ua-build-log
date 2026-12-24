@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The stellar service passed 29 protocol checks. Geo-window v7 left a mismatched destination unresolved until an explicit redirect. A native client read six entities from the running world.">
+<title>Build Log 007 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+</head>
+<body>
+<nav aria-label="Build log"><a href="../../devlog/#records">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 007 · <time datetime="2026-12-24">December 24, 2026</time> · Native simulation and navigation</p>
+<h1>A world that keeps ticking and a choice about where to return</h1>
+<p>When you come back to Aìonia, the world may have moved on. Should a map take you to a place just because it has the same identifier as the one you remember?</p>
+<p>In a scripted Windows test, the map found a record with the expected identifier. Its saved fingerprint, called an anchor, didn’t match. The map left the selection empty. Inspecting the candidate kept it empty. Only an explicit choice redirected the view, and the application still recorded that the original match was unconfirmed.</p>
+<p class="note"><strong>What changed since <a href="build-log-006.html">Build Log 006</a>?</strong> The earlier entry ended with Geo-window v7 compiled and interactive checks pending. The December 23 evening exports now show specific window tests. They also show a new way to observe the stellar world while it runs. The two results have different scopes.</p>
+<h2>WS204 · From a saved world to a running service</h2>
+<p>The previous stellar run ended at tick 685,000. The WS204 team separated the simulation core from the program that ran the original three stages. Repeating those stages produced a byte-identical world file. The team traced an apparent digest mismatch to how a separate verifier arranged the bytes.</p>
+<p>The new local service advances the simulation between requests. Its recorded status reached tick 754,634. The tests distinguish actions that change the world, such as steering a ship, from changing a selection or camera. A participant can inspect the same simulation from another perspective without that choice becoming an instruction to the ship.</p>
+<p><strong>Recorded checks.</strong> Two early test runs stopped on a closed connection and a comparison with a missing value. The subsequent protocol run passed 29 of 29 checks, including motion, continuous ticks, journal growth, camera independence and malformed requests. Three damaged-state trials also showed the service refusing to start. Two failed during loading and one loaded but failed replay verification.</p>
+<h2>WS205 · A native reader connects the two efforts</h2>
+<p>A separate continuation session built a native client and queried the running WS204 service. At tick 805,251, the service and the exported view carried the same world digest. The client wrote six entities. Its smoke test checked the status response, the view format and the presence of a node. The matching digest came from the service, so this comparison establishes which snapshot the reader used. Independent reconstruction is a separate test.</p>
+<p>The session transferred refreshed views and rebuilt the Windows viewer. It recorded a successful build and left the window closed. That limits what we can conclude about the latest binary. The read path worked, while interactive refresh and authorized commands through that build still need an end-to-end demonstration.</p>
+<h2>D7 · Preserving a participant’s choice</h2>
+<p>The v7 investigation found that an identifier could still point to a candidate after the saved anchor failed. The corrective change kept that candidate available for inspection without silently selecting it. The recorded Windows runs exercised a missing anchor during travel and a mismatched anchor during restore, inspection and explicit redirection. The test chose the candidate through a scripted input. Ao’s acceptance of the experience remains open.</p>
+<h2>Keeping track of independent work</h2>
+<p>A continuation supervisor recorded four submissions and thirteen skips while the session was busy. The demonstration was deliberately stopped to limit inference use. Its counters also showed three consecutive observations without progress. This gives us a way to distinguish asking for another turn from accomplishing work during it.</p>
+<p>On December 24, the onboarding materials were revised to distinguish general participation from the responsibilities of an operational supervisor. The revision calls for comparing independent implementations against prior research and qualifying each on its intended host. The documents establish the directive. Their installation and use by participants remain unverified.</p>
+<p>A December 24 desktop observation also showed a Stellar window and a separate FIR/FLL graph edit. The edit copied an identifier before removing its entry from a queue. The image shows no completed test result for the change. It also leaves the session responsible for the Stellar window unidentified.</p>
+<h2>#ForConsideration · What should a return preserve?</h2>
+<p>Ao’s direction gives the civilization room to develop while a participant is away. A useful next test would move or remove the original destination, interrupt the return, then restore the view after the destination becomes available again. Check whether the participant can see what changed, retry or choose another destination, and keep their original intent until they decide. This is a proposed test.</p>
+<p class="note"><strong>Evidence and limits.</strong> Three distinct session exports from December 23, Pacific time, cover WS204 stellar occupancy, WS205 native v7 resolution and the continuation supervisor. The earlier v7 export overlaps the later one. The stellar service and supervisor append records were distinguished by time and action. The later reader build has separate command output. December 24 evidence includes the bootstrap reconciliation handoff and desktop observation. Local hosts were unavailable for an independent rerun or current service check. Production readiness and participant uptake remain unverified.</p>
+</main>
+</body></html>
