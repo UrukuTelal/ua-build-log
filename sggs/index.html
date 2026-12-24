@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sri Guru Granth Sahib · An Aìonia reading companion</title>
-<meta name="description" content="Explore three questions about participation, listening and service from an Aìonia companion to Sri Guru Granth Sahib.">
+<meta name="description" content="Read Sri Guru Granth Sahib online in Gurmukhi and English, with linked Aìonia reflections and an index of all 1,430 Angs.">
 <script>try{if(localStorage.getItem('ua-build-log-theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
 <style>
 :root{color-scheme:dark;--bg:#1e2024;--ink:#d5d9dd;--accent:#80c8ac;--link:#98caff;--muted:#b1bac3;--line:#444e51}
@@ -20,6 +20,20 @@ h1{font-size:clamp(2.5rem,7vw,4.8rem)}h2{font-size:2rem}h3{font-size:1.55rem}
 .tag{font-size:.82rem;letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-weight:650;margin:0 0 .65rem}
 .meta,footer{font-size:.95rem;color:var(--muted)}article{margin:1.75rem 0;padding-left:1.2rem;border-left:2px solid var(--accent)}
 p{max-width:65ch;margin:.65rem 0 1rem}.open{display:inline-block;padding:.6em 1em;background:var(--accent);color:var(--bg);font-weight:700;border-radius:5px;text-decoration:none;margin-right:1em}
+header{padding:1.25rem 0}nav{padding:.65rem 0}h1{font-size:clamp(1.8rem,5vw,3rem)}
+#reader{width:min(96vw,74rem);margin:0 50% 1.4rem;transform:translateX(-50%);background:var(--bg);display:flex;flex-direction:column}
+#reader:fullscreen{width:100%;height:100%;margin:0;transform:none}
+.bar{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;font-size:.93rem;padding:.6rem 0}
+.bar a#separate{margin-left:auto}.bar button,.bar select{font:inherit;padding:.4rem .65rem;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:6px}
+.stage{height:80vh;height:80dvh;min-height:22rem;position:relative;background:#16191c;border:1px solid var(--line);overflow:auto;flex:1 0 auto}
+#reader:fullscreen .stage{flex:1 1 auto;min-height:0}
+iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#notice{padding:2rem;text-align:center;color:#d5d9dd}
+progress{accent-color:#80c8ac;width:min(20rem,85%)}
+#sheet{position:relative;margin:auto}canvas{display:block;width:100%}
+#sheet a{position:absolute;display:block}#sheet a:hover,#sheet a:focus-visible{background:#80c8ac30;outline:1px solid #80c8ac}
+#controls{padding:.4rem 0;font-size:.9rem}#controls input{width:5rem;font:inherit}
+@media(max-width:600px){.bar{gap:.35rem}.bar a{margin-left:0}.bar button,.bar select{padding:.34rem}.stage{height:74dvh}}
 </style>
 </head>
 <body>
@@ -28,13 +42,24 @@ p{max-width:65ch;margin:.65rem 0 1rem}.open{display:inline-block;padding:.6em 1e
 <header>
 <p class="tag">An Aìonia reading companion</p>
 <h1>Sri Guru Granth Sahib</h1>
+<div id="reader">
+<div class="bar">
+<select id="jump" aria-label="Jump to a section">
+<option value="">Jump to…</option><option value="1">Cover</option><option value="38">English</option><option value="19">Find an Ang</option><option value="2">Fourteen essays</option><option value="5704">Reflections</option><option value="11424">Topics</option><option value="7134">Unicode</option><option value="8564">Larivaar</option><option value="9994">Pad Ched</option><option value="17">Reading guide</option></select>
+<a id="alternate" href="?portable#reader">Mobile reader</a>
+<button id="expand" hidden>Full screen</button>
+<a id="separate" target="_blank" rel="noopener" hidden>Open in new tab</a>
+<a href="https://github.com/UrukuTelal/ua-build-log/releases/download/sggs-2026-12-23/SGGS-Aionia-Contextual.pdf">Download PDF</a>
+</div>
+<div id="controls" hidden><button id="back">Back</button> <button id="prev" aria-label="Previous page">‹</button> <input type="number" id="num" aria-label="PDF page" min="1" max="11472" value="1"> / 11,472 <button id="next" aria-label="Next page">›</button> <button id="minus" aria-label="Zoom out">−</button> <button id="plus" aria-label="Zoom in">+</button></div>
+<div class="stage" id="stage">
+<div id="notice" role="status"><p style="margin:auto" id="status">Opening the 31.5 MB reading companion…</p><progress id="progress" value="0" max="31481375" aria-label="PDF loading"></progress><noscript>Enable JavaScript for inline reading or use Download PDF.</noscript></div>
+<div id="sheet" hidden></div>
+</div>
+</div>
 <p>What can we learn about listening from two people who hear the same invitation and arrive with different intentions?</p>
 <p>This companion brings questions from Aìonia, a project about learning, play and participation, to the reading of Sri Guru Granth Sahib. The questions are offered for discussion. They are separate from Gurbani and from Dr. Sant Singh Khalsa’s English translation.</p>
-<div id="reader">
-<a class="open" href="https://github.com/UrukuTelal/ua-build-log/releases/download/sggs-2026-12-23/SGGS-Aionia-Contextual.pdf">Download the complete PDF</a>
-<a href="https://github.com/UrukuTelal/ua-build-log/releases/tag/sggs-2026-12-23">Release details and checksum</a>
-<p class="meta">31.5 MB · 11,472 PDF pages · 1,430 Angs</p>
-</div>
+<p class="meta">11,472 PDF pages · 1,430 Angs · <a href="https://github.com/UrukuTelal/ua-build-log/releases/tag/sggs-2026-12-23">Edition and checksum</a></p>
 </header>
 <section>
 <h2>Three starting points</h2>
@@ -51,10 +76,11 @@ p{max-width:65ch;margin:.65rem 0 1rem}.open{display:inline-block;padding:.6em 1e
 <p>Use <strong>Unicode</strong>, <strong>Larivaar</strong> or <strong>Pad Ched</strong> to see the Gurmukhi on the same Ang. Where a line crosses a page boundary, check the adjacent Ang as well.</p>
 <p class="meta">The Aìonia examples invite reflection on human choices. They make no claim to measure anyone’s spiritual life.</p></section>
 </main>
-<footer><a href="../">Learn · Play · Do</a><a href="#reader">Reader information ↑</a></footer>
+<footer><a href="../">Learn · Play · Do</a><a href="#reader">Return to reader ↑</a></footer>
 <script>
 const button=document.getElementById('theme');button.hidden=false;
 button.onclick=()=>{const theme=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=theme;try{localStorage.setItem('ua-build-log-theme',theme)}catch{}};
 </script>
+<script type="module" src="./reader.js"></script>
 </body>
 </html>
