@@ -1,0 +1,26 @@
+name: Copy verified SGGS edition to Pages
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/stage-sggs-reader.yml']
+permissions:
+  contents: write
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish the original PDF for inline reading
+        shell: bash
+        run: |
+          set -euo pipefail
+          file=sggs/SGGS-Aionia-Contextual.pdf
+          test ! -e "$file"
+          curl --fail --location --retry 3 --proto '=https' --proto-redir '=https' -o "$file" 'https://github.com/UrukuTelal/ua-build-log/releases/download/sggs-2026-12-23/SGGS-Aionia-Contextual.pdf'
+          echo "591efec84a47671e3278d16055002a7ed425e31f27b2e3b0792ebd2d1397dd00  $file" | sha256sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$file"
+          git commit -m "Serve the verified SGGS PDF directly from GitHub Pages"
+          git push origin HEAD:main
