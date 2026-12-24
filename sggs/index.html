@@ -30,7 +30,11 @@ p{max-width:65ch;margin:.65rem 0 1rem}.open{display:inline-block;padding:.6em 1e
 <h1>Sri Guru Granth Sahib</h1>
 <p>What can we learn about listening from two people who hear the same invitation and arrive with different intentions?</p>
 <p>This companion brings questions from Aìonia, a project about learning, play and participation, to the reading of Sri Guru Granth Sahib. The questions are offered for discussion. They are separate from Gurbani and from Dr. Sant Singh Khalsa’s English translation.</p>
-<div id="reader"><p class="meta">The complete PDF is awaiting upload. Three reflections follow below.</p></div>
+<div id="reader">
+<a class="open" href="https://github.com/UrukuTelal/ua-build-log/releases/download/sggs-2026-12-23/SGGS-Aionia-Contextual.pdf">Download the complete PDF</a>
+<a href="https://github.com/UrukuTelal/ua-build-log/releases/tag/sggs-2026-12-23">Release details and checksum</a>
+<p class="meta">31.5 MB · 11,472 PDF pages · 1,430 Angs</p>
+</div>
 </header>
 <section>
 <h2>Three starting points</h2>
@@ -51,14 +55,6 @@ p{max-width:65ch;margin:.65rem 0 1rem}.open{display:inline-block;padding:.6em 1e
 <script>
 const button=document.getElementById('theme');button.hidden=false;
 button.onclick=()=>{const theme=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=theme;try{localStorage.setItem('ua-build-log-theme',theme)}catch{}};
-const pdf='../downloads/SGGS-Aionia-Contextual.pdf';
-fetch(pdf,{method:'HEAD',cache:'no-cache'}).then(r=>{
- if(!r.ok||!r.headers.get('content-type')?.includes('application/pdf'))return;
- const open=document.createElement('a'),save=document.createElement('a'),size=document.createElement('p');
- open.href=save.href=pdf;open.className='open';open.textContent='Open the PDF';save.download='SGGS-Aionia-Contextual.pdf';save.textContent='Download for offline reading';
- size.className='meta';size.textContent='31.5 MB · 11,472 PDF pages · 1,430 Angs';
- document.getElementById('reader').replaceChildren(open,save,size);
-}).catch(()=>{});
 </script>
 </body>
 </html>
