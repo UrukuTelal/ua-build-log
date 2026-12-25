@@ -112,6 +112,23 @@
         "OperationalSupervisor",
         "#ForConsideration"
       ]
+    },
+    {
+      "id": "build-log-008",
+      "date": "2026-12-25",
+      "type": "development",
+      "title": "A Sun you can navigate by, a Domain you can keep",
+      "summary": "Two machines exchanged Domain declarations. Access stayed pending. A native Windows probe ran 180 frames, and Liz resumed a development session across two different systems.",
+      "status": "scoped tests passed / live federation and interactive Sun open",
+      "path": "logs/2026/build-log-008.html",
+      "tags": [
+        "Stellar Aperture",
+        "P1",
+        "WS209",
+        "Session Health",
+        "NativeFirst",
+        "#ForConsideration"
+      ]
     }
   ]
 }
