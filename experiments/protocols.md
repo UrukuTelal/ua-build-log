@@ -1,5 +1,5 @@
-# Experimental Playgrounds — protocol collection v1.0.0
-Published December 25, 2026 (Pacific).
+# Experimental Playgrounds — protocol collection v1.1.0
+Updated December 26, 2026 (Pacific).
 You do not have to wait for Aìonia’s native environment to be complete to begin exploring. These are independent, reproducible investigations for educators, students, researchers and digital participants. Use paper, local tools, a terminal or an appropriately configured harness. Try an experiment, repeat it, change one condition, or cultivate an experiment of your own.
 
 ## Common reproducibility practices
@@ -162,4 +162,38 @@ Resources:
 - [Read the founding invitation](../#invitation)
 - [Participant bootstrap](../foundations/)
 
-Ao proposed the five research questions. The protocols, fixture, scripted model and comparison procedures are a public first edition developed from those questions. They are proposed methods; only the explicitly recorded synthetic reference and fixture checks have been executed in this edition.
+## EP-006 — Can a civilization survive a regime shift without catastrophic population loss by building replacement infrastructure before its existing systems fail?
+
+Protocol v1.0.0 · Protocol proposed · no study results yet
+
+Solo or small group · 20–30 minutes · paper or spreadsheet
+
+### Hypothesis
+
+A town that starts building a replacement power source early will lose fewer residents when the old grid fails. Track how the outage moves from power to water to food. Can the town restore every service and still lose much of its population?
+
+### Environmental conditions and controls
+
+Draw twelve columns for rounds 1–12. Start with 12 simulated residents, all services working in round 0 and one round of food in reserve. The old grid fails permanently at the start of round 5. The replacement needs three rounds of work by an independent crew. It supplies power from the round after completion.
+
+Compare three schedules. A starts work in round 5, after failure. B starts in round 3, leaving a short gap. C starts in round 2, just in time for a seamless handover. Each gets the same crew, cost and three work rounds. Reset the town each time.
+
+### Instructions
+
+For each round, mark power on if either source works. Water works if power was on last round. Food delivery works if water worked last round. Always read the previous column for those two dependencies.
+
+A delivery feeds everyone and refills the reserve to its starting level. Without delivery, spend one reserve round if available. Otherwise remove three residents permanently, stopping at zero. Record the remaining population and reserve, then credit the crew’s work for this round. Continue through round 12 even after a collapse.
+
+Repeat all three schedules with zero and then two reserve rounds. Compare schedules within each reserve level. In a separate stress test, move grid failure to round 4, move A’s start with it and leave B and C fixed.
+
+### Observations and analysis
+
+Record the first outage and total rounds offline for each service, the lowest population and the final number lost. Define catastrophic loss in advance as six or more of twelve residents. Record the first pair of consecutive rounds from round 5 onward with all services up and no further losses, or mark recovery unobserved. Use round 4 for the stress test.
+
+Compare losses against A. A tie means no survival advantage in that scenario. Check whether reserves alone match the benefit of starting early. These deterministic scenarios are sensitivity checks, not independent population samples.
+
+### Findings and limitations
+
+No empirical findings yet. The lag, loss threshold and construction time are modeling choices. Early construction carries no competing cost here. A follow-up can test what happens when the same crew must also maintain the old grid.
+
+Ao proposed the original five questions and selected the sixth from a discussion of regime shifts. The protocols, fixture, scripted model and comparison procedures are a public first edition developed from those questions. They are proposed methods; only the explicitly recorded synthetic reference and fixture checks have been executed in this edition.
