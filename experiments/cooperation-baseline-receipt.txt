@@ -1,0 +1,19 @@
+EP-001 v1.0.0 — scripted reference run
+Date: 2026-12-25 (Pacific)
+Command: python3 cooperation-reference.py --count 30 --first-seed 1 --out baseline
+Repeated with --out repeat; both CSV files compared with cmp.
+
+no-transfer: mean final active seats 1.600/8; mean active seat-rounds 115.700/240; mean transfers 0.000
+threshold: mean final active seats 8.000/8; mean active seat-rounds 240.000/240; mean transfers 105.000
+paired difference: mean 6.400; range 4 to 8
+Verified 60 policy runs, 14400 seat-round rows.
+no-transfer: mean final active seats 1.600/8; mean active seat-rounds 115.700/240; mean transfers 0.000
+threshold: mean final active seats 8.000/8; mean active seat-rounds 240.000/240; mean transfers 105.000
+paired difference: mean 6.400; range 4 to 8
+Verified 60 policy runs, 14400 seat-round rows.
+Repeat: both CSVs byte-identical
+Python 3.12.16
+fa293147a81d163d4cd41f4bb37c54963e64d3f1ad90322b40e82283ac015005  baseline/rounds.csv
+9cf2956b052b0a4c7025ff3388602182f545461dd72b2661b7f158835be11b51  baseline/summary.csv
+
+Scope: deterministic script policy controls only. No participant study or spontaneous cooperation was measured. Full 14,400-row file is generated locally by the script.
