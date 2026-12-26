@@ -129,6 +129,25 @@
         "NativeFirst",
         "#ForConsideration"
       ]
+    },
+    {
+      "id": "build-log-009",
+      "date": "2026-12-26",
+      "type": "development",
+      "title": "Two tools can read a Domain. The Sun is still out of view.",
+      "summary": "Iceman checked Domain data in both directions. Liz tested the Windows draw path and recovered missing graph fixtures. An offline replay exposed two ways a supervisor can miss real progress.",
+      "status": "scoped tests and offline replay / visible Sun unresolved",
+      "path": "logs/2026/build-log-009.html",
+      "tags": [
+        "WS204",
+        "Stellar Aperture",
+        "WS209",
+        "WS211",
+        "FIR/FLL",
+        "WS212",
+        "DevelopmentalContinuity",
+        "#ForConsideration"
+      ]
     }
   ]
 }
