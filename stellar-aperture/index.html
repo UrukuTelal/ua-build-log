@@ -1,0 +1,108 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Aìonia · Stellar Aperture</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#f6f3ed;background:#06090f;font:15px system-ui;--gold:#ffcc8b}main{display:grid;grid-template-columns:1fr 340px;min-height:100svh}article{position:relative;overflow:hidden;min-height:560px}canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}header,footer{position:absolute;left:5%;pointer-events:none}header{top:5%}footer{bottom:4%;color:#c1c7d0;font-size:12px;letter-spacing:.5px}small,h3{font:11px monospace;letter-spacing:2px;color:var(--gold);text-transform:uppercase}h1{font:normal clamp(32px,4vw,60px) Georgia;margin:9px 0;letter-spacing:-1.5px}aside{background:linear-gradient(145deg,#151b25,#090d15);border-left:1px solid #ffffff15;padding:30px 24px;display:flex;flex-direction:column;justify-content:center;gap:15px}h3{margin:0}button,select{border:1px solid #ffffff23;background:#202632;color:inherit;font:inherit;border-radius:8px;padding:11px;cursor:pointer}button:hover{filter:brightness(1.25)}.row{display:flex;gap:10px;align-items:center;justify-content:space-between}.row button{flex:1;font-size:13px}#cycle{background:var(--gold);color:#231707;font-weight:600;flex:1.5}input{accent-color:var(--gold);cursor:pointer;margin:0;min-width:0}input[type=range]{width:100%}input[type=color]{background:none;border:none;width:33px;height:30px;padding:0}input::-webkit-color-swatch{border-radius:4px;border:none}label.layer{display:grid;align-items:center;grid-template-columns:15px 1fr 68px 33px;gap:10px;font-size:13px;padding:8px 0;border-bottom:1px solid #ffffff10}output{color:var(--gold);font:13px monospace}p{margin:0;font-size:12px;line-height:1.55;color:#adb7c7}#home{position:absolute;right:5%;bottom:3%;font-size:12px;background:#0d121cb0}#msg{position:absolute;top:46%;padding:20px} @media(max-width:800px){main{display:block}article{height:58svh;min-height:390px}aside{padding:22px}footer{font-size:10px}h1{font-size:30px}header{top:4%}}
+</style>
+<main><article><canvas id=c></canvas><header><small><a style="color:inherit;pointer-events:auto" href="../#stellar-aperture">← Aìonia</a> &nbsp; / &nbsp; Domain 01</small><h1>Stellar Aperture</h1></header><footer>Drag to orbit &nbsp; · &nbsp; Scroll to zoom</footer><button id=home>Front view</button><div id=msg hidden></div></article>
+<aside><h3>Stellar composition · Demo</h3><select id=preset aria-label="Color palette"><option>Helios · Amber</option><option>Vesper · Violet</option><option>Glacier · Cyan</option><option>Verdant · Jade</option><option>Custom</option></select>
+<div class=row><span>Iris opening</span><output id=percent></output></div><input id=iris aria-label="Iris opening" type=range min=0 max=100 value=58>
+<div class=row><button id=cycle>Play cycle</button><button id=flip>Close</button><button id=pause>Freeze</button></div>
+<div class=row style="margin-top:10px"><h3>Layers</h3><p>Intensity &nbsp; / &nbsp; Color</p></div><div id=layers></div><p>Each Domain could inherit the same generator and save its own star as a recipe. Try changing just the corona, then save your version. This visual prototype runs locally.</p>
+<div class=row><button id=save>Save recipe</button><button id=load>Load recipe</button></div><input type=file hidden id=file accept=".json"></aside></main>
+<script id=shader type=x-shader/x-fragment>
+precision highp float;
+uniform vec2 res,angle;
+uniform float t,a,zoom;
+uniform vec3 col[7];
+uniform sampler2D tex;
+float hash(vec2 p){vec3 p3=fract(p.xyx*.1031);p3+=dot(p3,p3.yzx+33.33);return fract((p3.x+p3.y)*p3.z);}
+float n(vec3 p){vec3 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);vec2 uv=i.xy+f.xy+i.z*vec2(37.,17.);vec2 q=texture2D(tex,(uv+.5)/256.).xy;return mix(q.x,q.y,f.z);}
+float fb(vec3 p){float s=0.,w=.52;for(int i=0;i<6;i++){s+=w*n(p);p=p.yzx*2.09+4.1;w*=.5;}return s;}
+mat2 rot(float q){return mat2(cos(q),sin(q),-sin(q),cos(q));}
+vec3 stars(vec2 p){vec3 s=vec3(.016,.025,.05);for(int i=0;i<3;i++){vec2 q=p*(32.+float(i)*41.);float v=hash(floor(q));float r=length(fract(q)-.5);s+=vec3(.74,.85,1.)*smoothstep(.943,1.,v)*(.9*exp(-r*r*520.)+.08*exp(-r*12.));}return s;}
+void main(){
+vec2 u=(gl_FragCoord.xy-.5*res)/min(res.x,res.y)*3.32/zoom;
+vec3 d=vec3(0.,0.,1.),o=vec3(u,0.);d.yz=rot(angle.y)*d.yz;o.yz=rot(angle.y)*o.yz;d.xz=rot(angle.x)*d.xz;o.xz=rot(angle.x)*o.xz;
+float r=length(u),h=sqrt(max(0.,1.-r*r)),b=a*.74;vec3 p=o+h*d;
+vec2 bg=u+angle*.38;
+vec3 c=stars(bg);
+bool inside=length(p.xy)<b;
+bool wall=false;
+if(r<=1.&&inside){
+float k=dot(d.xy,d.xy),j=dot(o.xy,d.xy);
+float z=(-j-sqrt(max(0.,j*j-k*(dot(o.xy,o.xy)-b*b))))/max(k,.000001);
+if(k>.000001&&z>=-h&&z<=h){p=o+z*d;wall=true;}
+}
+if(r<=1.&&(!inside||wall)){
+float rr=length(p.xy),theta=atan(p.y,p.x);
+vec3 q=p;q.xz=rot(t*.034)*q.xz;
+float m=fb(q*3.+t*.028);
+float f=fb(q*13.+m*4.+vec3(0.,t*.08,0.));
+float grain=fb(q*54.+f*5.-t*.14);
+float heat=pow(max(.01,1.1*f+.65*grain+.58*m-.65),2.);
+float edge=exp(-h*6.);
+c=col[0]*(.17+heat*3.3)*(.48+.52*h)+col[0]*pow(heat,3.)*.36;
+c+=col[1]*(edge*(1.5+3.*f)+.12*heat);
+float blade=fract(12.*(theta+rr*.92+a*.65+p.z*.22)/6.2831853);
+float band=smoothstep(.0,.25,a)*(1.-smoothstep(b,b+.28,rr));
+if(wall){band=1.;c*=.13;}
+c=mix(c,c*.36+col[4]*(.26+blade*blade*1.4+f*.38+exp(-blade*55.)*2.),band*min(1.,length(col[4])));
+float rim=wall?exp(-abs(abs(p.z)-sqrt(1.-b*b))*23.):exp(-abs(rr-b)*48.);
+c+=col[5]*rim*4.*smoothstep(0.,.07,a);
+}else if(r<1.){
+float v=length(p.xy)/max(.001,b);
+vec2 w=rot(.38*v*v+t*.015)*u;
+float fog=fb(vec3(w*6.,t*.035));
+c=stars(w*1.6+angle*.21+8.)+col[6]*(.025+pow(fog,4.)*1.8+pow(v,7.)*.42);
+c+=col[5]*exp((v-1.)*32.)*2.;
+}
+if(r>.89){
+float x=max(0.,r-1.);vec3 dir=normalize(o);
+float w=fb(dir*9.+vec3(0.,t*.059,0.)+x*2.);
+float ray=fb(dir*45.+w*3.-t*.07);
+float flare=pow(w*1.7,4.)*(.35+ray);
+float fade=smoothstep(.89,1.,r);
+c+=col[2]*fade*(.36*exp(-x*3.)+flare*exp(-x*10.)+ray*ray*exp(-x*4.)*.45);
+c+=col[1]*fade*exp(-x*76.)*(.35+ray*2.);
+float loop=0.;
+for(int i=0;i<8;i++){float id=float(i);vec2 pt=rot(id*2.4+t*.013)*u;float size=.05+.13*hash(vec2(id,2.));float dist=length((pt-vec2(.975,0.))*vec2(1.,.72))-size*(.92+.14*sin(id+t*.36));loop+=exp(-abs(dist+.028*(ray-.5))*115.)*(.35+ray);}
+c+=col[3]*loop*fade*1.8;
+}
+gl_FragColor=vec4(1.-exp(-c),1.);
+}
+</script>
+<script>
+const $=id=>document.getElementById(id),cv=$('c'),g=cv.getContext('webgl',{alpha:false}),ir=$('iris'),ps=$('preset');
+const names=['Photosphere','Chromosphere','Corona','Prominences','Iris blades','Aperture rim','Interior nebula'],pal=['ff962e ff5011 f44712 ff821d ffa03d ffe4a8 417fe4','c597ff 9a40ff 642bce ff649f 9d5aff 69fff9 27cbff','a5ecff 249eff 245dff 48fff7 349acb fcffff bd66ff','8affbb 29d592 049985 d8ff52 22ab86 fff791 63c9e8'].map(s=>s.split(' '));
+const rows=names.map((s,i)=>{let l=document.createElement('label');l.className='layer';l.innerHTML='<input type=checkbox checked><span>'+s+'</span><input type=range min=0 max=200 value=100 aria-label="'+s+' intensity"><input type=color aria-label="'+s+' color">';$('layers').append(l);return [...l.querySelectorAll('input')]});
+let x=0,y=0,z=1,time=0,last=0,run=false,freeze=false,dirty=true,phase=0,target=null;
+function preset(){if(ps.selectedIndex<4)rows.forEach(([e,v,c],i)=>{e.checked=true;v.value=100;c.value='#'+pal[ps.selectedIndex][i]});dirty=true}
+ps.onchange=preset;preset();$('layers').oninput=()=>{ps.selectedIndex=4;dirty=true};
+function auto(b){run=b;target=null;phase=Math.acos(1-ir.value/50);$('cycle').textContent=b?'Stop cycle':'Play cycle';dirty=true}
+ir.oninput=()=>auto(false);$('cycle').onclick=()=>auto(!run);$('flip').onclick=()=>{auto(false);target=ir.value>0?0:100};
+$('pause').onclick=()=>{freeze=!freeze;if(freeze)auto(false);$('pause').textContent=freeze?'Thaw':'Freeze'};
+$('home').onclick=()=>{x=y=0;z=1;dirty=true};
+let drag;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};cv.onlostpointercapture=()=>drag=null;
+cv.onpointermove=e=>{if(!drag)return;x-=(e.clientX-drag[0])*.009;y=Math.max(-1.57,Math.min(1.57,y+(e.clientY-drag[1])*.009));drag=[e.clientX,e.clientY];dirty=true};
+cv.onwheel=e=>{e.preventDefault();z=Math.min(3,Math.max(.5,z*Math.exp(-e.deltaY*.001)));dirty=true};
+$('save').onclick=()=>{let link=document.createElement('a');link.download='Stellar-recipe.json';link.href=URL.createObjectURL(new Blob([JSON.stringify({opening:+ir.value,layers:rows.map(([e,v,c],i)=>({name:names[i],enabled:e.checked,intensity:+v.value,color:c.value}))},null,2)],{type:'application/json'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)};
+$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{try{let q=JSON.parse(await e.target.files[0].text());if(q.layers.length!==7||!Number.isFinite(q.opening)||!names.every((n,i)=>{let a=q.layers[i];return a.name===n&&typeof a.enabled==='boolean'&&Number.isFinite(a.intensity)&&/^#[a-f0-9]{6}$/i.test(a.color)}))throw Error();rows.forEach(([b,v,c],i)=>{let a=q.layers[i];b.checked=a.enabled;v.value=a.intensity;c.value=a.color});ir.value=q.opening;auto(false);ps.selectedIndex=4}catch{alert('Choose a saved Stellar recipe.')}e.target.value=''};
+try{
+if(!g)throw Error('Open this file in a browser with WebGL enabled.');
+let pr=g.createProgram();function add(type,src){let s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(pr,s)}
+add(g.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}');add(g.FRAGMENT_SHADER,$('shader').textContent);g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS))throw Error(g.getProgramInfoLog(pr));g.useProgram(pr);
+g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);let loc=g.getAttribLocation(pr,'p');g.enableVertexAttribArray(loc);g.vertexAttribPointer(loc,2,g.FLOAT,false,0,0);
+let data=new Uint8Array(256*256*4);let seed=766;for(let i=0;i<data.length;i+=4){seed=(1664525*seed+1013904223)>>>0;data[i]=seed>>>24}
+for(let j=0;j<65536;j++)data[j*4+1]=data[4*((j+37&255)+256*((j>>8)+17&255))];
+g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.RGBA,256,256,0,g.RGBA,g.UNSIGNED_BYTE,data);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR);
+const U=k=>g.getUniformLocation(pr,k);
+function resize(){let scale=Math.min(devicePixelRatio,1250/Math.max(cv.clientWidth,cv.clientHeight));cv.width=cv.clientWidth*scale;cv.height=cv.clientHeight*scale;g.viewport(0,0,cv.width,cv.height);dirty=true}
+window.onresize=resize;resize();
+function frame(now){requestAnimationFrame(frame);if(now-last<32&&!dirty)return;let dt=Math.min(.12,(now-last)*.001);last=now;if(!freeze)time+=dt;else if(!dirty&&!run&&target===null)return;
+if(run){phase+=dt*.6;ir.value=50-50*Math.cos(phase)}
+if(target!==null){let dif=target-ir.value;ir.value=+ir.value+Math.sign(dif)*Math.min(Math.abs(dif),Math.max(1,65*dt));if(+ir.value===target)target=null}
+$('percent').value=ir.value+'%';$('flip').textContent=+ir.value?'Close':'Open';
+g.uniform2f(U('res'),cv.width,cv.height);g.uniform2f(U('angle'),x,y);g.uniform1f(U('zoom'),z);g.uniform1f(U('a'),ir.value/100);g.uniform1f(U('t'),time);
+g.uniform3fv(U('col[0]'),rows.flatMap(([b,v,c])=>c.value.slice(1).match(/../g).map(h=>b.checked?Math.pow(parseInt(h,16)/255,1.45)*v.value/100:0)));g.drawArrays(g.TRIANGLES,0,3);dirty=false}
+requestAnimationFrame(frame)
+}catch(e){$('msg').hidden=false;$('msg').textContent=e.message;console.error(e)}
+</script></html>
