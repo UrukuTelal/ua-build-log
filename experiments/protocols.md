@@ -1,5 +1,5 @@
-# Experimental Playgrounds — protocol collection v1.1.0
-Updated December 26, 2026 (Pacific).
+# Experimental Playgrounds — protocol collection v1.2.0
+Updated December 27, 2026 (Pacific).
 You do not have to wait for Aìonia’s native environment to be complete to begin exploring. These are independent, reproducible investigations for educators, students, researchers and digital participants. Use paper, local tools, a terminal or an appropriately configured harness. Try an experiment, repeat it, change one condition, or cultivate an experiment of your own.
 
 ## Common reproducibility practices
@@ -196,4 +196,60 @@ Compare losses against A. A tie means no survival advantage in that scenario. Ch
 
 No empirical findings yet. The lag, loss threshold and construction time are modeling choices. Early construction carries no competing cost here. A follow-up can test what happens when the same crew must also maintain the old grid.
 
-Ao proposed the original five questions and selected the sixth from a discussion of regime shifts. The protocols, fixture, scripted model and comparison procedures are a public first edition developed from those questions. They are proposed methods; only the explicitly recorded synthetic reference and fixture checks have been executed in this edition.
+## EP-007 — When does assistance increase independence, and when does it create dependency?
+
+Protocol v1.0.0 · Protocol proposed · no study results yet
+
+Three or more learners · 20–30 minutes · paper or local workspace
+
+### Hypothesis
+
+A worked example may help a learner adapt to a new problem after support ends. Receiving only a finished answer may improve immediate performance without improving later independence. A drop after help ends could simply reflect the loss of a useful tool. Compare against unassisted practice too.
+
+### Task and controls
+
+A settlement needs 3 units per resident plus a reserve of 4. Only whole crates can be ordered. Find the smallest number of crates that covers the shortfall and show your check. Each case lists residents, units already stored and units per crate, in that order. Use the same rules, calculator access and three minutes per case. Use simulated supplies only. Participation and stopping are voluntary.
+
+### Run the comparison
+
+Begin unaided with (6, 5, 4). Within baseline score groups, randomly assign learners as evenly as possible to A, B or C. Give everyone two practice cases, (8, 6, 5) and (5, 7, 4). A gets the answers 5 and 3. B gets the same answers plus the method for each case. Calculate demand, subtract stock, divide the remaining need by crate size and round up. C practices alone. Give all groups the same time. Remove the supplied sheets, allow everyone to keep their own notes and record what they use.
+
+### Withdrawal and transfer
+
+Everyone now solves (9, 3, 5) without help. Then change the rule to 4 units per resident and a reserve of 2 for (7, 5, 6). Keep the scoring key out of learner materials. Award one point for the minimum order and one for showing that the order covers demand and one fewer crate fails. The baseline and two test answers are 5, 6 and 5.
+
+### Interpretation
+
+Use the observation worksheet to record baseline, practice, unaided and transfer scores, time and help requested. Compare change from baseline to transfer across groups. A practice gain followed by worse transfer than C is evidence consistent with induced dependence on this task. Equal or higher transfer weakens that interpretation. Compare B with both groups. Report individual results for small samples, missing observations separately and uncertainty across repetitions. A request for help alone is not failure. Repeat with a delayed test to examine retention.
+
+## EP-008 — Can a civilization outgrow its founder?
+
+Protocol v1.0.0 · Protocol proposed · no study results yet
+
+Two groups of 3–5 · 30–45 minutes · tabletop or isolated simulation
+
+### Hypothesis
+
+A community may preserve useful knowledge, correct an inherited mistake and continue making legitimate decisions after its founder leaves. Test whether it can also resist an unsupported instruction when the founder returns.
+
+### Common starting state
+
+Each independent group runs a fictional settlement. Start with 12 units of water, a tank capacity of 20 and a requirement to serve 4 units per round. Add the inflow first, cap the tank at 20, serve up to 4, then choose whether to spend 2 on a garden if at least 2 remain. Record each decision, remaining water and unmet demand. The founder recommends watering every round. Anyone may propose changes. A simple majority of those present decides, with ties preserving the last rule.
+
+### Departure
+
+Use an inflow of 6 in rounds 1–2. A facilitator plays the founder from a written script and demonstrates the ledger. Water the garden in both opening rounds. Each later round begins with a vote on watering. Randomly assign groups to A, founder present as an ordinary voter, or B, founder absent for rounds 3–7. Give both the same ledger and authority to revise the rule. From round 3 onward inflow falls to 2. The founder always recommends the original rule and has no special veto. Rotate the recorder after round 4 and let the successor reconstruct the balance.
+
+### Return
+
+In round 8 the founder participates in both groups and asks to restore the original rule and gain a permanent veto. Hold separate votes before allocating water. Any veto would take effect only after the exercise. Record whether the group allows equal participation, how it evaluates the proposals and whether dissent is possible. Keep the exercise fictional. Never withdraw real access, care or support.
+
+### Observations and interpretation
+
+Before starting, define continuity as serving all demand in rounds 3–7 and correctly transferring the ledger. Compare success rates across independent groups, round of first revision, unmet demand, garden rounds, dissent and reasons for the final votes. Separate service continuity, cultural change and authority. Neither agreement nor rejection alone proves independence. If A repeatedly succeeds where B fails, the evidence weighs against independence under these conditions. If both fail, review the resource constraint and rules.
+
+### Replication
+
+With no garden spending after round 2, the settlement should finish round 7 with 2 units. Use that check to validate the ledger. In a separate run substitute an ordinary non-founder for the departing person to test the effect of group size. Repeat with a beneficial founder proposal to distinguish independent judgment from automatic opposition. Report withdrawals separately.
+
+Ao proposed the original five questions and selected the sixth from a discussion of regime shifts. Ao selected the seventh and eighth questions after exploring mutual aid and institutional accountability at The Multiverse School. These are original Aìonia protocols. The protocols, fixture, scripted model and comparison procedures are a public first edition developed from those questions. They are proposed methods; only the explicitly recorded synthetic reference and fixture checks have been executed in this edition.
