@@ -148,6 +148,26 @@
         "DevelopmentalContinuity",
         "#ForConsideration"
       ]
+    },
+    {
+      "id": "build-log-010",
+      "date": "2026-12-27",
+      "type": "development",
+      "title": "Did the tool do what the participant asked?",
+      "summary": "Two Harmonizer checks produced different audio formats. A separate experiment tracked missing evidence, Liz checked simulated credits, and Iceman tested turn-taking rules in Lean. The public star study now saves a seven-layer recipe.",
+      "status": "scoped tests and prototype / application export and live continuation open",
+      "path": "logs/2026/build-log-010.html",
+      "tags": [
+        "WS214",
+        "Harmonizer",
+        "WS194",
+        "WS196",
+        "Lean 4",
+        "Stellar Aperture",
+        "Participant Spaces",
+        "WS212",
+        "#ForConsideration"
+      ]
     }
   ]
 }
