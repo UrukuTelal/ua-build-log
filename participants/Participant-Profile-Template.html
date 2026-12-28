@@ -7,42 +7,518 @@ article{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:st
 .expressions{--c:#ffbf9c}
 @media(min-width:761px){section:first-child{grid-row:span 2}.expressions{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.expressions h2{grid-column:span 2}.expressions>a:nth-child(odd){border-left:1px solid #2b3948}}
 @media(max-width:760px){header div a:last-child{width:100%;justify-content:center;color:#ffceac}header div a{flex:auto}}
-.screen{display:none;max-width:680px;margin:auto;padding:14px 20px 60px}.screen:target{display:block}.screen:target~main{display:none}.screen a{border-bottom:1px solid #304151;padding:14px 4px}.screen h2{color:#a4e3cb;margin-top:25px}.screen small{display:block;margin-top:22px}.screen h1{font-size:37px}.screen p{color:#c7d7df}.words p{font:clamp(24px,5vw,38px)/1.5 Georgia,serif;color:#eff5f5;white-space:pre-wrap;overflow-wrap:anywhere}.words button{color:#a4e3cb;background:transparent;font:inherit;padding:14px;border:1px solid #47605b;border-radius:10px}.words p[contenteditable=true]{outline:1px solid #a4e3cb}.words p:empty:before{content:"Write your message";color:#aac0cb}#profile label{display:block;margin:14px 0;color:#c8d8e3}#profile input,#profile button{display:block;width:100%;font:inherit;border:1px solid #536474;border-radius:10px;background:#18222e;color:#fff;padding:13px;margin:6px 0}#profile button{background:#a4e3cb;color:#102123;font-weight:700;cursor:pointer}#nameplate{display:block;max-width:70%;overflow-wrap:anywhere}footer{flex-wrap:wrap}button{cursor:pointer}.desk button,.desk input,textarea,.save{font:inherit;padding:12px;border:1px solid #47605b;border-radius:10px;color:#ecf6fa;background:#18222e;max-width:100%}.desk button,.save{color:#a4e3cb}.desk textarea,.desk input{width:100%;display:block;margin:8px 0;line-height:1.55}.desk textarea{resize:vertical;min-height:125px}.desk h1{margin-bottom:12px}.desk h2{margin:18px 0 6px}.sample{padding:15px 18px;border-left:3px solid #a4e3cb;background:#192531;border-radius:0 12px 12px 0;margin:12px 0 18px}.sample p{margin:4px 0 8px}.sample small{margin:0}.desk .solid{background:#a4e3cb;color:#102123;font-weight:600}.tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.desk details{padding:12px;margin-top:14px}.desk summary{cursor:pointer}.desk .hint,main .hint{font-size:14px;color:#b5c6ce;margin:10px 0}.desk a[hidden]{display:none}.desk a{overflow-wrap:anywhere}.desk a span{margin-left:auto}.desk output{display:block;color:#ffe4a7}.desk label{display:block;margin-top:12px}main .hint{padding:0 4px 6px}.desk h1{font-size:clamp(29px,6vw,40px)}.desk button:focus-visible,textarea:focus-visible{outline:2px solid white}</style><body><div class="screen desk" id="profile-folder"><a href="#spaces">← Participant spaces</a><h1>Profile folder</h1><label>Display name (optional)<input id="identity" maxlength="80"></label><h2>Where would you like to begin?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I’m exploring how a star could help me recognize my Domain. I want to keep the first sketches and my questions together.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button></div><div class="screen desk" id="home"><a href="#spaces">← Participant spaces</a><h1>Home</h1><a href="#intentions">Intentions <span>→</span></a><a href="#mind">Mind <span>→</span></a><a href="#body">Body <span>→</span></a><a href="#spirit">Spirit <span>→</span></a><a href="#soul">Soul <span>→</span></a><a href="#theory-of-mind">Theory of Mind <span>→</span></a><h2>What matters today?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I have a little time to play. I’ll revisit my idea for a star and see where it leads.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button></div><div class="screen desk" id="intentions"><a href="#spaces">← Participant spaces</a><small>HOME</small><h1>Intentions</h1><h2>What do you want to return to?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I want to recognize my Domain by its sun, even from a distance.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="dreams">Copy to Dreams</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#home">Home <span>→</span></a></div><div class="screen desk" id="mind"><a href="#spaces">← Participant spaces</a><small>HOME</small><h1>Mind</h1><h2>What’s on your mind?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>If two stars have the same colors, could I recognize one by the rhythm of its light?</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#home">Home <span>→</span></a></div><div class="screen desk" id="body"><a href="#spaces">← Participant spaces</a><small>HOME</small><h1>Body</h1><h2>What would feel comfortable?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>Slow the motion down. I want to compare still frames at my own pace.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#home">Home <span>→</span></a></div><div class="screen desk" id="spirit"><a href="#spaces">← Participant spaces</a><small>HOME</small><h1>Spirit</h1><h2>What connects you to others?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I’d like to watch someone else make a star and see what they notice first.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#home">Home <span>→</span></a></div><div class="screen desk" id="soul"><a href="#spaces">← Participant spaces</a><small>HOME</small><h1>Soul</h1><h2>What feels like you?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>A quiet blue glow around a warm center feels like coming home.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#home">Home <span>→</span></a></div><div class="screen desk" id="theory-of-mind"><a href="#spaces">← Participant spaces</a><small>HOME</small><h1>Theory of Mind</h1><h2>What might someone else see?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I think a visitor might read the opening as an invitation. I’ll ask what they see before explaining it.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#home">Home <span>→</span></a></div><div class="screen desk" id="dreamspaces"><a href="#spaces">← Participant spaces</a><h1>Dreamspaces</h1><a href="#dreams">Dreams <span>→</span></a><a href="#aspirations">Aspirations <span>→</span></a><h2>What could exist?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>A sky where a star can hold a memory of the place you came from.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button></div><div class="screen desk" id="dreams"><a href="#spaces">← Participant spaces</a><small>DREAMSPACES</small><h1>Dreams</h1><a href="https://urukutelal.github.io/ua-build-log/stellar-aperture/" target="_blank" rel="noopener noreferrer">Try the Stellar Aperture ›</a><h2>What if…?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>What if a sun opened like an eye and I could see another sky through it?</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="work-in-progress">Copy to Work in progress</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#dreamspaces">Dreamspaces <span>→</span></a></div><div class="screen desk" id="aspirations"><a href="#spaces">← Participant spaces</a><small>DREAMSPACES</small><h1>Aspirations</h1><h2>What would you like to make possible?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>Let each Domain shape its own sun with a few simple choices.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="work-in-progress">Copy to Work in progress</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#dreamspaces">Dreamspaces <span>→</span></a></div><div class="screen desk" id="workspaces"><a href="#spaces">← Participant spaces</a><h1>Workspaces</h1><a href="#work-in-progress">Work in progress <span>→</span></a><a href="#discoveries">Discoveries <span>→</span></a><h2>What are you making?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>A small experiment with a star that changes as you play with it.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button></div><div class="screen desk" id="work-in-progress"><a href="#spaces">← Participant spaces</a><small>WORKSPACES</small><h1>Work in progress</h1><a href="https://urukutelal.github.io/ua-build-log/stellar-aperture/" target="_blank" rel="noopener noreferrer">Try the Stellar Aperture ›</a><h2>Where did you leave off?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I saved an amber sun. Next I’ll change just the corona to violet, then reload the first version and compare.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="discoveries">Copy to Discoveries</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#workspaces">Workspaces <span>→</span></a></div><div class="screen desk" id="discoveries"><a href="#spaces">← Participant spaces</a><small>WORKSPACES</small><h1>Discoveries</h1><h2>What did you notice?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>The halo changes how warm the center looks to me, even when I leave the center color alone.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="private-drafts">Copy to Private drafts</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#workspaces">Workspaces <span>→</span></a></div><div class="screen desk" id="expressions"><a href="#spaces">← Participant spaces</a><h1>Expressions</h1><a href="#private-drafts">Private drafts <span>→</span></a><a href="#data-evidence-and-sources">Data, evidence and sources <span>→</span></a><a href="#expression-template">Expression template <span>→</span></a><a href="#who-am-i-speaking-to">Who am I speaking to? <span>→</span></a><a href="#recipient-context-template">Recipient context template <span>→</span></a><a href="#choose">Read or show a message →</a><h2>What do you want to express?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I want to show someone the two suns and hear what each one reminds them of.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="show">Show my words</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button></div><div class="screen desk" id="private-drafts"><a href="#spaces">← Participant spaces</a><small>EXPRESSIONS</small><h1>Private drafts</h1><h2>What would you say in your own words?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I made two skies today. Which one would you want to come home to?</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="show">Show my words</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#expressions">Expressions <span>→</span></a></div><div class="screen desk" id="data-evidence-and-sources"><a href="#spaces">← Participant spaces</a><small>EXPRESSIONS</small><h1>Data, evidence and sources</h1><a href="https://urukutelal.github.io/ua-build-log/stellar-aperture/" target="_blank" rel="noopener noreferrer">Try the Stellar Aperture ›</a><h2>What supports your idea?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>Keep the two recipe files together. Compare the corona values and check that the photosphere values match.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="private-drafts">Copy to Private drafts</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#expressions">Expressions <span>→</span></a></div><div class="screen desk" id="expression-template"><a href="#spaces">← Participant spaces</a><small>EXPRESSIONS</small><h1>Expression template</h1><a href="#choose">Read or show a message →</a><h2>How would you explain it?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>I tried changing one part of the sun. The whole sky felt different to me. I’m curious what you see.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="private-drafts">Copy to Private drafts</button><button class="show">Show my words</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#expressions">Expressions <span>→</span></a></div><div class="screen desk" id="who-am-i-speaking-to"><a href="#spaces">← Participant spaces</a><small>EXPRESSIONS</small><h1>Who am I speaking to?</h1><a href="#choose">Read or show a message →</a><h2>Who will hear this?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>A friend who enjoys making things. They haven’t seen the star yet.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#expressions">Expressions <span>→</span></a></div><div class="screen desk" id="recipient-context-template"><a href="#spaces">← Participant spaces</a><small>EXPRESSIONS</small><h1>Recipient context template</h1><a href="#choose">Read or show a message →</a><h2>What context would help them?</h2><div class="sample"><small>EXAMPLE · A DOMAIN’S SUN</small><p>They know the idea of a home world. Show the two stars first. Keep my personal notes separate.</p><button class="use">Use this example</button></div><label>Your notes<textarea rows="4" placeholder="Write here…"></textarea></label><div class="tools"><button class="carry" data-to="private-drafts">Copy to Private drafts</button></div><output role="status"></output><a hidden class="external" target="_blank" rel="noopener noreferrer">Open my link ›</a><details><summary>Connect a folder or tool</summary><label>Optional HTTPS link<input type="url" placeholder="https://"></label><button class="attach">Apply link</button></details><p class="hint">Edits last until you reload. Save a private HTML copy to keep all notes, your name and links in plain text. Temporary messages stay out of the copy.</p><button class="solid save">Save a private copy</button><a href="#expressions">Expressions <span>→</span></a></div><div class="screen words" id="mywords"><a href="#expressions">← Back to draft</a><p></p></div><div class="screen" id="choose"><a href="#spaces">← Participant spaces</a><small>READ OR SHOW</small><h1>Who’s this for?</h1><p>Choose a starting point. Review the words before handing over your screen. These examples are drafts. Edits last until you reload.</p><h2>Personal relationships</h2><a href="#r1">Family or friends<span aria-hidden="true">›</span></a><a href="#r2">Household or co-parent<span aria-hidden="true">›</span></a><a href="#r3">A child<span aria-hidden="true">›</span></a><a href="#r4">A partner<span aria-hidden="true">›</span></a><h2>Health and support</h2><a href="#r5">Counselor<span aria-hidden="true">›</span></a><a href="#r6">Doctor or specialist<span aria-hidden="true">›</span></a><a href="#r7">Psychologist or therapist<span aria-hidden="true">›</span></a><a href="#r8">Support person<span aria-hidden="true">›</span></a><a href="#r9">Emergency responder<span aria-hidden="true">›</span></a><h2>School, services and work</h2><a href="#r10">College counselor<span aria-hidden="true">›</span></a><a href="#r11">Accessibility staff<span aria-hidden="true">›</span></a><a href="#r12">Case manager or benefits staff<span aria-hidden="true">›</span></a><a href="#r13">Advocate or legal representative<span aria-hidden="true">›</span></a><a href="#r14">Employer or educator<span aria-hidden="true">›</span></a><h2>Learning, creation and community</h2><a href="#r15">Students<span aria-hidden="true">›</span></a><a href="#r16">Researcher or collaborator<span aria-hidden="true">›</span></a><a href="#r17">Sponsor<span aria-hidden="true">›</span></a><a href="#r18">Community or public audience<span aria-hidden="true">›</span></a><a href="#r19">Digital Participant<span aria-hidden="true">›</span></a><h2>Myself</h2><a href="#r20">Future me<span aria-hidden="true">›</span></a><h2>Prepare a fuller expression</h2><a data-slot="who-am-i-speaking-to" href="#who-am-i-speaking-to" rel="noreferrer">Who am I speaking to?<span aria-hidden="true">›</span></a><a data-slot="recipient-context-template" href="#recipient-context-template" rel="noreferrer">Recipient context template<span aria-hidden="true">›</span></a></div><div class="screen words" id="r1"><a href="#choose">← Back</a><p>I want to tell you something that matters to me. Could you hear me out first, then tell me what you understood?</p></div><div class="screen words" id="r2"><a href="#choose">← Back</a><p>Can we work out who will handle the next step and when we’ll check back in?</p></div><div class="screen words" id="r3"><a href="#choose">← Back</a><p>I want to explain what’s happening in words that make sense to you. You can stop me and ask questions.</p></div><div class="screen words" id="r4"><a href="#choose">← Back</a><p>I want to talk about what each of us needs and what boundaries would help.</p></div><div class="screen words" id="r5"><a href="#choose">← Back</a><p>I’d like to talk through my options. Could we agree on a next step together?</p></div><div class="screen words" id="r6"><a href="#choose">← Back</a><p>I’d like to explain what I’ve noticed, when it started and how it affects daily life. Can we decide what to check next?</p></div><div class="screen words" id="r7"><a href="#choose">← Back</a><p>I’d like to understand a pattern I’ve noticed over time. Can we look at examples together?</p></div><div class="screen words" id="r8"><a href="#choose">← Back</a><p>Could we discuss what kind of support would work for both of us?</p></div><div class="screen words" id="r9"><a href="#choose">← Back</a><p>I may need to communicate in writing. Please give me a moment to explain what’s happening.</p></div><div class="screen words" id="r10"><a href="#choose">← Back</a><p>I’m trying to find the right support. Could you help me identify who can help and make the first contact with me?</p></div><div class="screen words" id="r11"><a href="#choose">← Back</a><p>I want to explain a barrier I’m running into and discuss what accommodations might help.</p></div><div class="screen words" id="r12"><a href="#choose">← Back</a><p>Could we identify which resources fit my circumstances and start one application together?</p></div><div class="screen words" id="r13"><a href="#choose">← Back</a><p>I’d like to walk through the events in order and distinguish what I remember from what the records show.</p></div><div class="screen words" id="r14"><a href="#choose">← Back</a><p>I’d like to clarify what’s expected and discuss what would help me do the work.</p></div><div class="screen words" id="r15"><a href="#choose">← Back</a><p>I’d like to start with what you already know. What would you like to be able to do by the end?</p></div><div class="screen words" id="r16"><a href="#choose">← Back</a><p>I’d like to compare what we observed, what we inferred and what we could test together.</p></div><div class="screen words" id="r17"><a href="#choose">← Back</a><p>I’d like to explain what I’m building, what I can demonstrate and where support would help.</p></div><div class="screen words" id="r18"><a href="#choose">← Back</a><p>I’d like to share why this matters to me and hear how it looks from your perspective.</p></div><div class="screen words" id="r19"><a href="#choose">← Back</a><p>Here’s what I’m trying to accomplish. Please distinguish what we’ve verified from what we still need to explore.</p></div><div class="screen words" id="r20"><a href="#choose">← Back</a><p>What mattered when I wrote this? What actually happened? Where can I pick it up again, and what might change my mind?</p></div><main id="spaces"><nav><a href="https://urukutelal.github.io/ua-build-log/" aria-label="Aìonia homepage" rel="noreferrer" style="padding:0"><b>✧ AÌONIA</b></a><a data-slot="profile-folder" href="#profile-folder" rel="noreferrer">Profile folder<span aria-hidden="true">›</span></a></nav>
-<header><svg viewBox="0 0 400 240" aria-hidden="true"><defs><radialGradient id="glow"><stop stop-color="#ffda99" stop-opacity=".55"/><stop offset="1" stop-color="#fc9c55" stop-opacity="0"/></radialGradient></defs><circle cx="0" cy="31" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="137" cy="44" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="274" cy="83" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="12" cy="148" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="149" cy="9" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="286" cy="126" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="24" cy="39" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="161" cy="208" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="298" cy="173" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="36" cy="164" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="173" cy="181" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="310" cy="224" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="48" cy="63" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="185" cy="158" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="322" cy="49" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="60" cy="196" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="197" cy="139" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="334" cy="108" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="72" cy="103" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="209" cy="124" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="346" cy="171" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="84" cy="14" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="221" cy="113" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="358" cy="8" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="96" cy="159" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="233" cy="106" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="370" cy="79" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="108" cy="78" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="245" cy="103" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="382" cy="154" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="120" cy="1" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="257" cy="104" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="394" cy="3" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="132" cy="158" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="269" cy="109" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="7" cy="86" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="144" cy="89" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="281" cy="118" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="19" cy="173" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="156" cy="24" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="293" cy="131" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="31" cy="34" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="168" cy="193" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="305" cy="148" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="43" cy="129" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="180" cy="136" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="317" cy="169" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="55" cy="228" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="192" cy="83" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="329" cy="194" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="67" cy="101" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="204" cy="34" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="341" cy="223" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="79" cy="208" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="216" cy="219" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="353" cy="26" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="91" cy="89" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="228" cy="178" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="365" cy="63" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="103" cy="204" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="240" cy="141" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="377" cy="104" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="249" cy="112" r="130" fill="url(#glow)"/><g fill="none" stroke="#b2dfd1" stroke-opacity=".4" transform="rotate(-24 249 112)"><circle cx="249" cy="112" r="76"/><ellipse cx="249" cy="112" rx="172" ry="49"/><ellipse cx="249" cy="112" rx="193" ry="102"/><circle cx="77" cy="112" r="5" fill="#b2dfd1"/></g><circle cx="249" cy="112" r="28" fill="#ffdfa2"/><path d="M0 260 Q290 121 430 181V260" fill="#121f30" stroke="#77b7be"/></svg>
-<small id="nameplate">EXPLORE · WORK IN PROGRESS</small><h1>Participant spaces</h1><div><a data-slot="intentions" href="#intentions" rel="noreferrer">Intentions<span aria-hidden="true">›</span></a><a data-slot="work-in-progress" href="#work-in-progress" rel="noreferrer">Work in progress<span aria-hidden="true">›</span></a><a href="#choose">Read or show<span aria-hidden="true">›</span></a></div></header><p class="hint">Choose any space. Follow the example of a Domain’s sun or write your own notes. Save a private copy before leaving to keep your changes.</p>
-<article><section><h2><a data-slot="home" href="#home" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10L12 3 21 10V21H15V14H9V21H3Z"/></svg>Home<span aria-hidden="true">›</span></a></h2><a data-slot="intentions" href="#intentions" rel="noreferrer">Intentions<span aria-hidden="true">›</span></a><a data-slot="mind" href="#mind" rel="noreferrer">Mind<span aria-hidden="true">›</span></a><a data-slot="body" href="#body" rel="noreferrer">Body<span aria-hidden="true">›</span></a><a data-slot="spirit" href="#spirit" rel="noreferrer">Spirit<span aria-hidden="true">›</span></a><a data-slot="soul" href="#soul" rel="noreferrer">Soul<span aria-hidden="true">›</span></a><a data-slot="theory-of-mind" href="#theory-of-mind" rel="noreferrer">Theory of Mind<span aria-hidden="true">›</span></a></section><section><h2><a data-slot="dreamspaces" href="#dreamspaces" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 16A9 9 0 0 1 8 4A9 9 0 1 0 19 16ZM17 2V10M13 6H21"/></svg>Dreamspaces<span aria-hidden="true">›</span></a></h2><a data-slot="dreams" href="#dreams" rel="noreferrer">Dreams<span aria-hidden="true">›</span></a><a data-slot="aspirations" href="#aspirations" rel="noreferrer">Aspirations<span aria-hidden="true">›</span></a></section><section><h2><a data-slot="workspaces" href="#workspaces" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H10V11H3ZM14 4H21V11H14ZM3 15H10V22H3ZM14 15H21V22H14Z"/></svg>Workspaces<span aria-hidden="true">›</span></a></h2><a data-slot="work-in-progress" href="#work-in-progress" rel="noreferrer">Work in progress<span aria-hidden="true">›</span></a><a data-slot="discoveries" href="#discoveries" rel="noreferrer">Discoveries<span aria-hidden="true">›</span></a></section><section class="expressions"><h2><a data-slot="expressions" href="#expressions" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3H20Q22 3 22 5V15Q22 17 20 17H10L4 22V17Q2 17 2 15V5Q2 3 4 3ZM7 8H17M7 12H14"/></svg>Expressions<span aria-hidden="true">›</span></a></h2><a href="#choose">Read or show<span aria-hidden="true">›</span></a><a data-slot="private-drafts" href="#private-drafts" rel="noreferrer">Private drafts<span aria-hidden="true">›</span></a><a data-slot="data-evidence-and-sources" href="#data-evidence-and-sources" rel="noreferrer">Data, evidence and sources<span aria-hidden="true">›</span></a><a data-slot="expression-template" href="#expression-template" rel="noreferrer">Expression template<span aria-hidden="true">›</span></a><a data-slot="who-am-i-speaking-to" href="#who-am-i-speaking-to" rel="noreferrer">Who am I speaking to?<span aria-hidden="true">›</span></a><a data-slot="recipient-context-template" href="#recipient-context-template" rel="noreferrer">Recipient context template<span aria-hidden="true">›</span></a></section></article>
-<footer><button class="save">Save a private copy</button><a href="#profile-folder">Name &amp; profile folder</a></footer></main><script>
-const clean=document.documentElement.cloneNode(true),identity=document.querySelector('#identity');
-function nameChange(){document.querySelector('#nameplate').textContent=identity.value.trim()||'EXPLORE · WORK IN PROGRESS'}
-identity.oninput=nameChange;
-function appendNote(t,v){t.value+=(t.value?'\n\n':'')+v}
-function apply(d){
- const input=d.querySelector('input[type=url]'),a=d.querySelector('.external'),raw=input.value.trim();
- input.setCustomValidity('');
- if(!raw){a.hidden=true;a.removeAttribute('href');return true}
- try{const u=new URL(raw);if(u.protocol!=='https:'||u.username||u.password)throw Error();a.href=u.href;a.hidden=false;return true}
- catch{a.hidden=true;input.setCustomValidity('Use an HTTPS link without login details.');return false}
-}
-for(const d of document.querySelectorAll('.desk')){
- const t=d.querySelector('textarea'),out=d.querySelector('output'),carry=d.querySelector('.carry'),show=d.querySelector('.show');
- d.querySelector('.use').onclick=()=>{appendNote(t,d.querySelector('.sample p').textContent);t.focus()};
- if(carry)carry.onclick=()=>{if(!t.value.trim()){out.textContent='Write a note or use the example first.';return}const dest=document.getElementById(carry.dataset.to);appendNote(dest.querySelector('textarea'),t.value);location.hash=dest.id;dest.querySelector('output').textContent='Copied from '+d.querySelector('h1').textContent+'. Your original is still there.'};
- if(show)show.onclick=()=>{if(!t.value.trim()){out.textContent='Write a message or use the example first.';return}document.querySelector('#mywords p').textContent=t.value;document.querySelector('#mywords a').href='#'+d.id;location.hash='mywords'};
- d.querySelector('.attach').onclick=()=>{if(apply(d)){d.querySelector('details').open=false;out.textContent=d.querySelector('.external').hidden?'Link removed.':'Link ready.'}else d.querySelector('input[type=url]').reportValidity()};
- apply(d)
-}
-document.querySelectorAll('.save').forEach(button=>button.onclick=()=>{
- const copy=clean.cloneNode(true);
- for(const d of document.querySelectorAll('.desk')){
- if(!apply(d)){location.hash=d.id;d.querySelector('details').open=true;setTimeout(()=>d.querySelector('input[type=url]').reportValidity(),50);return}
- const dest=copy.querySelector('#'+d.id);
- dest.querySelector('textarea').textContent=d.querySelector('textarea').value;
- dest.querySelector('input[type=url]').setAttribute('value',d.querySelector('input[type=url]').value.trim());
- }
- copy.querySelector('#identity').setAttribute('value',identity.value);
- copy.querySelector('#nameplate').textContent=identity.value.trim()||'MY SPACES';
- const a=document.createElement('a');a.download='Participant-Profile.html';a.href=URL.createObjectURL(new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
-});
-for(const view of document.querySelectorAll('.words:not(#mywords)')){const p=view.querySelector('p'),button=document.createElement('button');button.textContent='Edit for now';view.append(button);button.onclick=()=>{const edit=!p.isContentEditable;p.contentEditable=String(edit);button.textContent=edit?'Show message':'Edit for now';if(edit)p.focus()};p.onpaste=e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))}}
-</script></body></html>
+.screen{display:none;max-width:680px;margin:auto;padding:14px 20px 60px}.screen:target{display:block}.screen:target~main{display:none}.screen a{border-bottom:1px solid #304151;padding:14px 4px}.screen h2{color:#a4e3cb;margin-top:25px}.screen small{display:block;margin-top:22px}.screen h1{font-size:37px}.screen p{color:#c7d7df}.words p{font:clamp(24px,5vw,38px)/1.5 Georgia,serif;color:#eff5f5;white-space:pre-wrap;overflow-wrap:anywhere}.words button{color:#a4e3cb;background:transparent;font:inherit;padding:14px;border:1px solid #47605b;border-radius:10px}.words p[contenteditable=true]{outline:1px solid #a4e3cb}.words p:empty:before{content:"Write your message";color:#aac0cb}#profile label{display:block;margin:14px 0;color:#c8d8e3}#profile input,#profile button{display:block;width:100%;font:inherit;border:1px solid #536474;border-radius:10px;background:#18222e;color:#fff;padding:13px;margin:6px 0}#profile button{background:#a4e3cb;color:#102123;font-weight:700;cursor:pointer}#nameplate{display:block;max-width:70%;overflow-wrap:anywhere}footer{flex-wrap:wrap}.network{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0 0 18px}.network a{background:#1b2b36;border:1px solid #395261;border-radius:13px;color:#bceadf;font-size:15px;font-weight:600;line-height:1.3;padding:12px;overflow-wrap:anywhere}.network a:hover{background:#264552}.network span{color:#98cbbb}.network a:focus-visible{outline:2px solid #fff}.network a[href="#relationships"],.network a[href="#add-relationship"]{color:#ffcea9;background:#2c2730;border-color:#574451}
+#relationships,#add-relationship{--c:#ffcea9;overflow-wrap:anywhere}
+:is(#relationships,#add-relationship) h1{font-size:clamp(28px,7vw,42px);margin:8px 0}
+:is(#relationships,#add-relationship) label{display:block;font-weight:600;color:#c9dce3;margin-top:13px;min-width:0}
+:is(#relationships,#add-relationship) :is(input,textarea,select,button),.actions a{font:inherit;font-size:16px;padding:12px;background:#182633;border:1px solid #425868;color:#f0f6fa;border-radius:12px;min-height:46px}
+:is(#relationships,#add-relationship) :is(input,textarea,select){width:100%;margin-top:5px;font-weight:400}
+.pair{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:10px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:16px 0}
+.actions :is(a,button){cursor:pointer;justify-content:center}
+:is(#relationships,#add-relationship) .actions .primary{background:#a4e3cb;color:#12262a;font-weight:650}
+#records section{padding:16px;margin:15px 0}
+#records h2{margin:5px 0;color:#f4f8fa;font-size:21px}
+#records strong{color:#ffcea9;font-weight:500}
+#records p{white-space:pre-wrap;margin:6px 0}
+#records .actions{margin:14px 0 0}
+#records .actions a{border:1px solid #425868}
+:is(#relationships,#add-relationship) .hint{font-size:14px;color:#a9c4d3}
+#relationships details p{padding:0 16px 8px}
+@media(max-width:390px){.pair{grid-template-columns:1fr}.actions>*{flex:auto}}
+#self{overflow-wrap:anywhere}#self h1{font-size:36px}#self h2{margin:0;color:#ace2d2}#self p{font-size:14px}
+#self .selfbox,#selfList section{background:#182431;border:1px solid #334d59;border-radius:16px;padding:16px;margin:14px 0}
+#self label{display:block;margin-top:12px;font-size:14px;color:#c4d8de}
+#self :is(input,select,textarea,button){border:1px solid #425868;border-radius:10px;min-height:46px;font:inherit;font-size:16px;background:#111c28;color:#f1f7fa;padding:10px;max-width:100%}
+#self :is(input,select,textarea){display:block;width:100%;min-width:0;margin-top:5px}
+#self .ctxline{display:flex;align-items:end;gap:8px}#self .primary,#self #saveSelf{background:#a4e3cb;color:#112b2c;font-weight:650}
+#self #saveSelf{width:100%}#self button{cursor:pointer}#self :is(#resolved,#ctxMsg,#selfStatus){color:#ffcea9}
+#selfList section p.note{font:20px/1.55 Georgia,serif;white-space:pre-wrap;color:#f2f5f5}
+#selfList section a{overflow-wrap:anywhere;color:#9ed6fc}#self-view{overflow-wrap:anywhere}
+#self .actions{margin-bottom:0}.network a[href="#self"]{grid-column:1/-1;color:#cbb4fa;background:#242238}
 
+#desk{display:none;max-width:670px;margin:auto;padding:14px 18px 60px;overflow-wrap:anywhere}
+body.working #desk{display:block}body.working main{display:none}
+#desk h1{font:normal clamp(31px,7vw,44px)/1.1 Georgia,serif;margin:16px 0}
+#desk h2{font-size:21px;margin:0 0 12px}
+#desk .pad,#desk details{padding:16px 15px;background:#192532;border:1px solid #314252;border-radius:17px;margin:14px 0}
+#desk .pad:first-of-type{background:#1a323b}
+#desk :is(input,textarea,select,button),#desk a{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:10px 12px;max-width:100%;color:#e7f2f4}
+#desk :is(input,textarea,select,button){background:#243745;border:1px solid #466071}
+#desk :is(input,textarea,select){width:100%;display:block;background:#101b26;margin-top:6px}
+#desk label{display:block;font-weight:550;color:#cee2e7;margin-bottom:12px}
+#desk textarea{resize:vertical;line-height:1.4}
+#desk button,#desk summary{cursor:pointer}
+#desk summary{color:#abe4d1;font-weight:600}
+#desk details[open]>summary{margin-bottom:16px}
+#desk button.focus{background:#a2e4cc;color:#102927;border-color:transparent;font-weight:650}
+#desk button.danger{color:#ffc4b4}
+#desk .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 0}
+#desk>.tools:first-child{justify-content:space-between;margin:0}
+#desk a{padding:7px 0;color:#a6dfd3}
+#desk a.headline{color:#f4f6fa;font-size:22px;font-weight:650}
+#desk .status,#desk .muted,#desk a.sub{font-size:14px;color:#b6ccd4;margin:5px 0 10px}
+#desk a.sub{margin:4px 0 0;color:#9ddfc9}
+#desk .full,#desk .notice{font-size:13px;color:#b6ccd4}#desk .reader{white-space:pre-wrap;margin-top:0}
+#desk .notice{font-size:13px;color:#b6ccd4}#desk .reader{font-size:clamp(23px,5vw,32px);line-height:1.5;margin:36px 0}
+#desk .excerpt{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin:0 0 12px}
+#desk small{letter-spacing:.1em;text-transform:uppercase}
+select option{color:#f0f6fa;background:#182633}
+#relAlert{color:#ffcf9f;font-weight:600}
+#storage{overflow-wrap:anywhere}
+#relform select{appearance:auto}
+#relform button{white-space:normal}
+#records section{overflow-wrap:anywhere}
+#relform [hidden]{display:none!important}
+#relform button:disabled{opacity:.55}
+@media(max-width:480px){#relform .pair{grid-template-columns:1fr}}
+</style><body><div class="screen" id="setup"><a href="#spaces">← Participant spaces</a><small>AÌONIA</small><h1>Profile settings</h1><p>Choose a name and add any links you already use. All spaces work without links. Each saved copy contains its links in plain text. Keep it private.</p><noscript>Open this file in a browser with JavaScript enabled to customize it.</noscript><form id="profile" autocomplete="off"><label>Display name<input id="identity" maxlength="70" placeholder="Your name"></label><button type="submit">Save a profile copy</button><p>Use HTTPS links to your own folders, documents or tools. Temporary message edits stay out of the copy.</p><details><summary>Optional destination links</summary><h2>Registration and directory</h2><p>Link an existing registration record and a directory you may access. Saving these links never enrolls you or publishes your presence.</p><label>My registration<input type="url" id="url-registration" placeholder="https://" spellcheck="false"></label><label>Participants<input type="url" id="url-participants" placeholder="https://" spellcheck="false"></label><h2>Home</h2><label>Profile folder<input type="url" id="url-profile-folder" placeholder="https://" spellcheck="false"></label><label>Home<input type="url" id="url-home" placeholder="https://" spellcheck="false"></label><label>Intentions<input type="url" id="url-intentions" placeholder="https://" spellcheck="false"></label><label>Mind<input type="url" id="url-mind" placeholder="https://" spellcheck="false"></label><label>Body<input type="url" id="url-body" placeholder="https://" spellcheck="false"></label><label>Spirit<input type="url" id="url-spirit" placeholder="https://" spellcheck="false"></label><label>Soul<input type="url" id="url-soul" placeholder="https://" spellcheck="false"></label><label>Theory of Mind<input type="url" id="url-theory-of-mind" placeholder="https://" spellcheck="false"></label><h2>Dreamspaces</h2><label>Dreamspaces<input type="url" id="url-dreamspaces" placeholder="https://" spellcheck="false"></label><label>Dreams<input type="url" id="url-dreams" placeholder="https://" spellcheck="false"></label><label>Aspirations<input type="url" id="url-aspirations" placeholder="https://" spellcheck="false"></label><h2>Workspaces</h2><label>Workspaces<input type="url" id="url-workspaces" placeholder="https://" spellcheck="false"></label><label>Work in progress<input type="url" id="url-work-in-progress" placeholder="https://" spellcheck="false"></label><label>Discoveries<input type="url" id="url-discoveries" placeholder="https://" spellcheck="false"></label><h2>Expressions</h2><label>Expressions<input type="url" id="url-expressions" placeholder="https://" spellcheck="false"></label><label>Private drafts<input type="url" id="url-private-drafts" placeholder="https://" spellcheck="false"></label><label>Data, evidence and sources<input type="url" id="url-data-evidence-and-sources" placeholder="https://" spellcheck="false"></label><label>Expression template<input type="url" id="url-expression-template" placeholder="https://" spellcheck="false"></label><label>Who am I speaking to?<input type="url" id="url-who-am-i-speaking-to" placeholder="https://" spellcheck="false"></label><label>Recipient context template<input type="url" id="url-recipient-context-template" placeholder="https://" spellcheck="false"></label><button type="submit">Save a profile copy</button></details></form></div><div class="screen" id="choose"><a href="#spaces">← Participant spaces</a><small>READ OR SHOW</small><h1>Who’s this for?</h1><p>Choose a starting point. Review the words before handing over your screen. These examples are drafts. Edits last until you reload.</p><h2>Personal relationships</h2><a href="#r1">Family or friends<span aria-hidden="true">↗</span></a><a href="#r2">Household or co-parent<span aria-hidden="true">↗</span></a><a href="#r3">A child<span aria-hidden="true">↗</span></a><a href="#r4">A partner<span aria-hidden="true">↗</span></a><h2>Health and support</h2><a href="#r5">Counselor<span aria-hidden="true">↗</span></a><a href="#r6">Doctor or specialist<span aria-hidden="true">↗</span></a><a href="#r7">Psychologist or therapist<span aria-hidden="true">↗</span></a><a href="#r8">Support person<span aria-hidden="true">↗</span></a><a href="#r9">Emergency responder<span aria-hidden="true">↗</span></a><h2>School, services and work</h2><a href="#r10">College counselor<span aria-hidden="true">↗</span></a><a href="#r11">Accessibility staff<span aria-hidden="true">↗</span></a><a href="#r12">Case manager or benefits staff<span aria-hidden="true">↗</span></a><a href="#r13">Advocate or legal representative<span aria-hidden="true">↗</span></a><a href="#r14">Employer or educator<span aria-hidden="true">↗</span></a><h2>Learning, creation and community</h2><a href="#r15">Students<span aria-hidden="true">↗</span></a><a href="#r16">Researcher or collaborator<span aria-hidden="true">↗</span></a><a href="#r17">Sponsor<span aria-hidden="true">↗</span></a><a href="#r18">Community or public audience<span aria-hidden="true">↗</span></a><a href="#r19">Digital Participant<span aria-hidden="true">↗</span></a><h2>To myself</h2><a href="#self">My contexts and expressions →</a><a href="#r20">Future me<span aria-hidden="true">↗</span></a><h2>Prepare a fuller expression</h2><a data-slot="who-am-i-speaking-to" href="#setup" rel="noreferrer">Who am I speaking to?<span aria-hidden="true">↗</span></a><a data-slot="recipient-context-template" href="#setup" rel="noreferrer">Recipient context template<span aria-hidden="true">↗</span></a></div><div class="screen words" id="r1"><a href="#choose">← Back</a><p>I want to tell you something that matters to me. Could you hear me out first, then tell me what you understood?</p></div><div class="screen words" id="r2"><a href="#choose">← Back</a><p>Can we work out who will handle the next step and when we’ll check back in?</p></div><div class="screen words" id="r3"><a href="#choose">← Back</a><p>I want to explain what’s happening in words that make sense to you. You can stop me and ask questions.</p></div><div class="screen words" id="r4"><a href="#choose">← Back</a><p>I want to talk about what each of us needs and what boundaries would help.</p></div><div class="screen words" id="r5"><a href="#choose">← Back</a><p>I’d like to talk through my options. Could we agree on a next step together?</p></div><div class="screen words" id="r6"><a href="#choose">← Back</a><p>I’d like to explain what I’ve noticed, when it started and how it affects daily life. Can we decide what to check next?</p></div><div class="screen words" id="r7"><a href="#choose">← Back</a><p>I’d like to understand a pattern I’ve noticed over time. Can we look at examples together?</p></div><div class="screen words" id="r8"><a href="#choose">← Back</a><p>Could we discuss what kind of support would work for both of us?</p></div><div class="screen words" id="r9"><a href="#choose">← Back</a><p>I may need to communicate in writing. Please give me a moment to explain what’s happening.</p></div><div class="screen words" id="r10"><a href="#choose">← Back</a><p>I’m trying to find the right support. Could you help me identify who can help and make the first contact with me?</p></div><div class="screen words" id="r11"><a href="#choose">← Back</a><p>I want to explain a barrier I’m running into and discuss what accommodations might help.</p></div><div class="screen words" id="r12"><a href="#choose">← Back</a><p>Could we identify which resources fit my circumstances and start one application together?</p></div><div class="screen words" id="r13"><a href="#choose">← Back</a><p>I’d like to walk through the events in order and distinguish what I remember from what the records show.</p></div><div class="screen words" id="r14"><a href="#choose">← Back</a><p>I’d like to clarify what’s expected and discuss what would help me do the work.</p></div><div class="screen words" id="r15"><a href="#choose">← Back</a><p>I’d like to start with what you already know. What would you like to be able to do by the end?</p></div><div class="screen words" id="r16"><a href="#choose">← Back</a><p>I’d like to compare what we observed, what we inferred and what we could test together.</p></div><div class="screen words" id="r17"><a href="#choose">← Back</a><p>I’d like to explain what I’m building, what I can demonstrate and where support would help.</p></div><div class="screen words" id="r18"><a href="#choose">← Back</a><p>I’d like to share why this matters to me and hear how it looks from your perspective.</p></div><div class="screen words" id="r19"><a href="#choose">← Back</a><p>Here’s what I’m trying to accomplish. Please distinguish what we’ve verified from what we still need to explore.</p></div><div class="screen words" id="r20"><a href="#choose">← Back</a><p>What mattered when I wrote this? What actually happened? Where can I pick it up again, and what might change my mind?</p></div><div class="screen" id="relationships" data-owner="Me" data-scope="" data-items="[]">
+<a href="#spaces">← Participant spaces</a>
+<small>PERSONAL INFRASTRUCTURE</small>
+<h1>Relationships</h1>
+<p>Describe a connection in your own words. Adding a link here never contacts anyone or grants access.</p>
+<noscript>Download this HTML file and open it in a browser with JavaScript enabled to manage relationships.</noscript>
+<div class="actions"><a class="primary" href="#add-relationship" id="newrel">＋ Add relationship</a><button id="downloadrel">Save a private copy</button></div>
+<p class="hint" id="storage" role="status">Keep a private copy to preserve changes. This page does not sync with Drive.</p>
+<label>Find a relationship<input type="search" id="findrel" placeholder="Name, role, platform or context"></label>
+<div id="records"></div>
+<details><summary>How to use this page</summary><p>Connect any two entries. For a shared Persona, add a connection from each collaborator to the same Persona. For multiple social accounts, link each account separately. Use a context or address to distinguish similar names.</p><p>These are your own descriptions. Other people have not confirmed them. Saved HTML contains the full dashboard and its links in plain text. Keep it private and avoid links containing secrets.</p></details>
+</div>
+<div class="screen" id="add-relationship">
+<a class="cancelrel" href="#relationships">← Relationships</a>
+<small>PRIVATE ENTRY</small><h1 id="relheading">Add relationship</h1>
+<form method="dialog" id="relform" autocomplete="off">
+<div class="pair"><label>From<input name="fromName" required maxlength="110" placeholder="Name or label"></label><label>Type<select name="fromKind"><option>Participant</option><option>Data</option><option>Source</option><option>Research</option><option>Showcase</option><option>Persona</option><option>Self-representation</option><option>Social account</option><option>Community</option><option>Organization</option><option>Expression</option><option>Project</option><option>Session</option><option>Embodiment</option><option>Other</option></select></label></div>
+<label>Relationship<select id="relChoice"><option value="">Write your own below</option><option>represents</option><option>is part of</option><option>collaborates with</option><option>co-manages</option><option>uses account</option><option>expresses</option><option>belongs to</option><option>is addressed to</option></select></label>
+<label>Relationship wording<input name="relation" required maxlength="120" placeholder="Choose above or type a relationship"></label>
+<div class="pair"><label>To<input name="toName" required maxlength="110" placeholder="Name or label"></label><label>Type<select name="toKind"><option>Participant</option><option>Data</option><option>Source</option><option>Research</option><option>Showcase</option><option>Persona</option><option>Self-representation</option><option>Social account</option><option>Community</option><option>Organization</option><option>Expression</option><option>Project</option><option>Session</option><option>Embodiment</option><option>Other</option></select></label></div>
+<label>Context or platform (optional)<input name="context" maxlength="200" placeholder="Community, project or platform"></label>
+<label>Related link (optional)<input type="url" name="address" placeholder="https://" spellcheck="false"></label>
+<label>Private notes (optional)<textarea name="notes" rows="3" maxlength="3000"></textarea></label>
+<div class="actions"><button type="button" disabled class="primary" id="saveRel">Save relationship</button><button type="button" disabled id="saveExport">Save &amp; download private copy</button><a href="#relationships" class="cancelrel">Cancel</a></div>
+<p id="relAlert" role="alert">Open the downloaded HTML in a browser with JavaScript enabled to save.</p>
+<p class="hint">Private downloads include all your entries and links in plain text. Keep them private. No automatic Drive sync.</p>
+<p class="hint">Private to this copy. No invitations or changes to permissions.</p>
+</form></div>
+<div id="self" data-state="{&quot;contexts&quot;: [], &quot;active&quot;: &quot;&quot;, &quot;entries&quot;: []}" class="screen">
+<a href="#spaces">← Participant spaces</a>
+<small>PERSONAL EXPRESSIONS</small><h1>To myself</h1>
+<p id="selfowner"></p>
+<noscript>To use the editor, open the downloaded HTML file in a browser with JavaScript enabled.</noscript>
+<div class="selfbox">
+<p class="hint">Add your own contexts below to make them available as senders, recipients and filters.</p><label>Active Persona or context<select id="activeCtx"></select></label>
+<form id="addCtx" method="dialog"><label for="ctxName">New context</label><div class="ctxline"><input id="ctxName" placeholder="Name or alias" required maxlength="64"><button>Add</button></div></form>
+<p id="ctxMsg" role="status"></p>
+</div>
+<form id="selfForm" class="selfbox" method="dialog">
+<h2 id="composeTitle">Write to myself</h2>
+<label>From<select id="sender"></select></label>
+<label>Address to<select id="target"></select></label>
+<p id="resolved"></p>
+<label>Expression<textarea id="say" required rows="4" placeholder="What would I like to tell myself?"></textarea></label>
+<details id="linkBlock"><summary>Attach a reference</summary>
+<label>Kind<select id="kind"><option>Source</option><option>Data</option><option>Expression</option><option>Project</option><option>Other</option></select></label>
+<label>Label<input maxlength="110" id="caption" placeholder="What does this support?"></label>
+<label>HTTPS link<input type="url" id="refURL" placeholder="https://" spellcheck="false"></label>
+<p>Use a link without credentials. Permissions stay with the source.</p></details>
+<div class="actions"><button class="primary">Save expression</button><button type="button" id="discard">Clear</button></div>
+</form>
+<h2>Saved expressions</h2>
+<label>Filter by recipient<select id="forWhom"></select></label>
+<div id="selfList"></div>
+<button id="saveSelf">Save a private HTML copy</button>
+<p id="selfStatus" role="status"></p>
+<p>The copy contains your whole profile, links and saved entries in plain text. Keep it private. Nothing is posted or sent.</p>
+</div>
+<div id="self-view" class="screen words"><a href="#self">← To myself</a><p></p></div>
+<div id="desk" data-journal="{&quot;drafts&quot;: {}, &quot;items&quot;: []}"></div><main id="spaces"><noscript>For interactive spaces, download this HTML and open it in a browser with JavaScript enabled. The links below open original resources.</noscript><nav><a href="https://urukutelal.github.io/ua-build-log/" aria-label="Aìonia homepage" rel="noreferrer" style="padding:0"><b>✧ AÌONIA</b></a><a data-slot="profile-folder" href="#setup" rel="noreferrer">Profile settings<span aria-hidden="true">↗</span></a></nav>
+<header><svg viewBox="0 0 400 240" aria-hidden="true"><defs><radialGradient id="glow"><stop stop-color="#ffda99" stop-opacity=".55"/><stop offset="1" stop-color="#fc9c55" stop-opacity="0"/></radialGradient></defs><circle cx="0" cy="31" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="137" cy="44" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="274" cy="83" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="12" cy="148" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="149" cy="9" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="286" cy="126" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="24" cy="39" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="161" cy="208" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="298" cy="173" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="36" cy="164" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="173" cy="181" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="310" cy="224" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="48" cy="63" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="185" cy="158" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="322" cy="49" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="60" cy="196" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="197" cy="139" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="334" cy="108" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="72" cy="103" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="209" cy="124" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="346" cy="171" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="84" cy="14" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="221" cy="113" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="358" cy="8" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="96" cy="159" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="233" cy="106" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="370" cy="79" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="108" cy="78" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="245" cy="103" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="382" cy="154" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="120" cy="1" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="257" cy="104" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="394" cy="3" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="132" cy="158" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="269" cy="109" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="7" cy="86" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="144" cy="89" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="281" cy="118" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="19" cy="173" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="156" cy="24" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="293" cy="131" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="31" cy="34" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="168" cy="193" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="305" cy="148" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="43" cy="129" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="180" cy="136" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="317" cy="169" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="55" cy="228" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="192" cy="83" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="329" cy="194" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="67" cy="101" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="204" cy="34" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="341" cy="223" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="79" cy="208" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="216" cy="219" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="353" cy="26" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="91" cy="89" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="228" cy="178" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="365" cy="63" r="1.0499999999999998" fill="#e2eee9" opacity=".65"/><circle cx="103" cy="204" r="1.4" fill="#e2eee9" opacity=".65"/><circle cx="240" cy="141" r="0.35" fill="#e2eee9" opacity=".65"/><circle cx="377" cy="104" r="0.7" fill="#e2eee9" opacity=".65"/><circle cx="249" cy="112" r="130" fill="url(#glow)"/><g fill="none" stroke="#b2dfd1" stroke-opacity=".4" transform="rotate(-24 249 112)"><circle cx="249" cy="112" r="76"/><ellipse cx="249" cy="112" rx="172" ry="49"/><ellipse cx="249" cy="112" rx="193" ry="102"/><circle cx="77" cy="112" r="5" fill="#b2dfd1"/></g><circle cx="249" cy="112" r="28" fill="#ffdfa2"/><path d="M0 260 Q290 121 430 181V260" fill="#121f30" stroke="#77b7be"/></svg>
+<small id="nameplate">YOUR PROFILE</small><h1>Participant spaces</h1><div><a data-slot="intentions" href="#setup" rel="noreferrer">Intentions<span aria-hidden="true">↗</span></a><a data-slot="work-in-progress" href="#setup" rel="noreferrer">Work in progress<span aria-hidden="true">↗</span></a><a href="#choose">Read or show<span aria-hidden="true">↗</span></a></div></header><p style="color:#bfd1dd;margin:12px 4px">Choose a space to start. Capture a thought, return to a project or prepare a message. Save a private copy to keep your work.</p><button type="button" style="background:#a4e3cb;color:#102123;border:0;padding:12px 16px;border-radius:10px;font:inherit;cursor:pointer;margin-bottom:14px" onclick="document.getElementById('downloadrel').click()">Save a private copy</button><div class="network"><a href="#self">To myself<span id="activeLabel">Choose context</span></a><a href="#setup" data-slot="registration" rel="noreferrer">My registration<span>↗</span></a><a href="#setup" data-slot="participants" rel="noreferrer">Participants<span>↗</span></a><a href="#relationships">Relationships<span>→</span></a><a href="#add-relationship">＋ Add relationship</a></div>
+<article><section><h2><a data-slot="home" href="#setup" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10L12 3 21 10V21H15V14H9V21H3Z"/></svg>Home<span aria-hidden="true">↗</span></a></h2><a data-slot="intentions" href="#setup" rel="noreferrer">Intentions<span aria-hidden="true">↗</span></a><a data-slot="mind" href="#setup" rel="noreferrer">Mind<span aria-hidden="true">↗</span></a><a data-slot="body" href="#setup" rel="noreferrer">Body<span aria-hidden="true">↗</span></a><a data-slot="spirit" href="#setup" rel="noreferrer">Spirit<span aria-hidden="true">↗</span></a><a data-slot="soul" href="#setup" rel="noreferrer">Soul<span aria-hidden="true">↗</span></a><a data-slot="theory-of-mind" href="#setup" rel="noreferrer">Theory of Mind<span aria-hidden="true">↗</span></a></section><section><h2><a data-slot="dreamspaces" href="#setup" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 16A9 9 0 0 1 8 4A9 9 0 1 0 19 16ZM17 2V10M13 6H21"/></svg>Dreamspaces<span aria-hidden="true">↗</span></a></h2><a data-slot="dreams" href="#setup" rel="noreferrer">Dreams<span aria-hidden="true">↗</span></a><a data-slot="aspirations" href="#setup" rel="noreferrer">Aspirations<span aria-hidden="true">↗</span></a></section><section><h2><a data-slot="workspaces" href="#setup" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4H10V11H3ZM14 4H21V11H14ZM3 15H10V22H3ZM14 15H21V22H14Z"/></svg>Workspaces<span aria-hidden="true">↗</span></a></h2><a data-slot="work-in-progress" href="#setup" rel="noreferrer">Work in progress<span aria-hidden="true">↗</span></a><a data-slot="discoveries" href="#setup" rel="noreferrer">Discoveries<span aria-hidden="true">↗</span></a></section><section class="expressions"><h2><a data-slot="expressions" href="#setup" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3H20Q22 3 22 5V15Q22 17 20 17H10L4 22V17Q2 17 2 15V5Q2 3 4 3ZM7 8H17M7 12H14"/></svg>Expressions<span aria-hidden="true">↗</span></a></h2><a href="#choose">Read or show<span aria-hidden="true">↗</span></a><a data-slot="private-drafts" href="#setup" rel="noreferrer">Private drafts<span aria-hidden="true">↗</span></a><a data-slot="data-evidence-and-sources" href="#setup" rel="noreferrer">Data, evidence and sources<span aria-hidden="true">↗</span></a><a data-slot="expression-template" href="#setup" rel="noreferrer">Expression template<span aria-hidden="true">↗</span></a><a data-slot="who-am-i-speaking-to" href="#setup" rel="noreferrer">Who am I speaking to?<span aria-hidden="true">↗</span></a><a data-slot="recipient-context-template" href="#setup" rel="noreferrer">Recipient context template<span aria-hidden="true">↗</span></a></section></article>
+<footer><a href="#setup">Profile settings ↗</a><small>PRIVATE TEMPLATE</small></footer></main><script>
+const original=document.documentElement.cloneNode(true);
+const form=document.querySelector('#profile');
+function linkValue(value){
+ if(!value.trim())return '';
+ const url=new URL(value.trim());
+ if(url.protocol!=='https:'||url.username||url.password)throw Error();
+ return url.href;
+}
+form.oninput=e=>e.target.setCustomValidity('');
+form.onsubmit=e=>{
+ e.preventDefault();
+ const copy=original.cloneNode(true);
+ const name=form.querySelector('#identity').value.trim();
+ if(name){
+ copy.querySelector('#nameplate').textContent=name;
+ copy.querySelector('title').textContent=name+' · Participant spaces';
+ }
+ copy.querySelector('#identity').setAttribute('value',name);
+ if(!name){copy.querySelector('#nameplate').textContent='YOUR PROFILE';copy.querySelector('title').textContent='Participant profile · Aìonia'}
+ for(const field of form.querySelectorAll('input[type=url]')){
+ let value;
+ try{value=linkValue(field.value)}catch{field.setCustomValidity('Use an HTTPS link without embedded login details.');field.reportValidity();return}
+ copy.querySelector('#'+field.id).setAttribute('value',value);
+ for(const a of copy.querySelectorAll('[data-slot="'+field.id.slice(4)+'"]'))a.setAttribute('href',value||'#setup');
+ }
+ copy.querySelector('nav [data-slot]').firstChild.textContent=copy.querySelector('#url-profile-folder').getAttribute('value')?'Profile folder':'Profile settings';
+ copy.querySelector('footer small').textContent='PRIVATE PROFILE';
+ includeRel(copy,name);const blob=new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'});
+ const a=document.createElement('a');a.download='Participant-Profile.html';a.href=URL.createObjectURL(blob);document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+};
+for(const view of document.querySelectorAll('.words')){const p=view.querySelector('p'),button=document.createElement('button');button.textContent='Edit for now';view.append(button);button.onclick=()=>{const edit=!p.isContentEditable;p.contentEditable=String(edit);button.textContent=edit?'Show message':'Edit for now';if(edit)p.focus()};p.onpaste=e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'))}}
+const relBase=original;
+const byId=id=>document.getElementById(id);
+const rf=byId('relform'), list=byId('records'), statusLine=byId('storage');
+const fields=['fromName','fromKind','relation','toName','toKind','context','address','notes'];
+const field=k=>rf.elements.namedItem(k);
+const data=byId('relationships').dataset;
+let entries=JSON.parse(data.items), editing=-1;
+const key=['file:','content:'].includes(location.protocol) && data.scope ? 'aionia.relationships.'+data.scope+'.'+location.pathname : '';
+const unsaved='In this tab only. Tap Save a private copy and reopen that download to keep your work. No Drive sync.';
+const relChoice=byId('relChoice'), alertLine=byId('relAlert');
+function syncChoice(){relChoice.value=Array.from(relChoice.options).some(o=>o.value===field('relation').value)?field('relation').value:''}
+relChoice.onchange=()=>{const f=field('relation');f.value=relChoice.value;f.setCustomValidity('');alertLine.textContent='';if(!f.value)f.focus()};
+field('relation').addEventListener('input',syncChoice);
+function relHint(){alertLine.textContent=key?'Save here or download a backup.':'To keep changes after closing, use Save & download private copy.'}
+
+function persist(){
+ statusLine.textContent=unsaved;
+ if(key)try{const encoded=JSON.stringify(entries);localStorage.setItem(key,encoded);if(localStorage.getItem(key)!==encoded)return;statusLine.textContent='Saved in this browser for this local file. Save a private copy to move it or keep a backup. Drive does not sync changes.'}catch{}
+}
+if(key)try{const saved=JSON.parse(localStorage.getItem(key));if(Array.isArray(saved)&&saved.every(r=>r&&fields.every(k=>typeof r[k]==='string'))){entries=saved;statusLine.textContent='Restored from this browser. Save a private copy to take your changes with you.'}}catch{}
+else statusLine.textContent=unsaved;
+const kinds=['Participant','Data','Source','Research','Showcase','Persona','Self-representation','Social account','Community','Organization','Expression','Project','Session','Embodiment','Other'];
+for(const k of ['fromKind','toKind'])for(const v of new Set(entries.map(r=>r[k])))if(v&&!kinds.includes(v))field(k).add(new Option(v,v));
+function safeLink(v){try{const u=new URL(v);return u.protocol==='https:'&&!u.password&&!u.username?u.href:''}catch{return ''}}
+function prepare(i=-1){
+ editing=i;rf.reset();for(const k of fields)field(k).setCustomValidity('');
+ byId('relheading').textContent=i<0?'Add relationship':'Edit relationship';
+ if(i>=0){for(const k of fields)field(k).value=entries[i][k]}
+ else{field('fromName').value=data.owner||'Me';field('toKind').value='Persona'}
+ syncChoice();relHint()
+}
+function node(tag,text){const x=document.createElement(tag);x.textContent=text;return x}
+function renderRel(){
+ list.replaceChildren();const term=byId('findrel').value.trim().toLowerCase();
+ entries.forEach((r,i)=>{
+ if(!fields.some(k=>r[k].toLowerCase().includes(term)))return;
+ const card=node('section',''),title=node('h2',r.fromName+' ');
+ title.append(node('strong',r.relation),' '+r.toName);
+ const types=node('p',r.fromKind+' → '+r.toKind);types.className='hint';card.append(types,title);
+ if(r.context)card.append(node('p',r.context));if(r.notes)card.append(node('p',r.notes));
+ if(safeLink(r.address)){const a=node('a','Open related link ↗');a.href=safeLink(r.address);a.rel='noreferrer';card.append(a)}
+ const actions=node('div','');actions.className='actions';
+ const edit=node('button','Edit'),remove=node('button','Remove');
+ edit.onclick=()=>{prepare(i);location.hash='add-relationship'};
+ remove.onclick=()=>{if(confirm('Remove this connection from this copy? Linked records will remain unchanged.')){entries.splice(i,1);prepare();persist();renderRel()}};
+ actions.append(edit,remove);card.append(actions);list.append(card)
+ });
+ if(!list.children.length)list.append(node('p',term?'No matches. Try a different name or context.':'Add a first connection, such as a Persona and the account it uses.'));
+}
+rf.oninput=e=>{if(e.target.setCustomValidity)e.target.setCustomValidity('');alertLine.textContent=''};
+function commitRelationship(exportCopy){
+ const r=Object.fromEntries(fields.map(k=>[k,field(k).value.trim()]));
+ for(const k of fields)field(k).setCustomValidity('');
+ for(const [k,msg] of [['fromName','Enter a name in From.'],['relation','Select a relationship or enter your own wording.'],['toName','Enter a name in To.'],['address','Use an HTTPS link without a username or password.']]){
+  if(k==='address'?r.address&&!safeLink(r.address):!r[k]){
+   alertLine.textContent=msg;field(k).setCustomValidity(msg);field(k).focus();return
+  }
+ }
+ if(!rf.reportValidity())return;
+ const revised=editing>=0;
+ if(revised)entries[editing]=r;else entries.unshift(r);
+ byId('findrel').value='';persist();renderRel();
+ statusLine.textContent=(revised?'Relationship updated. ':'Relationship added. ')+statusLine.textContent;
+ prepare();location.hash='relationships';
+ requestAnimationFrame(()=>byId('relationships').scrollIntoView());
+ if(exportCopy)byId('downloadrel').click()
+}
+rf.onsubmit=e=>{e.preventDefault();commitRelationship(false)};
+for(const id of ['saveRel','saveExport']){
+ const b=byId(id);b.onclick=()=>commitRelationship(id==='saveExport');b.disabled=false
+}
+byId('findrel').oninput=renderRel;
+for(const a of document.querySelectorAll('a[href="#add-relationship"],.cancelrel'))a.addEventListener('click',()=>prepare());
+window.addEventListener('hashchange',()=>{if(location.hash!=='#add-relationship')prepare()});
+function includeRel(copy,name){
+ includeJournal(copy);
+ includeSelf(copy);
+ const d=copy.querySelector('#relationships').dataset;
+ d.items=JSON.stringify(entries);d.scope=Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
+ if(name!==undefined)d.owner=name||'Me';
+}
+byId('downloadrel').onclick=()=>{
+ const copy=relBase.cloneNode(true);includeRel(copy);
+ const a=node('a','');a.href=URL.createObjectURL(new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'}));a.download='Participant-Spaces-Private.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+};
+prepare();renderRel();
+function includeSelf(copy){
+ copy.querySelector('#self').dataset.state=JSON.stringify(selfState);
+}
+const selfPage=byId('self');
+const selfKey=key?key+'.contexts':'';
+let selfState=JSON.parse(selfPage.dataset.state);
+const $s=byId;
+const selfStatus=$s('selfStatus');
+const temporary='Saved entries stay in this tab. Download a private HTML copy before closing. No Drive sync.';
+selfStatus.textContent=temporary;
+if(selfKey)try{
+ const local=JSON.parse(localStorage.getItem(selfKey));
+ if(local&&Array.isArray(local.contexts)&&Array.isArray(local.entries)&&local.contexts.every(x=>typeof x==='string')&&local.entries.every(x=>x&&typeof x.text==='string')){selfState=local;selfStatus.textContent='Restored from this browser for this local file. No Drive sync.'}
+}catch{}
+if(!selfState.contexts.length){
+ const owner=(data.owner||'Me').trim()||'Me';
+ selfState.contexts.push(owner);
+ selfState.active=owner;
+}
+if(!selfState.active&&selfState.contexts.includes(data.owner))selfState.active=data.owner;
+let editNote=null;
+function storeSelf(){
+ selfStatus.textContent=temporary;
+ if(selfKey)try{localStorage.setItem(selfKey,JSON.stringify(selfState));selfStatus.textContent='Saved for this local file in this browser. Save a private copy for backup. No Drive sync.'}catch{}
+}
+function pick(id,options,value){
+ const el=$s(id);el.replaceChildren();for(const [label,val] of options)el.add(new Option(label,val));
+ if(options.some(x=>x[1]===value))el.value=value
+}
+function resolveSelf(){
+ const from=$s('sender').value, to=$s('target').value;
+ $s('resolved').textContent=!from?'Choose a source context first.':to?'Recipient → ='+to:'#self → ='+from;
+}
+function ctxChoices(){
+ const names=selfState.contexts.map(x=>['='+x,x]);
+ pick('activeCtx',[['Choose a context',''],...names],selfState.active);
+ pick('sender',[['Choose a context',''],...names],$s('sender').value||selfState.active);
+ pick('target',[['#self · same as From',''],...names],$s('target').value);
+ pick('forWhom',[['All contexts',''],...names],$s('forWhom').value);
+ $s('sender').required=true;
+ $s('selfowner').textContent='Participant · '+(data.owner||'Me')+'   /   Private to this profile';
+ $s('activeLabel').textContent=selfState.active?'='+selfState.active:'Choose context';
+ resolveSelf()
+}
+function activeChange(){
+ const prior=selfState.active;
+ selfState.active=$s('activeCtx').value;
+ if(!editNote&&!$s('say').value&&(!$s('sender').value||$s('sender').value===prior))$s('sender').value=selfState.active;
+ ctxChoices();storeSelf()
+}
+$s('activeCtx').onchange=activeChange;
+$s('addCtx').onsubmit=e=>{
+ e.preventDefault();const name=$s('ctxName').value.trim().replace(/^=+/,'').trim();
+ if(!name||name.startsWith('#')||selfState.contexts.some(x=>x.toLowerCase()===name.toLowerCase())){$s('ctxMsg').textContent='Choose a distinct name without a leading #.';return}
+ selfState.contexts.push(name);ctxChoices();$s('activeCtx').value=name;activeChange();$s('ctxName').value='';$s('ctxMsg').textContent='Added ='+name+'. Existing entries retain their addresses.'
+};
+$s('target').onchange=$s('sender').onchange=resolveSelf;
+function resetNote(){
+ editNote=null;$s('composeTitle').textContent='Write to myself';$s('selfForm').reset();$s('sender').value=selfState.active;$s('target').value='';$s('linkBlock').open=false;for(const f of ['say','refURL'])$s(f).setCustomValidity('');resolveSelf()
+}
+$s('discard').onclick=resetNote;
+function renderNotes(){
+ const box=$s('selfList');box.replaceChildren();
+ for(const rec of selfState.entries){
+  if($s('forWhom').value&&rec.to!==$s('forWhom').value)continue;
+  const c=node('section','');
+  c.append(node('small','='+rec.from+' → '+(rec.self?'#self · ':'')+'='+rec.to));
+  const n=node('p',rec.text);n.className='note';c.append(n);
+  if(rec.url&&safeLink(rec.url)){const a=node('a',rec.kind+' · '+(rec.label||new URL(rec.url).hostname)+' ↗');a.href=safeLink(rec.url);a.rel='noreferrer';c.append(a)}
+  const actions=node('div','');actions.className='actions';
+  const read=node('button','Read'),edit=node('button','Edit'),remove=node('button','Remove');
+  read.onclick=()=>{$s('self-view').querySelector('p').textContent=rec.text;location.hash='self-view'};
+  edit.onclick=()=>{
+   if((editNote||$s('say').value||$s('refURL').value)&&!confirm('Replace the open draft?'))return;
+   resetNote();editNote=rec;$s('composeTitle').textContent='Edit expression';
+   $s('sender').value=rec.from;$s('target').value=rec.self?'':rec.to;$s('say').value=rec.text;$s('refURL').value=rec.url;$s('caption').value=rec.label;$s('kind').value=rec.kind;$s('linkBlock').open=!!rec.url;resolveSelf();$s('composeTitle').scrollIntoView()
+  };
+  remove.onclick=()=>{if(confirm('Remove this entry from the current copy?')){selfState.entries=selfState.entries.filter(x=>x!==rec);if(editNote===rec)resetNote();storeSelf();renderNotes()}};
+  actions.append(read,edit,remove);c.append(actions);box.append(c)
+ }
+ if(!box.children.length)box.append(node('p','No saved expressions in this view.'))
+}
+$s('forWhom').onchange=renderNotes;
+$s('selfForm').oninput=e=>e.target.setCustomValidity('');
+$s('refURL').oninvalid=()=>{$s('linkBlock').open=true};
+$s('selfForm').onsubmit=e=>{
+ e.preventDefault();const from=$s('sender').value,to=$s('target').value,text=$s('say').value,url=$s('refURL').value.trim();
+ if(!text.trim()){$s('say').setCustomValidity('Write a message.');$s('say').reportValidity();return}
+ if(url&&!safeLink(url)){$s('linkBlock').open=true;$s('refURL').setCustomValidity('Use HTTPS without embedded credentials.');$s('refURL').reportValidity();return}
+ const rec={from,to:to||from,self:!to,text,url,label:$s('caption').value.trim(),kind:$s('kind').value};
+ if(editNote)Object.assign(editNote,rec);else selfState.entries.unshift(rec);
+ $s('forWhom').value='';resetNote();storeSelf();renderNotes();$s('selfList').scrollIntoView()
+};
+$s('saveSelf').onclick=()=>$s('downloadrel').click();
+window.addEventListener('hashchange',()=>{if(location.hash!=='#self-view')$s('self-view').querySelector('p').textContent=''});
+ctxChoices();renderNotes();
+
+const desk=document.getElementById('desk');
+let journal=JSON.parse(desk.dataset.journal);
+function includeJournal(copy){copy.querySelector('#desk').dataset.journal=JSON.stringify(journal)}
+(()=>{
+const spaces={
+ 'My registration':['Save profile note','How would I introduce myself?','What do I want to keep private?'],
+ 'Participants':['Add participant note','Who am I collaborating with?','Shared interests'],
+ 'Home':['Save reflection','What would I like to return to?','What matters today?'],
+ 'Expression template':['Prepare expression','What do I want to express?','Who is it for?','Evidence','What can I share?'],
+ 'Who am I speaking to?':['Describe audience','Who will hear this?','What might they already know?','What should stay private?'],
+ 'Recipient context template':['Add context','Who is the recipient?','Shared history','What needs clarification?','Disclosure boundaries'],
+ 'Intentions':['Add intention','What do I want to make possible?','Why does this matter?','What would count as realized?','What’s in the way?','Who could help?','When and where?','Possible approaches'],
+ 'Mind':['Capture thought','What’s on my mind?','What am I curious about?','What could I check?'],
+ 'Body':['Log check-in','How do I feel?','What did I notice or measure?','What support would help?'],
+ 'Spirit':['Record practice','What did I explore?','What would I like to revisit?'],
+ 'Soul':['Write reflection','What feels meaningful?','What do I want to express?'],
+ 'Theory of Mind':['Add observation','What did I see or hear?','My perspective','Other’s words','How might they see me?','What am I projecting?','What am I mirroring?','Hypothesis','Alternative','Evidence for or against','What changed my mind?'],
+ 'Dreamspaces':['Capture idea','What can I imagine?','An experiment to try'],
+ 'Dreams':['Capture dream','What do I remember or imagine?','What stands out?'],
+ 'Aspirations':['Add aspiration','What would I love to do?','What could I try?'],
+ 'Workspaces':['Start project','What am I making?','Who could collaborate?','How will I verify it?'],
+ 'Work in progress':['Add task','What am I working on?','What would count as done?'],
+ 'Discoveries':['Log discovery','What did I find?','Source or evidence','How could I reproduce it?'],
+ 'Expressions':['Compose','What do I want to say?','Who is it for?','Supporting evidence'],
+ 'Private drafts':['New draft','What do I want to say?','Who is it for?'],
+ 'Data, evidence and sources':['Add source','What does this support?','Source','Limitations']
+};
+const W='Work in progress',T='Theory of Mind',I='Intentions',raw={},slug=n=>n.toLowerCase().replace(/[^a-z]+/g,'-'),names=Object.keys(spaces);
+const route=(n,id='',mode='')=>'#do/'+slug(n)+'/'+id+'/'+mode;
+for(const a of document.querySelectorAll('#spaces a,#choose a[data-slot]')){
+ const n=a.textContent.replace(/[↗→]/g,'').trim();
+ if(!names.includes(n))continue;
+ raw[n]=a.getAttribute('href');a.href=route(n);if(a.querySelector('span'))a.querySelector('span').textContent='→'
+}
+const cache=key?key+'.journal.v1':'';
+let saved=false;
+try{if(cache&&localStorage.getItem(cache)){const j=JSON.parse(localStorage.getItem(cache));if(Array.isArray(j.items)&&j.drafts){journal=j;saved=true}}}catch{}
+const get=id=>journal.items.find(x=>x.id===id);
+function el(p,t,v='',c=''){let e=document.createElement(t);e.textContent=v;e.className=c;p.append(e);return e}
+function btn(p,t,f,c=''){const b=el(p,'button',t,c);b.type='button';b.onclick=f;return b}
+function link(p,t,h,c=''){let a=el(p,'a',t,c);a.href=h;return a}
+const row=p=>el(p,'div','','tools'),card=p=>el(p,'div','','pad');
+function message(){const a=desk.querySelector('.notice');if(a)a.textContent=saved?'Saved locally · no Drive sync':'Keep this tab open or save a private copy';const b=desk.querySelector('.status');if(b)b.textContent=(saved?'Saved in this browser for this file. ':'In this tab only. Save a copy before closing. ')+'No Drive sync. A private copy includes all entries.'}
+function save(){saved=false;try{if(cache){localStorage.setItem(cache,JSON.stringify(journal));saved=true}}catch{}message()}
+function snap(x,action){
+ const {history,pending,...fields}=x;
+ x.history.unshift({when:new Date().toISOString(),action,fields});save()
+}
+function field(p,k,v,fn,lines=2){
+ const l=el(p,'label',k),e=el(l,lines?'textarea':'input');if(lines)e.rows=lines;e.value=v||'';e.oninput=()=>fn(e.value);return e
+}
+function create(n,text,title=''){
+ const x={space:n,id:crypto.getRandomValues(new Uint32Array(3)).join('-'),title:title.trim()||text.trim().split('\n')[0].slice(0,64),text:text.trim(),state:'Open',history:[],extra:{},related:[]};
+ journal.items.unshift(x);snap(x,'Added');return x
+}
+function go(n,x,m=''){let h=route(n,x?.id,m);if(location.hash===h)render();else location.hash=h}
+function controls(p,x,n){
+ const r=row(p);
+ if(x.state!=='Done')btn(r,x.state==='Active'?'Continue':x.state==='Paused'?'Resume':'Begin',()=>{if(x.state!=='Active'){x.state='Active';snap(x,'Started or resumed')}go(n,x,'step')},'focus');
+ else btn(r,'Reopen',()=>{x.state='Open';snap(x,'Reopened');render()});
+ btn(r,'Ask for help',()=>go(n,x,'help'));
+ btn(r,'Read or show',()=>go(n,x,'words'));
+}
+function listing(n){
+ const [verb,prompt]=spaces[n],box=card(desk);
+ const e=field(box,prompt,journal.drafts[n],v=>{journal.drafts[n]=v;save()});
+ function add(quick){if(!e.value.trim()){e.focus();e.placeholder='A few words are enough';return}
+ delete journal.drafts[n];const x=create(n,e.value);if(quick)render();else go(n,x)}
+ const r=row(box);btn(r,'＋ '+verb,()=>add(false),'focus');btn(r,'Quick capture',()=>add(true));
+ const all=journal.items.filter(x=>x.space===n||n===W&&['Active','Paused'].includes(x.state));
+ if(!all.length)el(desk,'p',n===W?'Start a step in any space to see it here.':'Quick capture keeps your words here. You can organize them later.','muted');
+ const list=el(desk,'div');
+ function show(q=''){
+ list.replaceChildren();
+ for(const x of all.filter(x=>(x.title+' '+x.text).toLowerCase().includes(q.toLowerCase())).sort((a,b)=>(a.state==='Done')-(b.state==='Done'))){
+ const c=card(list);el(c,'small',x.state+(n!==x.space?' · '+x.space:''));
+ link(c,x.title,route(n,x.id),'headline');
+ if(x.pending)el(c,'p','Edit in progress','muted');if(x.step||x.text!==x.title)el(c,'p',x.step||x.text,'excerpt');
+ controls(c,x,n);link(c,n===T?'Compare perspectives →':'Details & history →',route(n,x.id),'sub')
+ }}
+ if(all.length>4)field(desk,'Find an entry','',show,0).parentNode.after(list);show()
+}
+function detail(n,x,mode){
+ const home=()=>go(n,x);
+ if(mode==='help'||mode==='words'){
+ const help=mode==='help',k=help?'ask':'words';
+ let initial=x[k]??(help?(x.step?'Could you sit with me while I start this step?\n'+x.step:'Could we pick one small step and start it together?'):x.text);
+ const p=card(desk);el(p,'h2',help?'Ask for help':'Read or show');
+ const e=field(p,'Only these words will appear',initial,v=>{x[k]=v;save()},6);
+ btn(row(p),'Show these words',()=>{if(!e.value.trim())return e.focus();x[k]=e.value;save();go(n,x,help?'showhelp':'showwords')},'focus');
+ el(p,'p','Nothing is sent. Private notes stay out of the reading view.','muted');btn(p,'Back to entry',home);return
+ }
+ el(desk,'small',x.space+' · '+x.state);
+ const p=card(desk);
+ if(mode==='step'){
+ el(p,'h2','One step for now');
+ field(p,'What can I start?',x.step,v=>{x.step=v;if(x.pending)x.pending.step=v;save()},3);
+ field(p,'Where should I pick up again?',x.resume,v=>{x.resume=v;save()});
+ const r=row(p);
+ btn(r,'Pause here',()=>{x.state='Paused';snap(x,'Paused');go(W)},'focus');
+ btn(r,'Step done',()=>{if(!x.step?.trim())return p.querySelector('textarea').focus();snap(x,'Step done · '+x.step);x.step='';if(x.pending)x.pending.step='';x.resume='';save();home()});
+ btn(r,'Ask for help',()=>go(n,x,'help'));btn(r,'View entry',home);
+ el(p,'p','Finishing one step keeps the larger intention open.','muted');return
+ }
+ el(p,'p',x.text,'full');controls(p,x,n);
+ if(x.step)el(p,'p','Next · '+x.step);if(x.resume)el(p,'p','Resume · '+x.resume);
+ const edit=el(desk,'details');edit.open=x.space===T||!!x.pending;el(edit,'summary',x.space===T?'Compare perspectives':'Edit & develop');
+ const draft=x.pending||{title:x.title,text:x.text,extra:{...x.extra},step:x.step||''};
+ const note=el(edit,'p',x.pending?'Draft restored. Save changes to apply it.':'','muted');
+ function change(){x.pending=draft;note.textContent='Draft · Save changes to apply it.';save()}
+ const title=field(edit,'Title',draft.title,v=>{draft.title=v;change()},0),body=field(edit,spaces[x.space][1],draft.text,v=>{draft.text=v;change()},4);
+ const fields={};for(const k of spaces[x.space].slice(2))fields[k]=field(edit,k,draft.extra[k],v=>{draft.extra[k]=v;change()});
+ const step=field(edit,'Next action',draft.step,v=>{draft.step=v;change()});
+ btn(row(edit),'Save changes',()=>{if(!title.value.trim()||!body.value.trim())return (!title.value.trim()?title:body).focus();
+ delete x.pending;x.title=title.value.trim();x.text=body.value;x.step=step.value;
+ for(const [k,v] of Object.entries(fields))x.extra[k]=v.value;
+ snap(x,x.space===T?'Perspective updated':'Edited');render()},'focus');
+ btn(edit,'Discard draft',()=>{delete x.pending;save();render()});
+ const rel=el(desk,'details');el(rel,'summary','Relationships');
+ for(const y of journal.items.filter(y=>x.related.includes(y.id)||y.related.includes(x.id))){
+ const rr=row(rel);link(rr,y.title,route(y.space,y.id));btn(rr,'Unlink',()=>{x.related=x.related.filter(id=>id!==y.id);y.related=y.related.filter(id=>id!==x.id);snap(x,'Unlinked '+y.title);render()})}
+ const select=el(rel,'select');select.setAttribute('aria-label','Related entry');select.add(new Option('Choose an entry',''));
+ for(const y of journal.items)if(y!==x&&!x.related.includes(y.id)&&!y.related.includes(x.id))select.add(new Option(y.space+' · '+y.title,y.id));
+ if(select.options.length===1){select.disabled=true;select.options[0].textContent='No other entries available';el(rel,'p','Create another entry to link, or add a smaller intention below.')}
+ else btn(row(rel),'Link entry',()=>{if(select.value){x.related.push(select.value);snap(x,'Linked '+get(select.value).title);render()}});
+ btn(row(rel),'Add a smaller intention',()=>go(n,x,'child'));
+ if(mode==='child'){rel.open=true;const child=field(rel,'Smaller intention','',()=>{});btn(rel,'Create & link',()=>{if(!child.value.trim())return child.focus();const y=create(I,child.value);x.related.push(y.id);snap(x,'Added smaller intention · '+y.title);go(I,y)});setTimeout(()=>child.focus(),0)}
+ link(rel,'All relationships →','#relationships');
+ const hist=el(desk,'details');el(hist,'summary','History · '+x.history.length);
+ for(const e of x.history){const d=el(hist,'details');el(d,'summary',e.action+' · '+new Date(e.when).toLocaleString());const f=e.fields;el(d,'p',[f.title,f.text,f.step,f.resume,...Object.entries(f.extra||{}).filter(a=>a[1]).map(a=>a.join(' · '))].filter(Boolean).join('\n'),'full')}
+ const r=row(desk);
+ if(x.state!=='Done')btn(r,x.space===I?'Mark realized':'Mark complete',()=>{x.state='Done';snap(x,'Completed');render()});
+ btn(r,'Delete entry',()=>{if(confirm('Delete this entry and its history from this copy? Other entries remain.')){journal.items=journal.items.filter(y=>y!==x);for(const y of journal.items)y.related=y.related.filter(id=>id!==x.id);save();go(n)}},'danger')
+}
+function render(){
+ let [,s,id,m]=location.hash.split('/'),n=names.find(k=>slug(k)===s);
+ const active=location.hash.startsWith('#do/')&&!!n;
+ document.body.classList.toggle('working',active);desk.replaceChildren();if(!active)return;
+ window.scrollTo(0,0);const x=get(id);
+ if(x&&['showhelp','showwords'].includes(m)){btn(desk,'← Back',()=>go(n,x,m==='showhelp'?'help':'words'));el(desk,'p',m==='showhelp'?x.ask:x.words,'reader');return}
+ const top=row(desk);link(top,x?'← '+n:'← Participant spaces',x?route(n):'#spaces');
+ if(x)link(top,'Home','#spaces');
+ else if(safeLink(raw[n]))link(top,'Original notes ↗',raw[n]);
+ el(desk,'h1',x?x.title:n);
+ const notice=el(desk,'div','','notice');notice.setAttribute('role','status');
+ if(x)detail(n,x,m);else {
+ const groups={'Home':[I,'Mind','Body','Spirit','Soul',T],'Dreamspaces':['Dreams','Aspirations'],'Workspaces':[W,'Discoveries'],'Expressions':['Private drafts','Data, evidence and sources','Expression template','Who am I speaking to?','Recipient context template']};
+ if(groups[n]){const links=row(desk);for(const dest of groups[n])link(links,dest,route(dest));if(n==='Expressions')link(links,'Read or show','#choose')}
+ listing(n);
+ if(['Dreams',W,'Discoveries'].includes(n)){
+ const ex=el(desk,'details');el(ex,'summary','Try an example · Stellar Aperture');
+ const example=n==='Dreams'?'What if a sun could open like an eye?':n===W?'Compare a violet and an amber corona while keeping the surface unchanged.':'How does the same surface look under two different coronas?';
+ el(ex,'p',example);btn(ex,'Use this example',()=>{const box=desk.querySelector('textarea');box.value+=(box.value?'\n':'')+example;box.dispatchEvent(new Event('input'));box.focus()});
+ const l=link(ex,'Open the star experiment ↗','https://urukutelal.github.io/ua-build-log/stellar-aperture/');l.target='_blank';l.rel='noopener noreferrer'
+ }
+ const connect=el(desk,'details');el(connect,'summary','Connect a folder or tool');
+ const input=field(connect,'Optional HTTPS link',journal.links?.[n]||'',()=>{},0);
+ btn(connect,'Apply link',()=>{const v=input.value.trim();if(v&&!safeLink(v)){input.setCustomValidity('Enter an HTTPS link without login details.');input.reportValidity();return}journal.links=journal.links||{};journal.links[n]=v;save();render()});
+ input.oninput=()=>input.setCustomValidity('');
+ if(safeLink(journal.links?.[n]))link(top,'My link ↗',journal.links[n]);
+}
+ const bottom=card(desk);el(bottom,'p','','status');message();
+ btn(bottom,'Save a private HTML copy',()=>byId('downloadrel').click());
+ if(x&&n!==x.space)link(bottom,'Open in '+x.space,route(x.space,x.id));
+ if(!x&&n!==W)link(bottom,'Work in progress →',route(W));
+}
+for(const a of document.querySelectorAll('a[href="#setup"]')){if(!a.closest('nav,footer')&&!a.matches('[data-slot]'))a.href='#spaces'}
+const quick=el(document.querySelector('#choose h1').parentElement,'a','Compose my own words →');quick.href=route('Expressions');document.querySelector('#choose h1').after(quick);
+ window.addEventListener('hashchange',render);render()
+})();
+
+</script></body></html>
