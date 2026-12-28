@@ -168,6 +168,26 @@
         "WS212",
         "#ForConsideration"
       ]
+    },
+    {
+      "id": "build-log-011",
+      "date": "2026-12-28",
+      "type": "development",
+      "title": "What should the next session inherit?",
+      "summary": "Liz traced a missing handoff record and verified a shared supervisor restart. A language experiment separated the speaker from the source of authority. Two new playgrounds ask what survives when help ends or a founder leaves.",
+      "status": "scoped tests and observed restart / succession and timing still open",
+      "path": "logs/2026/build-log-011.html",
+      "tags": [
+        "Participant Spaces",
+        "Continuity",
+        "WS196",
+        "Lean 4",
+        "Capability discovery",
+        "FIR/FLL",
+        "Compositional semantics",
+        "EP-007",
+        "EP-008"
+      ]
     }
   ]
 }
