@@ -188,6 +188,22 @@
         "EP-007",
         "EP-008"
       ]
+    },
+    {
+      "id": "build-log-012",
+      "date": "2026-12-29",
+      "type": "development",
+      "title": "Can a proposed action actually reach its goal?",
+      "summary": "A live model returned an empty plan. The evaluator rejected it. The first prompt passed 131 controlled checks across C++ and Python, but the revised prompt finished the available run at 125 of 131. Liz also tested how to distinguish repeated activity from progress.",
+      "status": "v1 scoped pass / live proposal rejected / v2 qualification incomplete",
+      "path": "logs/2026/build-log-012.html",
+      "tags": [
+        "Functional OS",
+        "Compositional semantics",
+        "Qualified inference",
+        "Capability discovery",
+        "Continuity"
+      ]
     }
   ]
 }

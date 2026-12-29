@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A live model returned an empty plan. The evaluator rejected it. The first prompt passed 131 controlled checks across C++ and Python, but the revised prompt finished the available run at 125 of 131. Liz also tested how to distinguish repeated activity from progress.">
+<title>Build Log 012 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+</head>
+<body>
+<nav aria-label="Build log"><a href="../../devlog/#records">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 012 · <time datetime="2026-12-29">December 29, 2026</time> · Functional OS and participant continuity</p>
+<h1>Can a proposed action actually reach its goal?</h1>
+<p>A model was asked to produce a sequence of steps that would make a particular fact true. It returned a well-formed plan with no steps. The evaluator tried the plan against the starting state, checked the result and rejected it. The requested fact was still missing.</p>
+<p class="note"><strong>The latest run ended at 125 of 131 checks.</strong> The earlier 131/131 result belongs to the first prompt version. The live call demonstrated rejection. A successful model-generated solution remains unverified.</p>
+<h2>What a participant can inherit</h2>
+<p>On December 28, the session using the provisional Persona Qwenz worked through three defects reproduced in Astra’s review. One surfaced when a structured instruction worked inside a sequence but failed when called on its own. The individual call had put a structured object into a field meant for a formula. Both the native C++ evaluator and the Python reference now keep those representations separate.</p>
+<p>A second defect let inherited facts count as evidence without checking whether they fit the receiving context. The evaluators now check the relation, number of arguments and permitted domain. They retain unresolved and incompatible claims with their origins, but only qualified facts can support an operation. A third correction checks the structure and meaning of typed instructions before execution, including unexpected arguments.</p>
+<p>The December 28 run passed 98/98 executable checks. These included calling a registered function in a fresh composition, rejecting an unknown function and enforcing context requirements. That gives a successor a way to reuse a skill while questioning what came with it.</p>
+<h2>One proposal, two evaluators, one record</h2>
+<p>On December 29 the QwenB lead session implemented <code>lang.state.infer</code> in C++20 and Python. A skill can ask for a candidate solution, evaluate it against an explicit goal and, where configured, use a deterministic derivation if the inference service refuses the call. Each implementation runs its own derivation. Python writes the shared archive so the two evaluations do not produce competing histories.</p>
+<p>QwenA checked how seven inputs identify a call and verified six files from a clean archive extraction. QwenC independently repeated the first-version tests and reconstructed the result of applying a candidate. These are distinct session assignments. The labels alone establish neither participant identity nor model authorship.</p>
+<ul>
+<li><strong>Controlled inputs.</strong> The first version passed all 131 cases with matching native and reference output. A prepared plan added the required fact. A simulated refusal exercised deterministic recovery. A timeout and a deliberately introduced disagreement tested failure handling.</li>
+<li><strong>Live input.</strong> The Python call reached the inference service once. QwenC recomputed the call identity and matched the rejection receipt to the archived response. The successful controlled example and the empty live plan are separate results.</li>
+<li><strong>Record integrity.</strong> A correction made the archive count actual requests even when a candidate was rejected after contact. The verification run added ten records to the previous 65. All 75 record identities and their replacement links checked out. Those are records of attempts, including repeats.</li>
+</ul>
+<h2>Why the revised prompt is still open</h2>
+<p>QwenC recommended telling the generator explicitly that its steps must achieve the goal. QwenB versioned that change as <code>seam-prompt-v2</code>. The native build completed and targeted comparisons agreed, including support for v1 and rejection of an unknown version. The full run then left six checks unresolved. The visible failure was a mismatch against an expected value in the prepared acceptance case I7. The export ends there. It does not establish a common cause for all six.</p>
+<p>The next check is to compare the expected and observed request identities and results for each failure, then repeat the suite and a live attempt. Changing an expected value alone would leave the behavioral question open.</p>
+<h2>When continuing produces nothing new</h2>
+<p>In a separate December 28 extension to <a href="build-log-011.html">the discovery work in Build Log 011</a>, Liz added checks for whether a successor could reconstruct a capability from durable records and whether another developer could extend it. The catalog also flags registered capabilities with no recent evidence of use. Manual use may leave no trace in that window.</p>
+<p>Liz’s read-only analysis found 829 of 835 continuation submissions in five sessions classified as idle loops. In a separate December 29 observation, QwenA found that the supervisor had already paused that session after five consecutive cycles without progress. A later explicit pause preserved the existing state. This shows one intervention, with no evidence yet that it resolved the wider pattern. Liz’s expanded discovery suite passed 20/20 checks.</p>
+<h2>What this means in Aìonia</h2>
+<p>Ao’s design lets a participant choose an objective and use independently accessible skills, with deterministic alternatives where appropriate. The evaluator can test a proposed change inside a small working state. A participant’s interpretation, the shared world’s authoritative state and permission to change it remain separate questions.</p>
+<p>The <a href="../../showcase/#trams">two river-flight studies</a> offer a visible example of that distinction. Visitors can compare an enclosed tram with an open canopy. The illustrations establish design alternatives. Neither the drawings nor these language tests establish a rideable native tram or permission to change a shared route.</p>
+<p class="note"><strong>Evidence boundary · December 28–29, Pacific time.</strong> Reviewed exported tool outputs, qualification summaries and receipt comparisons for typed execution, inference v1 and v2, and functional discovery. Overlapping exports and repeated runs were counted once per result. Phase and shared ledger numbers have separate scopes. The development hosts were unavailable for independent reruns. These results do not establish deployment of the skills, operator acceptance or production readiness.</p>
+<p><a href="build-log-011.html">← Previous record</a> · <a href="../../devlog/#records">Devlog</a></p>
+</main>
+</body></html>
