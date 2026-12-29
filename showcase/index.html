@@ -35,12 +35,12 @@ section{border-top:1px solid var(--line);padding:clamp(44px,6vw,95px) 0}
 .art span{pointer-events:none}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 35px;margin-top:25px}
 .tiles p{font-size:15px;border-top:1px solid var(--line);padding-top:12px}.tiles b{display:block;color:var(--paper);font-weight:600;margin-bottom:3px}
 figcaption{display:grid;grid-template-columns:40% 1fr;gap:5%;padding:24px 0 5px}figure+figure{margin-top:56px}
-iframe{display:block;width:100%;border:1px solid var(--line);border-radius:14px;background:#06090f;height:815px}
+
 .note{font-size:14px;margin-top:16px}footer{border-top:1px solid var(--line);padding:26px 0 42px;font-size:14px;color:var(--quiet);flex-wrap:wrap}
 dialog{max-width:100%;max-height:100%;padding:0;background:transparent;border:none}dialog::backdrop{background:#050b0ef5}dialog img{display:block;max-width:100vw;max-height:96vh}#close{top:15px;bottom:auto;right:15px}
-@media(max-width:900px){iframe{height:1230px}.hero p{max-width:30ch}.tiles{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.hero p{max-width:30ch}.tiles{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){header{flex-wrap:wrap;padding:14px 0;gap:9px}nav{justify-content:space-between;width:100%;font-size:14px}.hero{display:block;min-height:0;padding-bottom:30px}.hero img{position:relative;display:block;width:100%;height:auto}.hero:after{background:linear-gradient(0deg,#0d1519 0%,transparent 100%);height:26vw;top:31vw}.hero .wrap{margin-top:-5vw}.hero p{max-width:100%}.hero .zoom{top:10px;right:10px;bottom:auto;font-size:12px}h1{font-size:clamp(50px,15vw,90px);margin:5px 0 14px}.hero a{margin-top:20px}
-.band,.spread,figcaption{display:block}.spread p{width:auto;margin-top:17px}.tiles{gap:16px}.art .zoom{bottom:8px;right:8px;font-size:12px;padding:5px 10px}.spread{margin-bottom:22px}figcaption{padding-top:18px}figure+figure{margin-top:34px}iframe{height:1260px}body{font-size:16px}.k{font-size:11px}}
+.band,.spread,figcaption{display:block}.spread p{width:auto;margin-top:17px}.tiles{gap:16px}.art .zoom{bottom:8px;right:8px;font-size:12px;padding:5px 10px}.spread{margin-bottom:22px}figcaption{padding-top:18px}figure+figure{margin-top:34px}body{font-size:16px}.k{font-size:11px}}
 nav{flex-wrap:wrap}.folio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}.folio figure{margin:0}.folio figcaption{display:block;padding:16px 0 0}.folio h3{font-size:clamp(24px,2.3vw,34px);margin-bottom:8px}.folio p{font-size:16px;color:var(--quiet)}.folio .zoom{font-size:13px;padding:4px 11px;bottom:8px;right:8px}.folio .art a{padding-bottom:36px}.folio .zoom{bottom:2px;background:var(--bg);color:var(--jade);border:none}.folio .art{display:flow-root}.folio figcaption{padding-top:0}.folio a:focus-visible{outline-offset:2px}
 @media(max-width:760px){.folio{grid-template-columns:1fr}nav{gap:10px 16px;justify-content:flex-start}header{flex-wrap:wrap}}@media(max-width:1000px){header{flex-wrap:wrap;padding-block:12px}}
 
@@ -54,10 +54,10 @@ dialog img{display:block;margin:auto;object-fit:contain}
 dialog:has(#image-note:not([hidden])) img{max-height:70dvh}
 #adult-rule{max-width:55ch}#adult-rule p{width:auto}#adults>.folio{margin-top:32px}#adults>figure .art{padding-bottom:36px}#adults>figure .zoom{bottom:0}.anatomy a{font-size:14px}
 .timing{padding:0;list-style:none}.timing li{border-top:1px solid var(--line);padding:1em 0;display:grid;grid-template-columns:clamp(100px,20%,220px) 1fr;gap:10px}.timing span{color:var(--gold);font-variant-numeric:tabular-nums}.timing p{color:var(--quiet);max-width:72ch}#flight .art{padding-bottom:38px}#flight .zoom{bottom:0}.folio .finale{grid-column:1/-1;width:min(100%,850px);justify-self:center}#trams{scroll-margin-top:100px}</style>
-</head>
+<style>header.wrap{flex-wrap:wrap;padding-block:14px}header.wrap nav{gap:10px 20px}nav a[href^="../"]{color:var(--jade)}</style></head>
 <body id="top">
 <header class="wrap"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav aria-label="Showcase"><a href="#city">City</a><a href="#afternoon">Storyboard</a><a href="#adults">Adults</a><a href="#wisps">Wisp guide</a><a href="#flight">Flight</a><a href="#orbit">Orbit</a><a href="#sun">Stellar Aperture</a></nav></header>
+<nav aria-label="Showcase"><a href="#city">City</a><a href="#afternoon">Storyboard</a><a href="#adults">Adults</a><a href="#wisps">Wisp guide</a><a href="#flight">Flight</a><a href="#orbit">Orbit</a><a href="../stellar-aperture/">Stellar Aperture</a><a href="../aerial-rite/">Aerial rite</a><a href="../new-forms/">New forms</a><a href="../traversals/">Traversals</a></nav></header>
 <main>
 <div class="hero">
 <img aria-describedby="anatomy-market" data-anatomy="#Adult" src="market.webp" fetchpriority="high" width="1672" height="941" alt="A Motheren shopper reaches for fruit beside a canal. A young Motheren greets a golden wisp across from the nursery.">
@@ -112,9 +112,7 @@ dialog:has(#image-note:not([hidden])) img{max-height:70dvh}
 <figure><div class="art"><a href="harbor.webp"><img loading="lazy" src="harbor.webp" width="1672" height="941" alt="Ring-shaped orbital harbor with vaulted docking galleries and an asymmetric cluster of ivory towers above a blue planet."><span class="zoom">Enlarge harbor +</span></a></div>
 <figcaption><h3>The orbital harbor</h3><p>Ships approach the ring through wide openings. Inside, vaulted quays lead toward the central terraces. Imagine arriving here and recognizing the arches of your neighborhood before you even step off the ship.</p></figcaption></figure>
 </section>
-<section id="sun"><div class="spread"><div><div class="k">03 &nbsp; / &nbsp; Interactive prototype</div><h2>Compose a sun</h2></div><p>Each Domain could inherit one generator and define its own star. Try a turquoise corona over an amber surface, then open the iris. Save your seven layers as a recipe to revisit later.</p></div>
-<iframe title="Interactive Stellar Aperture" src="../stellar-aperture/" loading="lazy"></iframe>
-<div class="spread note"><p>This prototype demonstrates appearance and motion. Travel between Domains remains a development goal.</p><a href="../stellar-aperture/">Open the standalone version →</a></div></section>
+
 </div></main>
 <footer class="wrap"><span>Aìonia · Concepts by Ao · AI-assisted illustrations</span><a href="../">Aìonia home</a><a href="#top">Back to top ↑</a></footer>
 <dialog aria-label="Full artwork" aria-describedby="image-note"><img alt=""><p hidden id="image-note"></p><button id="close">Close ×</button></dialog>
@@ -131,15 +129,6 @@ document.querySelectorAll('.art a,[data-src]').forEach(a=>a.onclick=e=>{
  modal.showModal()
 });
 modal.onclick=()=>modal.close();
-const frame=document.querySelector('iframe');
-function fit(){
- const d=frame.contentDocument;if(!d||!d.querySelector('aside'))return;
- const narrow=frame.clientWidth<=800;
- d.querySelector('article').style.height=narrow?'390px':'auto';
- d.querySelector('main').style.minHeight='0';
- frame.style.height=Math.ceil(d.querySelector('main').getBoundingClientRect().height+3)+'px';
-}
-frame.addEventListener('load',fit);window.addEventListener('resize',fit);
+function openStar(){if(location.hash==='#sun')location.replace('../stellar-aperture/')}
+openStar();window.addEventListener('hashchange',openStar);
 </script></body></html>
-
-
