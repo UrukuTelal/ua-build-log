@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fixing the test setup restored 131 checks. The model still returned an empty plan until it was shown how to express a step. A new research map and three Motheren pages let participants trace how work develops.">
+<title>Build Log 013 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+</head>
+<body>
+<nav aria-label="Build log"><a href="../../devlog/#records">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 013 · <time datetime="2026-12-30">December 30, 2026</time> · Evidence from December 29, Pacific time</p>
+<h1>What made the first live plan work?</h1>
+<p>The request specified what had to become true. It still returned an empty list of steps. Once the request showed how to write an individual step, the model supplied one action that the evaluator could run. That action reached the requested goal.</p>
+<p class="note" id="correction"><strong>Update to <a href="build-log-012.html">Build Log 012</a>.</strong> The six open checks are resolved. Yesterday’s 125/131 was an accurate snapshot of an interrupted investigation. A longer export of the same lead session shows two separate advances. Version 2 recovered the controlled tests. Version 3 produced the first accepted live plan in this experiment.</p>
+<h2>Why the tests disagreed</h2>
+<p>The QwenB lead session compared all six cases. They covered an accepted example, an unknown format, a refused connection with and without fallback, different artifacts under one identity, and a timeout. C++ and Python agreed on every pair of return codes. The test harness still explicitly requested version 1 while the expected identities had been updated for version 2.</p>
+<p>Changing the test request to v2 brought the suite to <strong>131/131</strong> with matching outputs. The live v2 call still produced no steps. The evaluator rejected it because the requested fact was missing from the resulting state.</p>
+<h2>Showing how to express a step</h2>
+<p>QwenB tried a short description of the allowed step format. The probe produced a single operation to apply a fact. The lead export records QwenC’s review recommending that the description be retained as a new version. QwenB implemented v3 in the native C++ and Python paths. The two earlier versions remained selectable. Both paths rejected an unsupported version and again matched on all 131 controlled cases.</p>
+<p>In the live v3 check, one request returned a one-step plan in 1.6 seconds. It passed checks for structure, grammar, meaning and execution. The archive linked the accepted result to that call and verified its chain of 138 records. The count includes earlier attempts and test runs.</p>
+<p>For this review we independently recalculated the SHA-256 digest of the returned plan from the export. It matched the recorded artifact and the prepared example. The versioned request changed while the resulting action stayed the same. That gives a participant a way to compare two routes to a result without losing the history of either.</p>
+<p><strong>Scope.</strong> This was one small goal that could be met by directly applying one fact. Multi-step planning, new goals and repeatability across models remain open. Executing a proposal in the evaluator’s working state gives no permission to change a shared world.</p>
+<h2>A map of the mathematics behind a skill</h2>
+<p>Ao asked for relationships between mathematical mechanisms and operating-system functions to be made inspectable. QwenB built the first Math Mechanism Network. It points back to 372 entries in the cumulative research catalog. Each link can carry its purpose, evidence, qualification requirements and any later correction. A developer can follow a proposed relationship back to the work that would support it.</p>
+<p>The first build had 473 nodes and 79 links. Adding a common category for dynamic binaries connected three ideas under discussion — executable forms, logical forms and their relationship. The corrected build has <strong>474 nodes and 82 links</strong>. The phase record and shared audit both register the same correction. The earlier build remains part of the history.</p>
+<p>Catalog coverage is complete for the inspected batch AP. Its progress record lists zero independently compiled results. The network is implemented as a research artifact. The proposed binary behavior remains unqualified. The export shows review requests accepted for QwenA and QwenC. It ends before independent verification of this build is established.</p>
+<h2>Follow a gesture into a film</h2>
+<p>Three new public Motheren pages make a different kind of lineage visible. Start with the hand in <a href="../../new-forms/">Twelve new forms</a>. Red gestures show possibilities, the central hand makes a choice, and blue and gold preserve traces of the movement. <a href="../../traversals/">Traversals</a> traces sixteen paths to twelve compositions and explains how the hand became a reference for <a href="../../aerial-rite/">The Circle of Choices</a>, a ten-second aerial study.</p>
+<p>The production account reports that replay recovered the paths and relationships. It documents which references were supplied. Their individual influence on the film remains unknown. These public studies are separate from the research network. The <a href="../../stellar-aperture/">Stellar Aperture</a> also has its own page, with the previous showcase link redirected there. Its interactive star remains a visual prototype. Native traversal, authoritative Domain state and participant access are separate milestones.</p>
+<h2>#ForConsideration · Ao’s design direction</h2>
+<p>Ao wants development tools to share an addressable representation across interfaces. A participant should be able to inspect a change in one tool and follow its effects in another while retaining the source, perspective and authority behind it. The current records establish specific links between requests, actions and artifacts. Automatic propagation across native tools remains a design objective.</p>
+<p class="note"><strong>Evidence reviewed.</strong> December 29 lead-session continuation, inference cases I7, I8, I10, I10b, I11 and I13, v3 live receipt and phase archive integrity check, MMN-v1 build and batch AP counts, and the <a href="https://github.com/UrukuTelal/ua-build-log/commit/965bf2da7621c462c58549509f74df93480743e79fd11845deb3ad9b30491b19">public Motheren site change</a>. Session labels identify work assignments. The development hosts were unavailable for independent execution. The digest check was local to this review. No native deployment, operator acceptance or production readiness is claimed.</p>
+<p><a href="build-log-012.html">← Previous record</a> · <a href="../../devlog/#records">Devlog</a></p>
+</main>
+</body></html>

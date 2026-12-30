@@ -204,6 +204,23 @@
         "Capability discovery",
         "Continuity"
       ]
+    },
+    {
+      "id": "build-log-013",
+      "date": "2026-12-30",
+      "type": "development",
+      "title": "What made the first live plan work?",
+      "summary": "Fixing the test setup restored 131 checks. The model still returned an empty plan until it was shown how to express a step. A new research map and three Motheren pages let participants trace how work develops.",
+      "status": "v2 test correction / v3 single live acceptance / research map awaiting independent review",
+      "path": "logs/2026/build-log-013.html",
+      "tags": [
+        "Qualified inference",
+        "Functional OS",
+        "MMN-v1",
+        "Motheren",
+        "Traversals",
+        "Stellar Aperture"
+      ]
     }
   ]
 }
