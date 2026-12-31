@@ -35,9 +35,27 @@ progress{accent-color:#80c8ac;width:min(20rem,85%)}
 #controls{padding:.4rem 0;font-size:.9rem}#controls input{width:5rem;font:inherit}
 @media(max-width:600px){.bar{gap:.35rem}.bar a{margin-left:0}.bar button,.bar select{padding:.34rem}.stage{height:74dvh}}
 </style>
+<link rel="stylesheet" href="../site-nav.css">
+<script defer src="../site-nav.js"></script>
 </head>
 <body>
-<nav aria-label="Site"><a href="../">← Aìonia</a><button type="button" id="theme" hidden>Switch theme</button></nav>
+<div id="aionia-nav" role="banner"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
+<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a></nav>
+<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>About Aìonia</strong>
+<a href="../foundations/">Foundations</a>
+<a href="../participants/">Participant Spaces</a>
+<a aria-current="page" href="../sggs/">Sri Guru Granth Sahib</a>
+<a href="../about/">About Me</a></div>
+<div><strong>Explore the worlds</strong>
+<a href="../stellar-aperture/">Stellar Aperture</a>
+<a href="../aerial-rite/">Aerial rite</a>
+<a href="../new-forms/">New forms</a>
+<a href="../traversals/">Traversals</a></div>
+</nav></details></div>
 <main>
 <header>
 <p class="tag">An Aìonia reading companion</p>
@@ -79,8 +97,9 @@ progress{accent-color:#80c8ac;width:min(20rem,85%)}
 <footer><a href="../">Aìonia</a><a href="#reader">Return to reader ↑</a></footer>
 <script>
 if (/^#page=\d+$/.test(location.hash)) document.getElementById('reader').scrollIntoView();
-const button=document.getElementById('theme');button.hidden=false;
-button.onclick=()=>{const theme=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=theme;try{localStorage.setItem('ua-build-log-theme',theme)}catch{}};
+const themeSelect=document.getElementById("theme");
+themeSelect.value=document.documentElement.dataset.theme==="light"?"light":"dark";
+themeSelect.addEventListener("change",()=>{const theme=themeSelect.value==="light"?"light":"dark";document.documentElement.dataset.theme=theme;try{localStorage.setItem("ua-build-log-theme",theme)}catch(_){}});
 </script>
 <script type="module" src="./reader.js"></script>
 </body>

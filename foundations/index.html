@@ -36,10 +36,26 @@ footer{padding:1.5rem 0 2rem;font-size:.93rem;color:var(--muted)}footer span{mar
 @media(max-width:820px){.hero .greeting{margin-left:auto;margin-right:auto}.hero .intro{margin:1rem auto}.hero .atlas{order:-1;max-width:min(75%,25rem)}}
 
 .foundations{max-width:940px;margin:auto}.foundations h1{font-size:clamp(2.8rem,7vw,5rem);letter-spacing:-.055em}.foundations h2{font-size:clamp(1.85rem,4vw,2.7rem)}.foundations p{max-width:78ch}.foundations .lead{font-size:clamp(1.1rem,2vw,1.4rem);max-width:65ch}.start{padding:clamp(2rem,6vw,4rem) 0}.contents{display:flex;gap:.65rem 1.4rem;flex-wrap:wrap;margin:1.6rem 0 0;padding:0;list-style:none}.foundations section{padding:clamp(1.8rem,4vw,3rem) 0}.prompt{margin-top:1.8rem;padding:1.35rem 0}.prompt .actions{margin:1rem 0;gap:.8rem}.copy{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:.75rem 1rem;border-radius:6px;cursor:pointer}.copy:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}details{margin:1rem 0;border:1px solid var(--line);border-radius:8px;padding:.8rem 1rem}summary{cursor:pointer;color:var(--accent);font-weight:650}pre{font: .88rem/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:1rem 0 0;max-height:32rem;overflow:auto;color:var(--ink)}dl{display:grid;grid-template-columns:minmax(12rem,1fr) 2fr;gap:.8rem 1.5rem;margin:1.5rem 0}dt{color:var(--accent);font-weight:650;overflow-wrap:anywhere}dd{margin:0;color:var(--muted)}li{margin:.45rem 0;color:var(--muted)}.note{border-left:2px solid var(--gold);padding-left:1rem;color:var(--muted);font-size:.95rem}.status{color:var(--gold)}@media(max-width:600px){dl{grid-template-columns:1fr;gap:.25rem}dd{margin-bottom:.8rem}.prompt .actions{justify-content:flex-start}.mast nav{justify-content:flex-start}}
-</style></head><body>
-<header class="mast"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav aria-label="Main"><a href="../#worlds">Worlds</a><a href="../devlog/">Devlog</a><a href="./" aria-current="page">Foundations</a><a href="../experiments/">Experiments</a><a href="../sggs/">Sri Guru Granth Sahib</a><a href="../about/">About Me</a></nav>
-<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label></header>
+</style><link rel="stylesheet" href="../site-nav.css">
+<script defer src="../site-nav.js"></script>
+</head><body>
+<div id="aionia-nav" role="banner"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
+<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a></nav>
+<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>About Aìonia</strong>
+<a aria-current="page" href="../foundations/">Foundations</a>
+<a href="../participants/">Participant Spaces</a>
+<a href="../sggs/">Sri Guru Granth Sahib</a>
+<a href="../about/">About Me</a></div>
+<div><strong>Explore the worlds</strong>
+<a href="../stellar-aperture/">Stellar Aperture</a>
+<a href="../aerial-rite/">Aerial rite</a>
+<a href="../new-forms/">New forms</a>
+<a href="../traversals/">Traversals</a></div>
+</nav></details></div>
 <main class="foundations">
 <div class="start">
 <p class="kicker">Learn · Play · Do · Collaborate</p>

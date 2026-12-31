@@ -54,10 +54,28 @@ dialog img{display:block;margin:auto;object-fit:contain}
 dialog:has(#image-note:not([hidden])) img{max-height:70dvh}
 #adult-rule{max-width:55ch}#adult-rule p{width:auto}#adults>.folio{margin-top:32px}#adults>figure .art{padding-bottom:36px}#adults>figure .zoom{bottom:0}.anatomy a{font-size:14px}
 .timing{padding:0;list-style:none}.timing li{border-top:1px solid var(--line);padding:1em 0;display:grid;grid-template-columns:clamp(100px,20%,220px) 1fr;gap:10px}.timing span{color:var(--gold);font-variant-numeric:tabular-nums}.timing p{color:var(--quiet);max-width:72ch}#flight .art{padding-bottom:38px}#flight .zoom{bottom:0}.folio .finale{grid-column:1/-1;width:min(100%,850px);justify-self:center}#trams{scroll-margin-top:100px}</style>
-<style>header.wrap{flex-wrap:wrap;padding-block:14px}header.wrap nav{gap:10px 20px}nav a[href^="../"]{color:var(--jade)}</style></head>
+<style>header.wrap{flex-wrap:wrap;padding-block:14px}header.wrap nav{gap:10px 20px}nav a[href^="../"]{color:var(--jade)}</style><link rel="stylesheet" href="../site-nav.css">
+<script defer src="../site-nav.js"></script>
+</head>
 <body id="top">
-<header class="wrap"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav aria-label="Showcase"><a href="#city">City</a><a href="#afternoon">Storyboard</a><a href="#adults">Adults</a><a href="#wisps">Wisp guide</a><a href="#flight">Flight</a><a href="#orbit">Orbit</a><a href="../stellar-aperture/">Stellar Aperture</a><a href="../aerial-rite/">Aerial rite</a><a href="../new-forms/">New forms</a><a href="../traversals/">Traversals</a></nav></header>
+<div id="aionia-nav" role="banner" class="wide"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
+<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a aria-current="page" href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a></nav>
+
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>About Aìonia</strong>
+<a href="../foundations/">Foundations</a>
+<a href="../participants/">Participant Spaces</a>
+<a href="../sggs/">Sri Guru Granth Sahib</a>
+<a href="../about/">About Me</a></div>
+<div><strong>Explore the worlds</strong>
+<a href="../stellar-aperture/">Stellar Aperture</a>
+<a href="../aerial-rite/">Aerial rite</a>
+<a href="../new-forms/">New forms</a>
+<a href="../traversals/">Traversals</a></div>
+</nav></details></div>
+<nav class="wrap" aria-label="Showcase" style="display:flex;flex-wrap:wrap;gap:8px 24px;padding:14px 0"><a href="#city">City</a><a href="#afternoon">Storyboard</a><a href="#adults">Adults</a><a href="#wisps">Wisp guide</a><a href="#flight">Flight</a><a href="#orbit">Orbit</a></nav>
 <main>
 <div class="hero">
 <img aria-describedby="anatomy-market" data-anatomy="#Adult" src="market.webp" fetchpriority="high" width="1672" height="941" alt="A Motheren shopper reaches for fruit beside a canal. A young Motheren greets a golden wisp across from the nursery.">

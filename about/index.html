@@ -19,11 +19,27 @@ section{border-top:1px solid var(--line);padding:2rem 0}.experience-heading{disp
 @media(max-width:680px){.mast nav{order:3;width:100%;justify-content:space-between;font-size:.9rem;gap:.8rem}.mast{padding:1rem 0;gap:.8rem}.profile{padding-top:2.4rem}dl{grid-template-columns:1fr;gap:.15rem}dd{margin-bottom:.75rem}.workstream{padding:1rem}}
 @media print{.mast,footer,.actions{display:none}body{width:100%;background:white;color:black;font-size:10pt}.profile,section{padding:1rem 0}.workstream{background:transparent;break-inside:avoid}p,li,dd,.role,.date,.subheading,strong,dt{color:black}h1{font-size:28pt}h2{font-size:18pt}}
 </style>
+<link rel="stylesheet" href="../site-nav.css">
+<script defer src="../site-nav.js"></script>
 </head>
 <body>
-<header class="mast"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav aria-label="Main"><a href="../#worlds">Worlds</a><a href="../devlog/">Devlog</a><a href="../foundations/">Foundations</a><a href="../experiments/">Experiments</a><a href="../sggs/">Sri Guru Granth Sahib</a><a href="./" aria-current="page">About Me</a></nav>
-<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label></header>
+<div id="aionia-nav" role="banner"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
+<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a></nav>
+<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>About Aìonia</strong>
+<a href="../foundations/">Foundations</a>
+<a href="../participants/">Participant Spaces</a>
+<a href="../sggs/">Sri Guru Granth Sahib</a>
+<a aria-current="page" href="../about/">About Me</a></div>
+<div><strong>Explore the worlds</strong>
+<a href="../stellar-aperture/">Stellar Aperture</a>
+<a href="../aerial-rite/">Aerial rite</a>
+<a href="../new-forms/">New forms</a>
+<a href="../traversals/">Traversals</a></div>
+</nav></details></div>
 <main>
 <header class="profile">
 <p class="kicker">About Me</p>

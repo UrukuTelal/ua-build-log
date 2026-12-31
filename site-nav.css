@@ -1,0 +1,25 @@
+/* Shared navigation. Keep local typography and controls independent. */
+#aionia-nav,#aionia-nav *{box-sizing:border-box}
+#aionia-nav{--nav-line:var(--line,#364448);--nav-ink:var(--ink,#f1eee4);--nav-bg:var(--bg,#10181c);--nav-link:var(--accent,#99d5bc);--nav-gold:var(--gold,#e6bf82);position:relative;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:0 auto;padding:1.25rem 0;border-bottom:1px solid var(--nav-line);font:1rem/1.5 system-ui,sans-serif;color:var(--nav-ink);container-type:inline-size}
+#aionia-nav.wide{width:min(90%,1320px)}
+#aionia-nav :is(nav,details,summary,strong,label,a){margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-transform:none;letter-spacing:normal;text-decoration:none}
+#aionia-nav a,#aionia-nav summary{display:flex;align-items:center;min-height:44px}
+#aionia-nav a:hover,#aionia-nav [aria-current]{color:var(--nav-link);text-decoration:underline;text-underline-offset:6px}
+#aionia-nav :focus-visible{outline:2px solid var(--nav-link);outline-offset:3px}
+#aionia-nav .brand{gap:.55rem;font:1.65rem Georgia,serif;margin-right:auto}
+#aionia-nav .brand svg{color:var(--nav-link)}
+#aionia-nav .quick{display:flex;flex-wrap:wrap;gap:clamp(1rem,2.25vw,2rem);margin-right:auto;font-size:.97rem;width:auto}
+#aionia-nav .mode{display:block}
+#aionia-nav select{width:auto;min-height:44px;font:normal .88rem system-ui;color:var(--nav-ink);background:var(--nav-bg);border:1px solid var(--nav-line);border-radius:1.5rem;padding:.45rem .65rem}
+#aionia-nav details{position:static;display:block}
+#aionia-nav summary{gap:.55rem;border:1px solid var(--nav-link);color:var(--nav-link);border-radius:2rem;cursor:pointer;list-style:none;padding:0 1rem}
+#aionia-nav summary::-webkit-details-marker{display:none}
+#aionia-nav summary::after{content:none}
+#aionia-nav details[open] summary,#aionia-nav summary:hover{background:var(--nav-link);color:var(--nav-bg)}
+#aionia-nav details nav{position:absolute;top:100%;right:0;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:1.25rem;width:min(100%,32rem);background:var(--nav-bg);padding:1.25rem;border:1px solid var(--nav-line);box-shadow:0 14px 36px #0004;border-radius:1rem;max-height:65vh;max-height:65dvh;overflow:auto;overscroll-behavior:contain}
+#aionia-nav strong{display:block;color:var(--nav-gold);font:normal 1.2rem Georgia,serif;border-bottom:1px solid var(--nav-line);padding-bottom:.6rem;margin-bottom:.3rem}
+@container (max-width:54rem){#aionia-nav .quick{order:3;flex-basis:100%;justify-content:space-between;gap:.5rem}}
+@container (max-width:32rem){#aionia-nav details nav{grid-template-columns:1fr}#aionia-nav .brand{font-size:1.35rem;gap:.25rem}#aionia-nav .brand svg{width:28px}#aionia-nav summary{padding:0 .65rem;gap:.3rem}#aionia-nav select{padding:.3rem}#aionia-nav .quick{font-size:.88rem}}
+@container (max-width:22rem){#aionia-nav .quick{display:grid;grid-template-columns:1fr 1fr;gap:0}#aionia-nav .brand svg{display:none}}
+@media(max-width:59rem){#aionia-nav{gap:.5rem;padding:.8rem 0 .25rem}}
+@media print{#aionia-nav{display:none}}
