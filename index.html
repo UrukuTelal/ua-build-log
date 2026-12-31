@@ -40,12 +40,40 @@ footer{padding:1.5rem 0 2rem;font-size:.93rem;color:var(--muted)}footer span{mar
 .hero .greeting{font-size:1.15rem;color:var(--ink);margin-bottom:.65rem}
 .hero .intro{color:var(--ink)}
 @media(max-width:820px){.hero .greeting{margin-left:auto;margin-right:auto}.hero .intro{margin:1rem auto}.hero .atlas{order:-1;max-width:min(75%,25rem)}}
+
+.mast{position:relative;gap:1rem}
+.mast .quick{gap:clamp(1rem,2.25vw,2rem);margin-right:auto}
+.mast .quick a,.more summary,.mast .more a{display:flex;align-items:center;min-height:44px}
+.mast select{min-height:44px}
+.more summary{gap:.55rem;border:1px solid var(--accent);color:var(--accent);border-radius:2rem;cursor:pointer;list-style:none;padding:0 1rem;font-size:1rem}
+.more summary::-webkit-details-marker{display:none}
+.more summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.more[open] summary,.more summary:hover{background:var(--accent);color:var(--bg)}
+.mast .more nav{position:absolute;top:100%;right:0;z-index:5;width:min(100%,32rem);display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;background:var(--bg);padding:1.25rem;border:1px solid var(--line);box-shadow:0 14px 36px #0004;border-radius:1rem;max-height:65vh;max-height:65dvh;overflow:auto;overscroll-behavior:contain;font-size:1rem}
+.more strong{color:var(--gold);font:normal 1.2rem Georgia,serif;display:block;border-bottom:1px solid var(--line);padding-bottom:.6rem;margin-bottom:.3rem}
+@media(max-width:59rem){.mast .quick{order:3;flex-basis:100%;justify-content:space-between;gap:.5rem}.mast{gap:.6rem;padding:.8rem 0 .25rem}}
+@media(max-width:34rem){.mast .more nav{grid-template-columns:1fr;justify-content:stretch}.mast .brand{font-size:1.35rem;gap:.25rem}.mast .brand svg{width:28px}.more summary{padding:0 .65rem;gap:.3rem}.mast select{padding:.3rem}.mast .quick{font-size:.88rem}}
+@media(max-width:23rem){.mast .quick{display:grid;grid-template-columns:1fr 1fr;gap:0}.mast{gap:.35rem}.mast .brand svg{display:none}}
 </style>
 </head>
 <body>
 <header class="mast"><a class="brand" href="./"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav aria-label="Main"><a href="./#worlds">Worlds</a><a href="./showcase/">Showcase</a><a href="./devlog/">Devlog</a><a href="./foundations/">Foundations</a><a href="./experiments/">Experiments</a><a href="./participants/">Participant Spaces</a><a href="./sggs/">Sri Guru Granth Sahib</a><a href="./about/">About Me</a><a href="./aerial-rite/">Aerial rite</a><a href="./new-forms/">New forms</a><a href="./traversals/">Traversals</a></nav>
-<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label></header>
+<nav class="quick" aria-label="Main"><a href="./#worlds">Worlds</a><a href="./experiments/">Experiments</a><a href="./showcase/">Showcase</a><a href="./devlog/">Devlog</a></nav>
+<label class="mode"><select id="theme" aria-label="Color theme"><option value="dark">Dark</option><option value="light">Light</option></select></label>
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>About Aìonia</strong>
+<a href="./foundations/">Foundations</a>
+<a href="./participants/">Participant Spaces</a>
+<a href="./sggs/">Sri Guru Granth Sahib</a>
+<a href="./about/">About Me</a></div>
+<div><strong>Explore the worlds</strong>
+<a href="./stellar-aperture/">Stellar Aperture</a>
+<a href="./aerial-rite/">Aerial rite</a>
+<a href="./new-forms/">New forms</a>
+<a href="./traversals/">Traversals</a></div>
+</nav></details></header>
 <main>
 <div class="hero" id="about">
 <div>
@@ -144,6 +172,21 @@ footer{padding:1.5rem 0 2rem;font-size:.93rem;color:var(--muted)}footer span{mar
 </main>
 <footer><span>Aìonia · Civilizational Playgrounds</span><a href="./devlog/">Devlog</a><a href="./sggs/">Sri Guru Granth Sahib</a><a href="https://github.com/UrukuTelal/ua-build-log">GitHub ↗</a><a href="./about/">About Me</a></footer>
 <script>
+const siteMenu=document.getElementById("site-menu");
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape" && siteMenu.open){
+    siteMenu.open=false;
+    siteMenu.querySelector("summary").focus();
+  }
+});
+function closeOutside(event){
+  if(siteMenu.open && !siteMenu.contains(event.target)) siteMenu.open=false;
+}
+document.addEventListener("click",closeOutside);
+document.addEventListener("focusin",closeOutside);
+siteMenu.querySelector("nav").addEventListener("click",event=>{
+  if(event.target.closest("a")) siteMenu.open=false;
+});
 const themeSelect=document.getElementById("theme");
 themeSelect.value=document.documentElement.dataset.theme==="light"?"light":"dark";
 themeSelect.addEventListener("change",()=>{const theme=themeSelect.value==="light"?"light":"dark";document.documentElement.dataset.theme=theme;try{localStorage.setItem("ua-build-log-theme",theme)}catch(_){}});
