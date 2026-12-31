@@ -1,0 +1,401 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Recipes · Aìonia</title>
+<style>
+html{color-scheme:dark;--bg:#12191d;--fg:#f1eee4;--m:#b4c4c4;--l:#364448;--a:#99d5bc;--g:#e6bf82;--p:#192428}
+html.light{color-scheme:light;--bg:#f6f3eb;--fg:#172d2e;--m:#435957;--l:#becdc6;--a:#1b6656;--g:#85501c;--p:#ebece2}
+*{box-sizing:border-box}body{width:min(90%,1120px);margin:auto;background:var(--bg);color:var(--fg);font:1rem/1.55 system-ui}header,.bar,.brand,.tools,.tabs{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.bar{justify-content:space-between}header{padding:18px 0;border-bottom:1px solid var(--l)}.brand{font:1.65rem Georgia}.brand svg,summary:after{color:var(--a)}small,.label{font:bold .73rem/1.5 system-ui;text-transform:uppercase;letter-spacing:.13em;color:var(--g)}button,select,input{font:inherit;color:inherit;padding:9px 14px;border:1px solid var(--l);border-radius:9px;background:var(--bg);max-width:100%}button,select,summary{cursor:pointer}button:hover,select:hover,summary:hover{color:var(--g)}:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+.hero{display:grid;grid-template-columns:3fr 2fr;align-items:center;padding:30px 0}.hero svg{width:100%;color:var(--a)}h1,h2,h3,p{margin:0}h1{font:clamp(4.5rem,9vw,7.5rem)/1.08 Georgia;letter-spacing:-.06em;margin:4px 0 12px}.hero p{max-width:530px;font-size:1.12rem;color:var(--m)}
+.tabs{border-bottom:1px solid var(--l);gap:24px}.tabs button{padding:12px 0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font-weight:600;color:var(--m)}.tabs [aria-pressed=true]{color:var(--a);border-color:var(--a)}.tools{padding:20px 0}input[type=search]{flex:1;min-width:160px}#count,footer,.sub{color:var(--m);font-size:.9rem}#count{margin:0 0 13px}
+details{border-top:1px solid var(--l)}summary{display:grid;grid-template-columns:1fr 2.6fr 1fr auto;align-items:center;gap:18px;padding:20px 8px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:1.6rem}details[open] summary:after{content:'−'}summary strong{font:1.45rem Georgia}summary span{font-size:.87rem;color:var(--a)}summary em{font-size:.82rem;color:var(--m);font-style:normal;text-align:right}.content,#kit{padding:clamp(16px,3vw,34px);background:var(--p);margin-bottom:18px;border-radius:12px}.cols{display:grid;grid-template-columns:1fr 2fr;gap:30px}h3{font-size:.85rem;color:var(--g);margin:16px 0 4px}ul,ol{margin:0;padding-left:21px}li{margin-bottom:5px}.jump{color:var(--a);padding:5px 9px;margin:4px 5px 4px 0}.lead{font:1.38rem/1.4 Georgia}footer{border-top:1px solid var(--l);padding:24px 0 55px}#items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px;margin:15px 0}label{display:flex;align-items:start;gap:5px;font-size:.9rem}input[type=checkbox]{accent-color:var(--a);width:18px;height:18px;flex-shrink:0}#kit .bar{margin-top:12px}.result{padding:0 8px 15px;color:var(--g);font-size:.9rem}
+@media(max-width:700px){.hero{display:block;padding:28px 0 10px}.hero svg{display:block;max-width:300px;margin:auto}.cols{display:block}summary{grid-template-columns:1fr auto;gap:6px}summary strong{grid-row:2;grid-column:1/-1}summary:after{grid-area:1/2/2/3}summary em{text-align:left}.tabs{gap:15px;font-size:.93rem}.tools>*{width:100%}header small{display:none}.hero p{font-size:1rem}}
+html{--ink:var(--fg);--accent:var(--a);--line:var(--l);--gold:var(--g)}
+</style>
+<link rel="stylesheet" href="../site-nav.css">
+<script defer src="../site-nav.js"></script>
+<div id="aionia-nav" role="banner"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
+<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a><a aria-current="page" href="../recipes/">Recipes</a></nav>
+<label class="mode"><select id=theme aria-label="Appearance"><option>Dark</option><option>Light</option><option>System</option></select></label>
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>About Aìonia</strong>
+<a href="../foundations/">Foundations</a>
+<a href="../participants/">Participant Spaces</a>
+<a href="../sggs/">Sri Guru Granth Sahib</a>
+<a href="../about/">About Me</a></div>
+<div><strong>Explore the worlds</strong>
+<a href="../stellar-aperture/">Stellar Aperture</a>
+<a href="../aerial-rite/">Aerial rite</a>
+<a href="../new-forms/">New forms</a>
+<a href="../traversals/">Traversals</a></div>
+</nav></details></div>
+<main><div class=hero><div><small>Field guide &nbsp; / &nbsp; Learn · Play · Do</small><h1>Recipes</h1><p>How do you pass on a family chili, a way of reading a screen, or a neighborhood seed library? Start with what you have. Follow each recipe back to the people and practices it grew from.</p></div>
+<svg viewBox="0 0 420 244" aria-hidden=true fill=none stroke=currentColor stroke-width=1.5 stroke-linecap=round>
+<g opacity=".38"><ellipse cx="210" cy="128" rx="197" ry="91" stroke-dasharray="2 6"/><circle cx="210" cy="128" r="106"/><path d="M10 128H410M210 6V236" stroke-dasharray="3 8"/></g>
+<g stroke="var(--g)"><path d="M54 157 Q110 102 208 160 T369 117M113 76 Q209 6 323 81" stroke-dasharray="3 6"/><circle cx="54" cy="157" r="5"/><circle cx="369" cy="117" r="5"/><circle cx="113" cy="76" r="4"/><circle cx="323" cy="81" r="4"/></g>
+<path d="M210 175Q227 117 202 83M214 124Q255 69 287 71M212 119Q186 105 149 98"/>
+<g fill="var(--p)"><path d="M215 121 Q218 56 303 54 Q276 118 215 121ZM211 118 Q142 124 119 80 Q181 64 211 118ZM206 91 Q160 68 193 17 Q224 55 206 91Z"/></g>
+<path d="M215 121Q250 78 303 54M211 118Q174 90 119 80M206 91L193 17M237 98L244 77M237 98L267 95M251 87L263 65M181 101L148 106M181 101L166 83M200 63L185 49"/>
+<g stroke="var(--g)"><path fill="var(--p)" d="M159 162Q213 120 256 169Q224 213 159 162Z"/><path d="M159 162Q195 180 256 169M209 174Q216 200 190 222M210 186L234 217M202 206L173 209M219 198L245 196"/></g>
+<g transform="translate(88 126)" fill="var(--p)"><path d="M-26 0H26Q20 28 0 28T-26 0ZM-12 29H12M-10 -7Q-16 -13 -10 -21M1 -7Q-5 -13 1 -21M12 -7Q6 -13 12 -21"/></g>
+<g transform="translate(323 134)" fill="var(--p)"><rect x="-27" y="-20" width="54" height="36" rx="4"/><path d="M0 16V24M-12 24H12M-16 -9L-8 -3L-16 3M-2 4H12"/></g></svg></div>
+<div class=tabs><button id=browse aria-pressed=true>Explore recipes</button><button id=have aria-pressed=false>What can I make?</button></div>
+<div class=tools><input type=search id=query placeholder="Search by recipe, ingredient or method" aria-label="Search recipes"><select id=domain aria-label="Domain"><option value="">All domains</option></select><button id=reset>Reset</button></div>
+<section id=kit hidden><p class=lead>What do you have?</p><p class=sub>Check resources to see which recipes they support. Counts include ingredients from earlier recipes. They measure coverage only. Review the method and its limits before trying it.</p><div class=bar><button id=sample>Try paper + pencil</button><button id=clear>Clear supplies</button></div><details><summary style="display:flex;justify-content:space-between">Choose individual resources</summary><div id=items></div></details></section>
+<p id=count role=status></p><section id=list aria-label="Recipe collection"></section></main>
+<footer>Recipes grow through practice. Keep the source, record what changed and leave the next person a way to check the result.</footer>
+<script type="application/json" id=data>[
+  {
+    "id": "chili",
+    "domain": "Cooking & nutrition",
+    "title": "Ao’s family chili",
+    "objective": "Build a bowl with two textures of beef, three kinds of beans and four kinds of fresh chile.",
+    "inputs": [
+      "Slow-roasted beef cubes",
+      "Seasoned, browned ground beef",
+      "Canned red, kidney and pinto beans",
+      "2–3 Anaheim, 2–3 poblano, 1–2 jalapeño and 3 Fresno peppers",
+      "Onions",
+      "Chunky canned tomatoes",
+      "Chili powder",
+      "Salsa",
+      "Tomato paste or ketchup",
+      "Pot and stove"
+    ],
+    "method": [
+      "Dice and caramelize the onions. Clean and dice the peppers. Set aside some of the hotter ones for adjusting the heat.",
+      "Soften the peppers with the onions. Stir in chili powder, tomatoes, salsa and a little tomato paste.",
+      "Combine the cooked meats and beans with the sauce. Simmer until the flavors come together. Record the amounts and yield for the next cook."
+    ],
+    "qualification": "Taste for distinct chile flavors. Check that the cubes hold together and the beans stay intact. Quantities beyond peppers are still open.",
+    "variation": "Ao also uses ketchup as an alternative. Compare sweetness in a small portion first.",
+    "lineage": "Ao’s family ingredient notes with a proposed cooking sequence.",
+    "requires": [],
+    "status": "Family draft",
+    "enables": []
+  },
+  {
+    "id": "bites",
+    "domain": "Cooking & nutrition",
+    "title": "Honey peanut butter cloud bites",
+    "objective": "Experiment with a crisp crust and soft marshmallow center.",
+    "inputs": [
+      "Peanut butter",
+      "Whipped honey",
+      "Marshmallows",
+      "Cream",
+      "Flour",
+      "Egg",
+      "Baking powder",
+      "Vanilla and salt",
+      "Panko",
+      "Frying oil"
+    ],
+    "method": [
+      "Sketch the layers from the inside out. Enclose marshmallow in thick peanut butter and honey batter, with cream to adjust texture.",
+      "Compare plain panko with panko and crushed peanuts as crusts. Write down portion weight and coating pickup."
+    ],
+    "qualification": "Open question for a kitchen test — can the center cook through before the coating darkens? This is a design sketch with no validated frying time or yield.",
+    "variation": "Change only crust thickness between samples. Contains peanuts, wheat, milk and egg.",
+    "lineage": "Ao’s dessert idea and collaborative batter sketch.",
+    "requires": [],
+    "status": "Concept",
+    "enables": []
+  },
+  {
+    "id": "read",
+    "domain": "Computing",
+    "title": "Read the same text two ways",
+    "objective": "Compare what a screenshot shows with what an editor exposes to accessibility tools.",
+    "inputs": [
+      "Test editor",
+      "Screen capture and OCR",
+      "Accessibility inspector"
+    ],
+    "method": [
+      "Type “Alpha 7 beta ",
+      " O0 l1” in a disposable document. Keep the exact source as your reference.",
+      "Capture only the test area and run text recognition. Read the same editor through its accessibility interface with permission.",
+      "Change one token without saving. Repeat both observations. Compare characters, separators, target and time. Restore the view and check for saved captures or clipboard changes."
+    ],
+    "qualification": "SkyDive reported omitted words at 150% zoom. A second copy method repeated the omission. At 200% the words returned, with other errors. Bounds and caret changed too. Two manual accessibility snapshots tracked successive values, including an unsaved edit. Neither route proved general equivalence.",
+    "variation": "Hold pixels fixed when comparing copy methods. Check for a supported value pattern separately from an empty value.",
+    "lineage": "SkyDive’s reported desktop trials, adapted to a short synthetic exercise. No autonomous integration demonstrated.",
+    "requires": [],
+    "status": "Observed trial",
+    "enables": [
+      "local"
+    ]
+  },
+  {
+    "id": "inventory",
+    "domain": "Survival",
+    "title": "A daylight resource map",
+    "objective": "Identify supplies and gaps before planning a practice outing.",
+    "inputs": [
+      "Paper",
+      "Pencil"
+    ],
+    "method": [
+      "Draw a familiar indoor practice area. Mark available supplies for water, light, warmth and communication.",
+      "Distinguish checked items from assumptions. Mark one inaccessible shelf and trace what becomes unavailable."
+    ],
+    "qualification": "A partner can locate each checked item and identify missing resources. This rehearsal cannot establish emergency readiness.",
+    "variation": "Use raised markers and a spoken key. Keep private locations off shared copies.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": [
+      "shelf"
+    ]
+  },
+  {
+    "id": "seed",
+    "domain": "Agriculture",
+    "title": "A seed exchange envelope",
+    "objective": "Carry the story of a planting into another garden.",
+    "inputs": [
+      "Paper",
+      "Pencil",
+      "Dry garden seeds"
+    ],
+    "method": [
+      "Fold a paper pocket and tuck the flap closed.",
+      "Record species, variety if known, origin, date and permission to share. Label unknowns."
+    ],
+    "qualification": "A recipient can identify the batch and distinguish observation from a germination claim.",
+    "variation": "Keep a duplicate label in the garden record.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": [
+      "garden"
+    ]
+  },
+  {
+    "id": "weave",
+    "domain": "Crafting",
+    "title": "A paper weave",
+    "objective": "Make a flexible patterned square from scraps.",
+    "inputs": [
+      "Paper",
+      "Scissors"
+    ],
+    "method": [
+      "Cut eight equal strips. Lay four side by side.",
+      "Weave each remaining strip over and under, alternating the starting position."
+    ],
+    "qualification": "Each crossing alternates. The pattern repeats after two rows.",
+    "variation": "Try two contrasting textures for a tactile pattern.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": []
+  },
+  {
+    "id": "bridge",
+    "domain": "Engineering",
+    "title": "A folded paper span",
+    "objective": "See how a change of shape affects stiffness.",
+    "inputs": [
+      "Paper",
+      "Two books",
+      "Coins"
+    ],
+    "method": [
+      "Set two books a handspan apart and bridge them with a sheet. Add coins one by one until it sags.",
+      "Repeat with the same sheet folded lengthwise into accordion pleats. Keep the gap and coin placement fixed."
+    ],
+    "qualification": "Record both counts at the same sag threshold. Repeat before drawing a conclusion.",
+    "variation": "Change only the pleat depth next time.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": []
+  },
+  {
+    "id": "roles",
+    "domain": "Social",
+    "title": "A rotating steward",
+    "objective": "Share responsibility without losing unfinished work.",
+    "inputs": [
+      "Paper",
+      "Pencil",
+      "Willing partner"
+    ],
+    "method": [
+      "Choose a shared task and agree on what each person may change.",
+      "Write the last completed action and next unresolved question. Swap roles with consent."
+    ],
+    "qualification": "The incoming steward can continue without repeating work and can decline the role.",
+    "variation": "Use a spoken handoff and ask the listener to restate the next step.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": [
+      "shelf"
+    ]
+  },
+  {
+    "id": "shelf",
+    "domain": "Infrastructure",
+    "title": "A shared supply shelf",
+    "objective": "Turn a resource map into a small lending system.",
+    "inputs": [
+      "Shelf",
+      "Labels"
+    ],
+    "method": [
+      "Select shareable items on the map. Give each a stable label and a return location.",
+      "Have the steward record one loan and hand the record to a successor."
+    ],
+    "qualification": "A second steward can reconcile what is present, loaned and unavailable.",
+    "variation": "Use movable tokens instead of a written log.",
+    "lineage": "Combines the resource map and steward exercise.",
+    "requires": [
+      "inventory",
+      "roles"
+    ],
+    "status": "Try it",
+    "enables": [
+      "garden"
+    ]
+  },
+  {
+    "id": "field",
+    "domain": "Ecology",
+    "title": "A patch through time",
+    "objective": "Observe change in a small habitat without disturbing it.",
+    "inputs": [
+      "Paper",
+      "Pencil",
+      "Viewing spot"
+    ],
+    "method": [
+      "Choose a fixed viewpoint. Sketch landmarks and mark a small boundary.",
+      "Return at another time. Record light, weather and visible changes."
+    ],
+    "qualification": "A second observer can find the patch. Mark anything obscured as unknown.",
+    "variation": "Repeat at the same hour on another day.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": [
+      "garden"
+    ]
+  },
+  {
+    "id": "garden",
+    "domain": "Civilizational seeds",
+    "title": "Start a neighborhood seed library",
+    "objective": "Combine stewardship, shared infrastructure and garden knowledge into a practice exchange.",
+    "inputs": [
+      "Willing partner"
+    ],
+    "method": [
+      "Place the labeled batch on the shared shelf. Attach a copy of the patch observations and record what is unknown.",
+      "Rehearse a loan and return. Pass stewardship to another participant and let them repeat the cycle using the records."
+    ],
+    "qualification": "A new steward can trace the batch, explain sharing conditions and identify what to check next.",
+    "variation": "Try a traveling box. Preserve batch identifiers and keep the original contributor’s conditions.",
+    "lineage": "A proposed composition of four domains plus the prerequisite recipes.",
+    "requires": [
+      "seed",
+      "shelf",
+      "field"
+    ],
+    "status": "Seed proposal",
+    "enables": []
+  },
+  {
+    "id": "art",
+    "domain": "Artistic",
+    "title": "One motif, three generations",
+    "objective": "Let another maker inherit a drawing method.",
+    "inputs": [
+      "Paper",
+      "Pencil"
+    ],
+    "method": [
+      "Draw a curve. Branch twice from its midpoint. Repeat on each new branch at half the scale.",
+      "Give another maker the rule and let them draw without seeing the original."
+    ],
+    "qualification": "Compare the shared branching structure and record which choices created differences.",
+    "variation": "Translate each branch into a cut-paper strip.",
+    "lineage": "Inspired by Ao’s Motheren workflow of reusable parts and recorded transformations.",
+    "requires": [],
+    "status": "Try it",
+    "enables": []
+  },
+  {
+    "id": "compare",
+    "domain": "Methodology",
+    "title": "Test a substitution",
+    "objective": "Decide which properties a substitute must preserve.",
+    "inputs": [
+      "Paper",
+      "Pencil"
+    ],
+    "method": [
+      "Choose one recipe and write down a required result and a permitted difference.",
+      "Repeat with one input changed. Keep the reference result and record any new side effects."
+    ],
+    "qualification": "State the conditions where the two methods agreed. Record one limit or untested condition.",
+    "variation": "Have a partner evaluate the samples without knowing which is which.",
+    "lineage": "Proposed exercise",
+    "requires": [],
+    "status": "Try it",
+    "enables": [
+      "local"
+    ]
+  },
+  {
+    "id": "local",
+    "domain": "Civilizational seeds",
+    "title": "Rebuild an observation method",
+    "objective": "Pass a locally usable capability to a new participant.",
+    "inputs": [
+      "Authorized local workspace",
+      "Willing partner"
+    ],
+    "method": [
+      "Preserve the synthetic fixture, method, dependency versions and expected results. Exclude credentials and private captures.",
+      "Ask a consenting partner to reconstruct the observation in a fresh workspace using only the recorded local dependencies.",
+      "Have them test a changed fixture and leave a corrected recipe for another participant."
+    ],
+    "qualification": "Record what ran without the hosted originator and what still depended on it. A matching string alone cannot prove inheritance.",
+    "variation": "Swap one recognition engine. Recheck fidelity, permissions and side effects. Each participant retains independent control.",
+    "lineage": "Proposed local reconstruction experiment informed by SkyDive and the bounded recursive development trials.",
+    "requires": [
+      "read",
+      "compare"
+    ],
+    "status": "Seed proposal",
+    "enables": []
+  }
+]</script>
+<script>
+const $=s=>document.getElementById(s),recipes=JSON.parse($('data').textContent),by=id=>recipes.find(r=>r.id===id),unique=a=>[...new Set(a)],all=r=>unique([...r.inputs,...r.requires.flatMap(id=>all(by(id)))]),supplies=unique(recipes.flatMap(all)).sort(),stock=new Set()
+let reverse=false
+const media=matchMedia('(prefers-color-scheme: light)')
+function theme(){document.documentElement.classList.toggle('light',$('theme').value==='Light'||$('theme').value==='System'&&media.matches)}
+$('theme').onchange=theme;media.onchange=theme
+unique(recipes.map(r=>r.domain)).sort().forEach(d=>$('domain').add(new Option(d,d)))
+$('items').innerHTML=supplies.map((v,i)=>'<label><input type=checkbox value="'+i+'">'+v+'</label>').join('')
+$('items').onchange=e=>{let x=supplies[e.target.value];if(e.target.checked)stock.add(x);else stock.delete(x);render()}
+function fill(a){stock.clear();a.forEach(v=>stock.add(v));document.querySelectorAll('#items input').forEach(i=>i.checked=stock.has(supplies[i.value]));render()}
+$('clear').onclick=()=>fill([]);$('sample').onclick=()=>fill(['Paper','Pencil'])
+function mode(v){reverse=v;$('kit').hidden=!v;$('browse').setAttribute('aria-pressed',!v);$('have').setAttribute('aria-pressed',v);render()}
+$('browse').onclick=()=>mode(false);$('have').onclick=()=>mode(true)
+function reset(){ $('query').value='';$('domain').value='';fill([])}
+$('reset').onclick=reset;$('query').oninput=render;$('domain').onchange=render
+const links=(s,a)=>a.length?'<h3>'+s+'</h3>'+a.map(id=>'<button class=jump data-go="'+id+'">'+by(id).title+' ↗</button>').join(''):''
+function render(){
+const missing=r=>all(r).filter(x=>!stock.has(x))
+let rows=recipes.filter(r=>(!$('domain').value||r.domain===$('domain').value)&&[r.title,r.domain,r.objective,...all(r),...r.method,r.lineage,r.variation,r.qualification].join(' ').toLowerCase().includes($('query').value.toLowerCase().trim()))
+if(reverse)rows.sort((a,b)=>missing(a).length-missing(b).length)
+$('count').textContent=rows.length?rows.length+(rows.length===1?" recipe":" recipes")+(reverse?' · '+rows.filter(r=>!missing(r).length).length+' with all listed resources · '+rows.filter(r=>missing(r).length===1).length+' one resource away':' · '+unique(rows.map(r=>r.domain)).length+ (unique(rows.map(r=>r.domain)).length===1?' domain':' domains')):'No matching recipes. Try another domain or reset.'
+$('list').innerHTML=rows.map(r=>{let m=missing(r);return `<details id="${r.id}"><summary><span>${r.domain}</span><strong>${r.title}</strong><em>${r.status}</em></summary><div class=content><p class=lead>${r.objective}</p><div class=cols><div><h3>What you need</h3><ul>${r.inputs.map(x=>'<li>'+x+'</li>').join('')}</ul>${links('Builds on',r.requires)}${links('What this makes possible',r.enables)}<h3>Lineage</h3>${r.lineage}</div><div><h3>Method</h3><ol>${r.method.map(x=>'<li>'+x+'</li>').join('')}</ol><h3>How to check</h3>${r.qualification}<h3>Try a variation</h3>${r.variation}</div></div></div></details>`+(reverse?'<div class=result>'+(m.length?'Still needed · '+m.join(' · '):'All listed resources selected')+'</div>':'')}).join('')
+}
+$('list').onclick=e=>{const id=e.target.dataset.go;if(!id)return;$('query').value='';$('domain').value='';render();$(id).open=true;$(id).firstChild.focus();$(id).scrollIntoView()}
+render()
+</script></html>
