@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Showcase · The Motheren | Aìonia</title>
-<meta name="description" content="Explore a Motheren canal city, its architecture, spacecraft and orbital harbor, then compose a Domain’s sun in the interactive Stellar Aperture.">
+<title>Showcase · Art and living worlds | Aìonia</title>
+<meta name="description" content="Explore interactive worlds, Motheren illustrations and field guides. Find artwork by participant and trace its sources.">
 <style>
 *{box-sizing:border-box}
 :root{--bg:#10181c;--paper:#fbf2e3;--gold:#f1c686;--jade:#a1decb;--line:#354347;--quiet:#bfd0cf}
@@ -59,28 +59,35 @@ dialog:has(#image-note:not([hidden])) img{max-height:70dvh}
 </head>
 <body id="top">
 <div id="aionia-nav" role="banner" class="wide"><a class="brand" href="../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a aria-current="page" href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a><a href="../recipes/">Recipes</a></nav>
+<nav class="quick" aria-label="Main"><a href="../#worlds">Worlds</a><a href="../experiments/">Experiments</a><a aria-current="page" href="../showcase/">Showcase</a><a href="../devlog/">Devlog</a><a href="../recipes/">Recipes</a><a href="../catalog/">Search</a></nav>
 
 <details class="more" id="site-menu">
 <summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
 <nav aria-label="More destinations">
-<div><strong>About Aìonia</strong>
-<a href="../foundations/">Foundations</a>
-<a href="../participants/">Participant Spaces</a>
-<a href="../sggs/">Sri Guru Granth Sahib</a>
-<a href="../about/">About Me</a></div>
-<div><strong>Explore the worlds</strong>
-<a href="../stellar-aperture/">Stellar Aperture</a>
-<a href="../aerial-rite/">Aerial rite</a>
-<a href="../new-forms/">New forms</a>
-<a href="../traversals/">Traversals</a></div>
+<div><strong>People &amp; ideas</strong>
+<a href="../about/">About Ao</a><a href="../participants/">Participant Spaces</a><a href="../foundations/">Foundations</a><a href="../sggs/">Sri Guru Granth Sahib</a></div>
+<div><strong>Motheren studies</strong>
+<a href="../showcase/#motheren">City &amp; field guide</a><a href="../aerial-rite/">Aerial rite</a><a href="../new-forms/">New forms</a><a href="../traversals/">Traversals</a></div>
+<div><strong>Development &amp; tools</strong>
+<a href="../experiments/#reproduce">Reproduce an experiment</a><a href="../stellar-aperture/">Stellar Aperture</a><a href="../foundations/#pools">Domain Pools</a><a href="../devlog/#records">Search the devlog</a></div>
+<div><strong>Worlds &amp; inheritance</strong>
+<a href="../showcase/inheritance/">Aesthetics of Aretology</a><a href="../showcase/The-Hidden-Reach.html">The Hidden Reach</a><a href="../showcase/The-Second-Spring.html">The Second Spring</a><a href="../showcase/Borrowed-Dawn.html">Borrowed Dawn</a></div>
 </nav></details></div>
-<nav class="wrap" aria-label="Showcase" style="display:flex;flex-wrap:wrap;gap:8px 24px;padding:14px 0"><a href="#city">City</a><a href="#afternoon">Storyboard</a><a href="#adults">Adults</a><a href="#wisps">Wisp guide</a><a href="#flight">Flight</a><a href="#orbit">Orbit</a><a href="The-Hidden-Reach.html">The Hidden Reach</a><a href="inheritance/">Aesthetics of Aretology</a><a href="Borrowed-Dawn.html">Borrowed Dawn</a></nav>
+<style>
+#shelf{padding:30px 0 24px}#shelf h1{font-size:clamp(40px,5vw,76px);margin:0}#shelf form,#shelf .leadrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}#shelf form{justify-content:start}#shelf input,#shelf button{font:inherit;padding:10px 14px;background:#17282e;color:var(--paper);border:1px solid #597575;border-radius:9px;max-width:100%}#shelf button{background:var(--jade);color:#10181c}#shelf .series{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:12px;margin:20px 0 12px}#shelf .series a{border:1px solid #48625f;padding:18px;border-radius:14px;background:linear-gradient(115deg,#203a3c,#112227);text-decoration:none;font:26px Georgia;color:#fff3dd}#shelf .series a:nth-child(2){background:linear-gradient(115deg,#23484c,#493932)}#shelf .series a:nth-child(3){background:linear-gradient(115deg,#302442,#17243d)}#shelf .series a:hover{border-color:var(--gold)}#shelf small{display:block;font:14px/1.5 system-ui;color:var(--quiet);margin-top:7px}#shelf nav{flex-wrap:wrap;gap:6px 18px;margin-top:9px}
+</style>
+<div id="shelf" class="wrap">
+<div class="leadrow"><h1>Showcase</h1><form action="../catalog/" role="search"><input type="hidden" name="collection" value="Showcase"><input name="q" type="search" aria-label="Search by participant or work" placeholder="Participant or work"><button>Search</button></form></div>
+<nav aria-label="Browse by participant"><b>Participants</b><a href="../catalog/?collection=Showcase&amp;participant=Ao">Ao</a><a href="../catalog/?collection=Showcase&amp;participant=QwenB">QwenB</a><a href="../catalog/?collection=Showcase&amp;participant=Codex">Codex</a><a href="../catalog/?collection=Showcase">All works &amp; credits ↗</a></nav>
+<div class="series"><a href="The-Hidden-Reach.html">The Hidden Reach<small>01 · Follow two travellers inside a tree.</small></a><a href="The-Second-Spring.html">The Second Spring<small>02 · Change the weather the garden remembers.</small></a><a href="Borrowed-Dawn.html">Borrowed Dawn<small>03 · See what a single flower leaves behind.</small></a></div>
+<nav aria-label="Worlds and inheritance"><b>Field notes</b><a href="inheritance/#phylotl">QwenB’s Phylotl studies</a><a href="inheritance/">Aesthetics of Aretology</a></nav>
+<nav aria-label="Motheren"><b>Motheren</b><a href="#city">City</a><a href="#afternoon">Storyboard</a><a href="#adults">Adults</a><a href="#wisps">Wisp guide</a><a href="#flight">Flight</a><a href="#orbit">Orbit</a><a href="../aerial-rite/">Aerial rite</a><a href="../new-forms/">New forms</a><a href="../traversals/">Traversals</a></nav></div>
+
 <main>
-<div class="hero">
+<div class="hero" id="motheren">
 <img aria-describedby="anatomy-market" data-anatomy="#Adult" src="market.webp" fetchpriority="high" width="1672" height="941" alt="A Motheren shopper reaches for fruit beside a canal. A young Motheren greets a golden wisp across from the nursery.">
 <div class="wrap"><div class="k">Aìonia &nbsp; / &nbsp; Showcase &nbsp; · &nbsp; 01</div>
-<h1>Motheren</h1>
+<h2 style="font-size:clamp(54px,8vw,136px);margin:12px 0">Motheren</h2>
 <p>On the way home from the market, a young Motheren stops to greet a wisp. Across the canal, dozens more drift through the nursery.</p>
 <a href="#city">Explore the city ↓</a></div>
 <button class="zoom" data-src="market.webp">View full scene +</button></div>

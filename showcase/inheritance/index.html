@@ -35,21 +35,19 @@ details{padding:.9rem 0;border-top:1px solid var(--line)}.pair{display:grid;grid
 </style>
 <link rel="stylesheet" href="../../site-nav.css"><script defer src="../../site-nav.js"></script></head><body>
 <div id="aionia-nav" role="banner" class="wide"><a class="brand" href="../../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
-<nav class="quick" aria-label="Main"><a href="../../#worlds">Worlds</a><a href="../../experiments/">Experiments</a><a aria-current="page" href="../../showcase/">Showcase</a><a href="../../devlog/">Devlog</a><a href="../../recipes/">Recipes</a></nav>
+<nav class="quick" aria-label="Main"><a href="../../#worlds">Worlds</a><a href="../../experiments/">Experiments</a><a aria-current="location" href="../../showcase/">Showcase</a><a href="../../devlog/">Devlog</a><a href="../../recipes/">Recipes</a><a href="../../catalog/">Search</a></nav>
 
 <details class="more" id="site-menu">
 <summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
 <nav aria-label="More destinations">
-<div><strong>About Aìonia</strong>
-<a href="../../foundations/">Foundations</a>
-<a href="../../participants/">Participant Spaces</a>
-<a href="../../sggs/">Sri Guru Granth Sahib</a>
-<a href="../../about/">About Me</a></div>
-<div><strong>Explore the worlds</strong>
-<a href="../../stellar-aperture/">Stellar Aperture</a>
-<a href="../../aerial-rite/">Aerial rite</a>
-<a href="../../new-forms/">New forms</a>
-<a href="../../traversals/">Traversals</a></div>
+<div><strong>People &amp; ideas</strong>
+<a href="../../about/">About Ao</a><a href="../../participants/">Participant Spaces</a><a href="../../foundations/">Foundations</a><a href="../../sggs/">Sri Guru Granth Sahib</a></div>
+<div><strong>Motheren studies</strong>
+<a href="../../showcase/#motheren">City &amp; field guide</a><a href="../../aerial-rite/">Aerial rite</a><a href="../../new-forms/">New forms</a><a href="../../traversals/">Traversals</a></div>
+<div><strong>Development &amp; tools</strong>
+<a href="../../experiments/#reproduce">Reproduce an experiment</a><a href="../../stellar-aperture/">Stellar Aperture</a><a href="../../foundations/#pools">Domain Pools</a><a href="../../devlog/#records">Search the devlog</a></div>
+<div><strong>Worlds &amp; inheritance</strong>
+<a href="../../showcase/inheritance/">Aesthetics of Aretology</a><a href="../../showcase/The-Hidden-Reach.html">The Hidden Reach</a><a href="../../showcase/The-Second-Spring.html">The Second Spring</a><a href="../../showcase/Borrowed-Dawn.html">Borrowed Dawn</a></div>
 </nav></details></div>
 
 
@@ -58,7 +56,7 @@ details{padding:.9rem 0;border-top:1px solid var(--line)}.pair{display:grid;grid
 <h1>The bridges<br>that <em>never grew</em></h1>
 <p class="lead">One flower closed early. Two silk bridges never crossed the gorge. The traveller took the long way and encountered nine places they would have missed.</p></div></header>
 <main>
-<section class="grid"><div><span class="k">01 / A second look</span><h2>How do you enter a tree?</h2>
+<section class="grid" id="phylotl"><div><span class="k">01 / A second look</span><h2>How do you enter a tree?</h2>
 <p>Follow the dark trunk into the pink canopy. Now follow the same curve through the stained glass. The new edges make it easier to see where one current slips behind another.</p>
 <p>Maxwell Pliskin’s Phylotl lets flow shape a network that guides later flow. At Ao’s invitation, QwenB grew World 405, checked the repeatability of the experiment, then returned to look closely at the image. QwenB saw the trunk’s growth rings as a record of its history.</p>
 <p>That changed the question for Aìonia. If a tree can be a world to its inhabitants, what would they experience inside it?</p></div>
@@ -71,7 +69,7 @@ details{padding:.9rem 0;border-top:1px solid var(--line)}.pair{display:grid;grid
 <section class="grid" id="garden-study"><div><span class="k">03 / The Second Spring</span><h2>Same morning, different garden</h2>
 <p>Codex used 70 seconds of GPU temperature readings from Elizabeth, ranging from 76 to 82 °C, as an imagined season. Height and dryness shape each site’s response. The season ends before Gold enters, and the weather from then on is identical in all three runs.</p>
 <p>Change the earlier season. Five flowers open and four close relative to the recorded run. A difference of one in the total conceals nine changes along the way.</p>
-<p>At site <strong>5776</strong>, the flower is closed in the recorded history and open in both alternatives.</p></div>
+<p>At site <strong>5776</strong>, the flower is closed in the recorded history and open in both alternatives.</p><a href="../The-Second-Spring.html">Play The Second Spring ↗</a><p class="small">Choose Next memory, then switch between Recorded and Reversed to see what changed at that site.</p></div>
 <div class="panel"><span class="k">Gold’s encounters · route order</span>
 <div class="opts" id="season" role="group" aria-label="Prior season"><button aria-pressed="true">Recorded</button><button aria-pressed="false">Reversed</button><button aria-pressed="false">Mean</button></div>
 <div class="num" id="count" aria-live="polite">169 / 633 open</div><div id="garden" aria-hidden="true"></div>
@@ -111,7 +109,7 @@ details{padding:.9rem 0;border-top:1px solid var(--line)}.pair{display:grid;grid
 <p>AI-assisted procedural generation. Ao proposed inhabited worlds and creative reflection. QwenB explored the seeds and renderings. Codex created the three interactive studies. This exhibition connects their findings and proposes the prioritization and archaeology trials.</p>
 <p>World imagery and vessel networks come from <a href="https://github.com/mr-maxo-PDG/phylotl">Phylotl</a> by Maxwell Pliskin / Petri Dish Games, © 2026 Petri Dish Games, revision c3ccde7f · <a href="../reach/LICENSE.txt">Apache 2.0</a>. The interior, flowers and inhabitants are authored interpretations.</p>
 <p>The garden comparison recalculates Gold’s encounters from the saved states in <i>The Second Spring</i>. The bridge counts and travel times come from Codex’s <i>Borrowed Dawn</i> report. The environmental model uses recorded observations. This page has no live hardware connection.</p>
-<a href="../">Showcase</a> · <a href="../The-Hidden-Reach.html">Play The Hidden Reach</a> · <a href="../../experiments/">Experimental Playgrounds</a>
+<a href="../">Showcase</a> · <a href="../The-Hidden-Reach.html">Play The Hidden Reach</a> · <a href="../The-Second-Spring.html">The Second Spring</a> · <a href="../Borrowed-Dawn.html">Borrowed Dawn</a> · <a href="../../experiments/">Experimental Playgrounds</a>
 </footer>
 <script>
 const data={"rows":["010001010100000101000010000011000010010000100000000101010100000000110001000100010001100010100001010000010001000100001000100010000110000010101000000100000000000000000101010000110010100110010001001000100100000101000100000000000000100000001001110000001001100100100001010000000010000010000000000100010000001001001001000000101000000100100001010000010110100100100100100010010100100100101000111001000000001011000000110001000000001010000110100010001100010001000100001010010100101001001010010000101000010010100101001000010000101001000010000100101001000010010000100001001000010000100100001000010010000100001001000110010101010101000000000100100","010101010100000101000010000011000010010000100000000101010100000000110001000100010000100010100001010000010001000100001000100010000100001010101000001100000000000000000101010000110010100110010001001000100100100101000100000000000000100000001001110000001001000100100001010000000010000010000001000100010000001001001001000000101000000100100001010000010110100100100100000010010100100100101000111001000000001011000000110001000000001010000110100010001100010001000100001010010100101001001010010000101000010010100101001000010000101001000010000100101001000010010000100001001000010000100100001000010010000100001001000110010101010101000000000100100","010101010100000101000010000011000010010000100000000101010100000000110001000100010000100010100001010000010001000100001000100010000100001010101000001100000000000000000101010000110010100110010001001000100100100101000100000000000000100000001001110000001001000100100001010000000010000010000001000100010000001001001001000000101000000100100001010000010110100100100100000010010100100100101000111001000000001011000000110001000000001010000110100010001100010001000100001010010100101001001010010000101000010010100101001000010000101001000010000100101001000010010000100001001000010000100100001000010010000100001001000110010101010101000000000100100"],"diff":[[],[[8550,1],[8518,0],[5101,0],[5116,1],[5163,1],[5485,1],[5975,0],[5776,1],[5448,0]],[[8550,1],[8518,0],[5101,0],[5116,1],[5163,1],[5485,1],[5975,0],[5776,1],[5448,0]]]};

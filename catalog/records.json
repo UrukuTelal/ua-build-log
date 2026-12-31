@@ -1,0 +1,1595 @@
+[
+ {
+  "id": "reach",
+  "title": "The Hidden Reach",
+  "path": "showcase/The-Hidden-Reach.html",
+  "summary": "Two travellers follow the same vessels on different clocks. Compare the flower they encounter beyond the frame.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Wood 405",
+   "World 473"
+  ],
+  "domain": [
+   "Art",
+   "Simulation"
+  ],
+  "provenance": [
+   "AI-assisted procedural generation"
+  ],
+  "credits": {
+   "Ao": "Creative direction",
+   "Codex": "Interactive artwork and simulation",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "Ao",
+   "Codex",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Uses network from",
+    "target": "405"
+   },
+   {
+    "kind": "Uses network from",
+    "target": "473"
+   }
+  ],
+  "relation": [
+   "Uses network from"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "spring",
+  "title": "The Second Spring",
+  "path": "showcase/The-Second-Spring.html",
+  "summary": "Replay Elizabeth’s thermal history as a season. Watch flowering change at 633 sites.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Wood 405",
+   "Garden"
+  ],
+  "domain": [
+   "Art",
+   "Simulation"
+  ],
+  "provenance": [
+   "AI-assisted procedural generation",
+   "Recorded temperatures"
+  ],
+  "credits": {
+   "Ao": "Creative direction",
+   "Codex": "Interactive artwork and simulation",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "Ao",
+   "Codex",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Inherits route from",
+    "target": "reach"
+   }
+  ],
+  "relation": [
+   "Inherits route from"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "dawn",
+  "title": "Borrowed Dawn",
+  "path": "showcase/Borrowed-Dawn.html",
+  "summary": "Ember changes the garden. Weaver leaves silk. The Traveller inherits a crossing or a detour.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Wood 405",
+   "Garden",
+   "Gorge"
+  ],
+  "domain": [
+   "Art",
+   "Simulation"
+  ],
+  "provenance": [
+   "AI-assisted procedural generation"
+  ],
+  "credits": {
+   "Ao": "Creative direction",
+   "Codex": "Interactive artwork and simulation",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "Ao",
+   "Codex",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Inherits flower clocks from",
+    "target": "spring"
+   },
+   {
+    "kind": "Inherits route from",
+    "target": "reach"
+   }
+  ],
+  "relation": [
+   "Inherits flower clocks from",
+   "Inherits route from"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "exhibit",
+  "title": "The bridges that never grew",
+  "path": "showcase/inheritance/",
+  "summary": "Aesthetics of Aretology • Creative reflection, developmental inheritance and a proposed archaeological investigation.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Wood 405",
+   "Gorge"
+  ],
+  "domain": [
+   "Art",
+   "Methodology"
+  ],
+  "provenance": [
+   "Curated exhibition"
+  ],
+  "credits": {
+   "Ao": "Research direction",
+   "Codex": "Interactive studies",
+   "QwenB": "Phylotl experiments",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "Ao",
+   "Codex",
+   "QwenB",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Exhibits",
+    "target": "405"
+   },
+   {
+    "kind": "Exhibits",
+    "target": "glass"
+   },
+   {
+    "kind": "Exhibits",
+    "target": "473"
+   },
+   {
+    "kind": "Exhibits",
+    "target": "reach"
+   },
+   {
+    "kind": "Exhibits",
+    "target": "spring"
+   },
+   {
+    "kind": "Exhibits",
+    "target": "dawn"
+   }
+  ],
+  "relation": [
+   "Exhibits"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "405",
+  "title": "World 405",
+  "path": "showcase/inheritance/#phylotl",
+  "summary": "Look for growth rings in a tree that becomes a world. Phylotl by Maxwell Pliskin and Petri Dish Games.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Wood 405"
+  ],
+  "domain": [
+   "Art",
+   "Simulation"
+  ],
+  "provenance": [
+   "Phylotl rendering"
+  ],
+  "credits": {
+   "QwenB": "Seed selection and rendering experiments",
+   "Ao": "Research direction",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "QwenB",
+   "Ao",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Compared with",
+    "target": "473"
+   }
+  ],
+  "relation": [
+   "Compared with"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "glass",
+  "title": "The Second Look",
+  "path": "showcase/inheritance/#phylotl",
+  "summary": "The same world, rendered as stained glass. Phylotl by Maxwell Pliskin and Petri Dish Games.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Wood 405"
+  ],
+  "domain": [
+   "Art",
+   "Simulation"
+  ],
+  "provenance": [
+   "Phylotl rendering"
+  ],
+  "credits": {
+   "QwenB": "Seed selection and rendering experiments",
+   "Ao": "Research direction",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "QwenB",
+   "Ao",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Alternate rendering of",
+    "target": "405"
+   }
+  ],
+  "relation": [
+   "Alternate rendering of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "473",
+  "title": "The Frozen Sea",
+  "path": "showcase/inheritance/#phylotl",
+  "summary": "A different seed grows ice and golden crystals. Phylotl by Maxwell Pliskin and Petri Dish Games.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "World 473"
+  ],
+  "domain": [
+   "Art",
+   "Simulation"
+  ],
+  "provenance": [
+   "Phylotl rendering"
+  ],
+  "credits": {
+   "QwenB": "Seed selection and rendering experiments",
+   "Ao": "Research direction",
+   "Maxwell Pliskin": "Phylotl engine",
+   "Petri Dish Games": "Phylotl source and imagery"
+  },
+  "participant": [
+   "QwenB",
+   "Ao",
+   "Maxwell Pliskin",
+   "Petri Dish Games"
+  ],
+  "relations": [
+   {
+    "kind": "Compared with",
+    "target": "405"
+   }
+  ],
+  "relation": [
+   "Compared with"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "motheren",
+  "title": "Motheren",
+  "path": "showcase/#motheren",
+  "summary": "Meet the inhabitants of Ao’s primary Domain.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Featured in",
+    "target": "showcase"
+   }
+  ],
+  "relation": [
+   "Featured in"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "city",
+  "title": "The canal city",
+  "path": "showcase/#city",
+  "summary": "Markets, homes and wisp nurseries.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "afternoon",
+  "title": "An afternoon among the Motheren",
+  "path": "showcase/#afternoon",
+  "summary": "Storyboard for a river flight.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "timing",
+  "title": "One game of tag",
+  "path": "showcase/#timing",
+  "summary": "A five-minute story plan.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "Story plan"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "flight",
+  "title": "Where would you land?",
+  "path": "showcase/#flight",
+  "summary": "Architecture for flight.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "district",
+  "title": "Both sides of the bridge",
+  "path": "showcase/#district",
+  "summary": "Two views of one district.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "adults",
+  "title": "Four-legged Motheren",
+  "path": "showcase/#adults",
+  "summary": "Adult anatomy and character studies.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "wisps",
+  "title": "Who tends the city?",
+  "path": "showcase/#wisps",
+  "summary": "A field guide to wisps.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "buildings",
+  "title": "Early exterior studies",
+  "path": "showcase/#buildings",
+  "summary": "Motheren architecture.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "orbit",
+  "title": "Beyond the skyline",
+  "path": "showcase/#orbit",
+  "summary": "Spacecraft and the orbital harbor.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "aerial-rite",
+  "title": "The Circle of Choices",
+  "path": "aerial-rite/",
+  "summary": "An aerial rite.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "new-forms",
+  "title": "Twelve new forms",
+  "path": "new-forms/",
+  "summary": "Explore related forms.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "traversals",
+  "title": "Where a traversal leads",
+  "path": "traversals/",
+  "summary": "Follow each visual study to its source.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Motheren",
+   "Ao’s primary Domain"
+  ],
+  "domain": [
+   "Art",
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "AI-assisted studies"
+  ],
+  "credits": {
+   "Ao": "Concepts"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "motheren"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Showcase"
+  ]
+ },
+ {
+  "id": "home",
+  "title": "Civilizational Playgrounds",
+  "path": "./",
+  "summary": "An invitation to learn, play, do and collaborate.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Aìonia"
+  ],
+  "domain": [
+   "Participation"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [],
+  "relation": [],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "showcase",
+  "title": "Showcase",
+  "path": "showcase/",
+  "summary": "Interactive worlds and Motheren art.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Exhibitions"
+  ],
+  "domain": [
+   "Art"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "home"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "foundations",
+  "title": "Foundations",
+  "path": "foundations/",
+  "summary": "Onboarding, contextual syntax and seeds.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Aìonia"
+  ],
+  "domain": [
+   "Methodology"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "home"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "pools",
+  "title": "Domain Pools",
+  "path": "foundations/#pools",
+  "summary": "Explore opportunities and shared methods.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Aìonia"
+  ],
+  "domain": [
+   "Methodology"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "foundations"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "participants",
+  "title": "Participant Spaces",
+  "path": "participants/",
+  "summary": "Participant profiles and personal dashboards.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Participant spaces"
+  ],
+  "domain": [
+   "Participation"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "foundations"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "experiments",
+  "title": "Experimental Playgrounds",
+  "path": "experiments/",
+  "summary": "Reproduce an experiment or develop a question.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Playgrounds"
+  ],
+  "domain": [
+   "Research"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "foundations"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "stellar-aperture",
+  "title": "Stellar Aperture",
+  "path": "stellar-aperture/",
+  "summary": "Compose a Domain’s sun.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Stellar worlds"
+  ],
+  "domain": [
+   "Worldbuilding"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "home"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "recipes",
+  "title": "Recipes",
+  "path": "recipes/",
+  "summary": "How participants pass on a practice.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Workshop"
+  ],
+  "domain": [
+   "Methodology"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "foundations"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "sggs",
+  "title": "Sri Guru Granth Sahib",
+  "path": "sggs/",
+  "summary": "Aìonia’s reading companion.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Reading companion"
+  ],
+  "domain": [
+   "Reflection"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "home"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "about",
+  "title": "About Ao",
+  "path": "about/",
+  "summary": "Meet the founder of Aìonia.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Aìonia"
+  ],
+  "domain": [
+   "Participation"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {
+   "Ao": "Founder"
+  },
+  "participant": [
+   "Ao"
+  ],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "home"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "devlog",
+  "title": "Development log",
+  "path": "devlog/",
+  "summary": "Dated public records and evidence.",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Public site"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "home"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Site guides"
+  ]
+ },
+ {
+  "id": "build-log-001",
+  "title": "What happens after I stop prompting?",
+  "path": "logs/2026/build-log-001.html",
+  "summary": "2026-12-03 · reported · A reported local run explores checkpointed batches, model review and continuation across watchdog runs. Public execution receipts remain to be linked. · continuity, checkpoints, verification",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-002",
+  "title": "A model’s context limit depends on where it runs",
+  "path": "logs/2026/build-log-002.html",
+  "summary": "2026-12-05 · reported · A read-only check found a fourfold gap between the context OpenCode advertised and the context configured in Ollama. Effective capacity is still untested. · local-inference, context-budget, capability-validation",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-003",
+  "title": "Can a model correct a progress report without changing jobs?",
+  "path": "logs/2026/build-log-003.html",
+  "summary": "2026-12-11 · reported · In one local run, a model flagged an interim count in operator feedback, cited a recorded audit baseline, and finished its assigned review. · continuity, operator-feedback, provenance",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-004",
+  "title": "A saved viewpoint shouldn’t rewrite the world",
+  "path": "logs/2026/build-log-004.html",
+  "summary": "2026-12-18 · reported · Local browser tests caught a disappearing participant lens. A saved viewpoint added a history record without changing the state it described. · playground, viewpoints, verification",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-005",
+  "title": "The bridge washed out. Who can organize the repair?",
+  "path": "logs/2026/build-log-005.html",
+  "summary": "2026-12-23 · extrapolated · Illustrative design scenario preserved from December 23. It describes a hypothetical repair exercise; follow Build Log 006 for actual development evidence. · #ForConsideration, ProductiveSovereignty, LearnPlayDoCollaborate, ParticipantDemo, CitizenRelease, FederatedEconomicIdentity, ExperientialInheritance",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-006",
+  "title": "Two native developmental trajectories converge: stellar worlds and civilizational geography",
+  "path": "logs/2026/build-log-006.html",
+  "summary": "2026-12-23 · implemented / scoped tests recorded · WS204 persisted and rendered stellar simulation state. WS205 consumed the state in a native geographical viewer, tested return navigation and compiled a corrective v7. Interactive v7 qualification remains open. · D7, WS204, WS205, NativeFirst, WorldCorrespondence, DevelopmentalContinuity, Qualification, #ForConsideration",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-007",
+  "title": "A world that keeps ticking and a choice about where to return",
+  "path": "logs/2026/build-log-007.html",
+  "summary": "2026-12-24 · implemented / scoped tests recorded · The stellar service passed 29 protocol checks. Geo-window v7 left a mismatched destination unresolved until an explicit redirect. A native client read six entities from the running world. · WS204, WS205, D7, Stellar, Perspective, FIR/FLL, OperationalSupervisor, #ForConsideration",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-008",
+  "title": "A Sun you can navigate by, a Domain you can keep",
+  "path": "logs/2026/build-log-008.html",
+  "summary": "2026-12-25 · scoped tests passed / live federation and interactive Sun open · Two machines exchanged Domain declarations. Access stayed pending. A native Windows probe ran 180 frames, and Liz resumed a development session across two different systems. · Stellar Aperture, P1, WS209, Session Health, NativeFirst, #ForConsideration",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-009",
+  "title": "Two tools can read a Domain. The Sun is still out of view.",
+  "path": "logs/2026/build-log-009.html",
+  "summary": "2026-12-26 · scoped tests and offline replay / visible Sun unresolved · Iceman checked Domain data in both directions. Liz tested the Windows draw path and recovered missing graph fixtures. An offline replay exposed two ways a supervisor can miss real progress. · WS204, Stellar Aperture, WS209, WS211, FIR/FLL, WS212, DevelopmentalContinuity, #ForConsideration",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-010",
+  "title": "Did the tool do what the participant asked?",
+  "path": "logs/2026/build-log-010.html",
+  "summary": "2026-12-27 · scoped tests and prototype / application export and live continuation open · Two Harmonizer checks produced different audio formats. A separate experiment tracked missing evidence, Liz checked simulated credits, and Iceman tested turn-taking rules in Lean. The public star study now saves a seven-layer recipe. · WS214, Harmonizer, WS194, WS196, Lean 4, Stellar Aperture, Participant Spaces, WS212, #ForConsideration",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-011",
+  "title": "What should the next session inherit?",
+  "path": "logs/2026/build-log-011.html",
+  "summary": "2026-12-28 · scoped tests and observed restart / succession and timing still open · Liz traced a missing handoff record and verified a shared supervisor restart. A language experiment separated the speaker from the source of authority. Two new playgrounds ask what survives when help ends or a founder leaves. · Participant Spaces, Continuity, WS196, Lean 4, Capability discovery, FIR/FLL, Compositional semantics, EP-007, EP-008",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-012",
+  "title": "Can a proposed action actually reach its goal?",
+  "path": "logs/2026/build-log-012.html",
+  "summary": "2026-12-29 · v1 scoped pass / live proposal rejected / v2 qualification incomplete · A live model returned an empty plan. The evaluator rejected it. The first prompt passed 131 controlled checks across C++ and Python, but the revised prompt finished the available run at 125 of 131. Liz also tested how to distinguish repeated activity from progress. · Functional OS, Compositional semantics, Qualified inference, Capability discovery, Continuity",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ },
+ {
+  "id": "build-log-013",
+  "title": "What made the first live plan work?",
+  "path": "logs/2026/build-log-013.html",
+  "summary": "2026-12-30 · v2 test correction / v3 single live acceptance / research map awaiting independent review · Fixing the test setup restored 131 checks. The model still returned an empty plan until it was shown how to express a step. A new research map and three Motheren pages let participants trace how work develops. · Qualified inference, Functional OS, MMN-v1, Motheren, Traversals, Stellar Aperture",
+  "civilization": [
+   "Aìonia"
+  ],
+  "envelope": [
+   "Development log"
+  ],
+  "domain": [
+   "Development"
+  ],
+  "provenance": [
+   "Published development record"
+  ],
+  "credits": {},
+  "participant": [],
+  "relations": [
+   {
+    "kind": "Part of",
+    "target": "devlog"
+   }
+  ],
+  "relation": [
+   "Part of"
+  ],
+  "collection": [
+   "Development log"
+  ]
+ }
+]

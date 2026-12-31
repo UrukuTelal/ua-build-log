@@ -23,3 +23,7 @@
 @container (max-width:22rem){#aionia-nav .quick{display:grid;grid-template-columns:1fr 1fr;gap:0}#aionia-nav .brand svg{display:none}}
 @media(max-width:59rem){#aionia-nav{gap:.5rem;padding:.8rem 0 .25rem}}
 @media print{#aionia-nav{display:none}}
+@container (min-width:48rem){#aionia-nav details nav{width:min(100%,42rem);gap:1rem 2rem}}
+@container (max-width:62rem){#aionia-nav .quick{order:3;flex-basis:100%;justify-content:space-between;gap:.5rem}}
+@container (max-width:32rem){#aionia-nav .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:0 .35rem}}
+@container (max-width:21rem){#aionia-nav .quick{grid-template-columns:repeat(2,1fr)}}
