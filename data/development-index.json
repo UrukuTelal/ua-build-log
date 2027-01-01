@@ -221,6 +221,23 @@
         "Traversals",
         "Stellar Aperture"
       ]
+    },
+    {
+      "id": "build-log-014",
+      "date": "2027-01-01",
+      "type": "development",
+      "title": "What can another participant reproduce?",
+      "summary": "Two fresh Phylotl runs reproduced all 42 files. Independent review also found four missing destinations in the research map and helped close a gap in the record of a Lean proof.",
+      "status": "native replay verified in exports / map corrected / cross-system behavior open",
+      "path": "logs/2027/build-log-014.html",
+      "tags": [
+        "Phylotl",
+        "Glia",
+        "MMN-v1",
+        "Canonical JSON",
+        "Lean 4",
+        "Developmental inheritance"
+      ]
     }
   ]
 }

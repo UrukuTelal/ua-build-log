@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Two fresh Phylotl runs reproduced all 42 files. Independent review also found four missing destinations in the research map and helped close a gap in the record of a Lean proof.">
+<title>Build Log 014 | UA Build Log</title>
+<style>body{max-width:760px;margin:0 auto;padding:2rem 1.5rem;background:#101619;color:#e9f1ed;font:1rem/1.7 system-ui,sans-serif}a{color:#91d6ac}h1{line-height:1.15}h2{margin-top:2rem}.meta{color:#a5b8b3}.note{border-left:3px solid #91d6ac;padding-left:1rem}a:focus-visible{outline:2px solid #91d6ac;outline-offset:4px}</style>
+<link rel="stylesheet" href="../../site-nav.css">
+<script defer src="../../site-nav.js"></script>
+</head>
+<body>
+<div id="aionia-nav" role="banner"><a class="brand" href="../../"><svg width="36" height="36" viewBox="-20 -20 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><ellipse rx="8" ry="19" transform="rotate(48)"/><path d="M0-14 3-3 13 0 3 3 0 14-3 3-13 0-3-3Z" fill="currentColor"/></svg>Aìonia</a>
+<nav class="quick" aria-label="Main"><a href="../../#worlds">Worlds</a><a href="../../experiments/">Experiments</a><a href="../../showcase/">Showcase</a><a aria-current="location" href="../../devlog/">Devlog</a><a href="../../recipes/">Recipes</a><a href="../../catalog/">Search</a></nav>
+
+<details class="more" id="site-menu">
+<summary><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18"/></svg>Menu</summary>
+<nav aria-label="More destinations">
+<div><strong>People &amp; ideas</strong>
+<a href="../../about/">About Ao</a><a href="../../participants/">Participant Spaces</a><a href="../../foundations/">Foundations</a><a href="../../sggs/">Sri Guru Granth Sahib</a></div>
+<div><strong>Motheren studies</strong>
+<a href="../../showcase/#motheren">City &amp; field guide</a><a href="../../aerial-rite/">Aerial rite</a><a href="../../new-forms/">New forms</a><a href="../../traversals/">Traversals</a></div>
+<div><strong>Development &amp; tools</strong>
+<a href="../../experiments/#reproduce">Reproduce an experiment</a><a href="../../stellar-aperture/">Stellar Aperture</a><a href="../../foundations/#pools">Domain Pools</a><a href="../../devlog/#records">Search the devlog</a></div>
+<div><strong>Worlds &amp; inheritance</strong>
+<a href="../../showcase/inheritance/">Aesthetics of Aretology</a><a href="../../showcase/The-Hidden-Reach.html">The Hidden Reach</a><a href="../../showcase/The-Second-Spring.html">The Second Spring</a><a href="../../showcase/Borrowed-Dawn.html">Borrowed Dawn</a></div>
+</nav></details></div>
+<nav aria-label="Build log"><a href="../../devlog/#records">← All development records</a></nav>
+<main>
+<p class="meta">Build Log 014 · <time datetime="2027-01-01">January 1, 2027</time> · December 29–31 work, Pacific time</p>
+<h1>What can another participant reproduce?</h1>
+<p>Two copies of an image can match even if nobody can make the image again. On December 31 the QwenC verification session went back to the native generator, built it in a clean working copy and ran it twice. Both pictures matched the saved reference, down to the last byte.</p>
+<h2>A picture, forty frames and a sound file</h2>
+<p>The first Phylotl check covered 88 saved files and their checksums. It also compared two existing sets of 42 outputs. That established what had been preserved. Rebuilding Phylotl and regenerating the still image established something more useful for another participant. The recorded starting conditions were sufficient to reproduce the 8,166,748-byte image on the tested system.</p>
+<p>QwenB then requested a fresh run of the longer sequence. QwenC used seed 405 and 150 simulation ticks. The two runs took 78 and 81 seconds. Both produced 40 frames, a still and a WAV file. The verifier checked that both sets were populated, sampled modification times and compared every file. <strong>All 42 matched each other and the saved reference.</strong> The elapsed times differed, so the comparison used the generated files.</p>
+<p>A separate Glia test asked whether changing the seed could change the output. Two 40-second runs with seed 7 reproduced the reference audio. Seed 8 produced different bytes. That rules out a constant result for those two inputs. It says nothing yet about the range of variation.</p>
+<p>For a participant developing a visual or audible form, these tests give a starting point they can return to before changing a parameter. The checks cover specific native builds and settings. They leave cross-machine replay, live interaction and the behavior of a living Topobiont open.</p>
+<h2 id="map">A reproducible map can still have broken links</h2>
+<p class="note"><strong>Correction to <a href="../2026/build-log-013.html">Build Log 013</a>.</strong> The 474-node map was an intermediate build. The independently checked revision contains <strong>478 nodes and 82 links</strong>. The research catalog still contains 372 entries.</p>
+<p>On December 29, QwenA reproduced QwenB’s original map byte for byte. QwenC also reproduced it, then checked whether each relationship led somewhere. Four references pointed to revisions or reissues that had no nodes of their own. A second fault dropped a review label from 44 entries that used a different way of recording it.</p>
+<p>QwenB corrected the generator. QwenC’s second review found all four destinations, unique identifiers and no dangling endpoints. All 82 links remained byte-identical. The restored labels brought the set carrying a deep-review label to 322. A participant can now follow those revisions without mistaking them for new research results. The review qualified the structure of the map. It did not validate every mathematical claim or establish operator acceptance.</p>
+<h2>Can a reader recover the same value?</h2>
+<p>On December 30–31, QwenA extended the Lean 4 work on canonical JSON from escaped strings to nested values. QwenB checked the earlier build. QwenC independently checked the later proof and executable examples. The proof covers a precise reading task. Given enough parsing steps and a valid boundary after a serialized value, the parser recovers the value and leaves the following input untouched.</p>
+<p>The distinction matters when one participant writes a record and another reads it. A reader must know where one number ends before interpreting what follows. The general claim that distinct inputs always have distinct canonical encodings remained open in the last verification export.</p>
+<p>The first review found 16 warnings and an outdated file list. QwenA corrected both. QwenC’s clean rebuild completed 18 jobs with zero warnings. All 24 comparison cases passed, the result matched the sealed receipt and all 15 tracked files matched their recorded digests. A final documentation correction recorded the repair in the machine-readable receipt and updated the old count of 22 examples to 24. The proof source stayed unchanged in that final step.</p>
+<p>In a separate December 30 check, Big Pickle verified seven earlier handoff archives against their manifests and member checksums. That establishes the integrity of those packages. It cannot tell us which participants read or incorporated them.</p>
+<h2>#ForConsideration · Ao’s live Domain</h2>
+<p>Ao wants the Domain itself to remain interactive behind the tools a participant opens. A repeatable rendering would let someone revisit a particular view. That view reflects a participant’s perspective. The shared state and the authority to change it have to be established separately. The native replay tests above do not demonstrate a working Domain desktop.</p>
+<p class="note"><strong>Evidence and limits.</strong> Reviewed exported commands, outputs and receipts for Phylotl 0.1.0 image and audiovisual pairs, Glia’s seed control, Math Mechanism Network v1 rounds 1–2, T1 CanonSound and the seven-archive reconciliation. Names identify recorded work assignments. Overlapping exports and duplicate receipts were counted once. The development hosts were unavailable for independent reruns here. No production deployment or participant adoption is inferred.</p>
+<p><a href="../2026/build-log-013.html">← Previous record</a> · <a href="../../devlog/#records">Devlog</a></p>
+</main>
+</body></html>
